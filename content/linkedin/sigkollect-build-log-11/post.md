@@ -9,7 +9,7 @@ status: draft
 
 # LinkedIn: SigKollect build log, part 11
 
-Post with one video: `breach-clock.mp4` (1080×1350, 4:5 portrait, no sound). Fallback: a single-image post with `breach-clock.png` (the video's last frame, 1080×1350). No first comment needed. The video is a HyperFrames project in `tasks/videos/sigkollect-part11-breach-clock/` (gitignored): `build.py` writes `index.html`, then `hyperframes render . -q high -o ./renders/video.mp4`. Next in the series: part 12, governance as code.
+Post with one video: `breach-clock.mp4` (1080×1350, 4:5 portrait, no sound). Fallback: a single-image post with `breach-clock.png` (the video's last frame, 1080×1350). Post the video description below as the first comment, for screen-reader users. The checked-in `breach-clock.mp4` is the file to post; it needs no rebuild. Its source is a HyperFrames project in `tasks/videos/sigkollect-part11-breach-clock/`, which is gitignored and kept only on Lawal's machine: `build.py` writes `index.html`, then `hyperframes render . -q high -o ./renders/video.mp4`. If the project is gone, edit the posted video in any editor, or post the PNG fallback. Next in the series: part 12, governance as code.
 
 ## Copy this
 
@@ -20,7 +20,7 @@ SigKollect is the fictional Lagos payments company I'm building a security progr
 
 • ngCERT, under the Cybercrimes Act: immediately, once a detected incident meets the section 21 test. Not reporting within 72 hours of detection is an offence
 • The central bank: within 24 hours of detection. Its cybersecurity framework may not cover SigKollect at all, so this one follows the pack's rule for unclear rules, the stricter reading, until a lawyer advises
-• The data protection regulator and every other relevant authority: immediately, under Nigeria's 2025 directive, where early information could help contain a breach, containment may be needed at any level, or the public may be affected
+• The data protection regulator and every other relevant authority: immediately, under Nigeria's 2025 directive, where immediate information may help contain imminent breaches on a national scale, containment may be needed at any level, or the public may be affected
 • Affected people: immediately, for a breach reportable to the regulator, or whenever the risk to them is high
 • A merchant that engaged SigKollect to process its data: at once, on becoming aware
 • The regulator's formal notification, and the EU authority where SigKollect is the controller: within 72 hours, with an internal limit of 48 and the details sent in phases
@@ -50,8 +50,9 @@ A 14-second animation on a dark background, headed "E-4, one phishing click". Th
 - Delivers part 10's teaser: one phishing click, six notices, four immediate. Updated 2026-11-27 (D-69):
   the CBN 24-hour report under the stricter reading was added, so five notices became six.
 - A real list (six notices), so bullets are right (rule 1).
-- The second bullet names all three GAID Article 33(4) triggers in plain words, because a review
-  flagged a summary that named only one (D-68).
+- The third bullet names all three GAID Article 33(4) triggers in plain words, because a review
+  flagged a summary that named only one (D-68). The first trigger keeps "imminent breaches on a
+  national scale" (PR #140 review), as in doc 9 R-1 and the cadence table.
 - Limits: the wide GAID 33(3) reading and the lawyer note (D-65; doc 9 R-1).
 - Video, not a carousel, as the series' second motion test (part 3 is the first).
 
