@@ -9,7 +9,7 @@ status: draft
 
 # LinkedIn: SigKollect build log, part 10
 
-Post as a document (carousel): upload `carousel.pdf` (2 pages: the errata slip, then where each answer came from). Fallback: a two-image post with `errata.png`, then `sources.png` (both 2160×2700, 4:5 portrait). No first comment needed. Images: SVG sources here, made by `tasks/linkedin-cards-1012.py`; render each SVG to PNG with headless Chrome, then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-10 "SigKollect log 10: Errata from the primary texts." errata sources`. Next in the series: part 11, the breach clocks.
+Post as a document (carousel): upload `carousel.pdf` (2 pages: the errata slip, then where each answer came from). Fallback: a two-image post with `errata.png`, then `sources.png` (both 2160×2700, 4:5 portrait). No first comment needed. Images: SVG sources here, made by `tasks/linkedin-cards-1012.py`; render each SVG to PNG with headless Chrome, then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-10 "SigKollect log 10: Errata from the primary texts." errata sources`. Next in the series: part 11, the breach clocks. `tasks/` is gitignored; if the script is gone, put the PNGs into a PDF in any tool, one per page, in the order above.
 
 Document title (LinkedIn asks for one when you upload `carousel.pdf`, 58 characters at most; it is also the PDF's own title): **SigKollect log 10: Errata from the primary texts.**
 

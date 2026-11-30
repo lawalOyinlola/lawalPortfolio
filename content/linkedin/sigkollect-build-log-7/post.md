@@ -9,7 +9,7 @@ status: draft
 
 # LinkedIn: SigKollect build log, part 7
 
-Post as a document (carousel): upload `carousel.pdf` (2 pages: the scoreboard, then the decision and its tie-breaker). Fallback: a two-image post with `scoreboard.png`, then `tie-breaker.png` (both 2160×2700, 4:5 portrait). No first comment needed. Images: SVG sources here, made by `tasks/linkedin-cards-789.py`; render each SVG to PNG with headless Chrome (same command as part 1), then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-7 "SigKollect log 7: 18 points became 1." scoreboard tie-breaker`. Next in the series: part 8, cadence and KPIs.
+Post as a document (carousel): upload `carousel.pdf` (2 pages: the scoreboard, then the decision and its tie-breaker). Fallback: a two-image post with `scoreboard.png`, then `tie-breaker.png` (both 2160×2700, 4:5 portrait). No first comment needed. Images: SVG sources here, made by `tasks/linkedin-cards-789.py`; render each SVG to PNG with headless Chrome (same command as part 1), then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-7 "SigKollect log 7: 18 points became 1." scoreboard tie-breaker`. Next in the series: part 8, cadence and KPIs. `tasks/` is gitignored; if the script is gone, put the PNGs into a PDF in any tool, one per page, in the order above.
 
 Document title (LinkedIn asks for one when you upload `carousel.pdf`, 58 characters at most; it is also the PDF's own title): **SigKollect log 7: 18 points became 1.**
 

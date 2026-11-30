@@ -9,7 +9,7 @@ status: draft
 
 # LinkedIn: SigKollect build log, part 12
 
-Post as a document (carousel): upload `carousel.pdf` (2 pages: the loop as a pull request diff, then what the reviews caught and the one finding declined). Fallback: a two-image post with `the-loop.png`, then `review-ledger.png` (both 2160×2700, 4:5 portrait). No first comment needed. Images: SVG sources here, made by `tasks/linkedin-cards-1012.py`; render each SVG to PNG with headless Chrome, then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-12 "SigKollect log 12: The reviewer found a loop." the-loop review-ledger`. Next: the log goes live with lab 2, the risk register.
+Post as a document (carousel): upload `carousel.pdf` (2 pages: the loop as a pull request diff, then what the reviews caught and the one finding declined). Fallback: a two-image post with `the-loop.png`, then `review-ledger.png` (both 2160×2700, 4:5 portrait). No first comment needed. Images: SVG sources here, made by `tasks/linkedin-cards-1012.py`; render each SVG to PNG with headless Chrome, then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-12 "SigKollect log 12: The reviewer found a loop." the-loop review-ledger`. Next: the log goes live with lab 2, the risk register. `tasks/` is gitignored; if the script is gone, put the PNGs into a PDF in any tool, one per page, in the order above.
 
 Document title (LinkedIn asks for one when you upload `carousel.pdf`, 58 characters at most; it is also the PDF's own title): **SigKollect log 12: The reviewer found a loop.**
 

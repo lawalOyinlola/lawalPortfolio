@@ -11,7 +11,7 @@ posted_date: 2026-11-30
 
 # LinkedIn: SigKollect build log, part 4
 
-Post as a document (carousel): upload `carousel.pdf` (2 pages: the reporting line, then every high gap and its answer). Fallback: a two-image post with `reporting-line.png`, then `gap-answers.png` (both 2160×2700, 4:5 portrait). No first comment needed. Images: SVG sources here, made by `tasks/linkedin-cards-456.py`; render each SVG to PNG with headless Chrome (same command as part 1), then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-4 "SigKollect log 4: The security lead reports to the CEO." reporting-line gap-answers`. Next in the series: part 5, the RACI.
+Post as a document (carousel): upload `carousel.pdf` (2 pages: the reporting line, then every high gap and its answer). Fallback: a two-image post with `reporting-line.png`, then `gap-answers.png` (both 2160×2700, 4:5 portrait). No first comment needed. Images: SVG sources here, made by `tasks/linkedin-cards-456.py`; render each SVG to PNG with headless Chrome (same command as part 1), then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-4 "SigKollect log 4: The security lead reports to the CEO." reporting-line gap-answers`. Next in the series: part 5, the RACI. `tasks/` is gitignored; if the script is gone, put the PNGs into a PDF in any tool, one per page, in the order above.
 
 Document title (LinkedIn asks for one when you upload `carousel.pdf`, 58 characters at most; it is also the PDF's own title): **SigKollect log 4: The security lead reports to the CEO.**
 
