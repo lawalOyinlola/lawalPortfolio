@@ -1,0 +1,42 @@
+<svg viewBox="0 0 1080 1350" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+<rect width="1080" height="1350" fill="#5c4a3a"/>
+<rect x="58" y="62" width="964" height="1240" fill="#000" opacity="0.25"/>
+<rect x="50" y="50" width="964" height="1240" fill="#fbf7ec"/>
+<rect x="72" y="72" width="920" height="1196" fill="none" stroke="#1c1a17" stroke-width="1"/>
+<text x="532" y="170" font-family="Georgia, Times New Roman, serif" font-size="64" font-weight="700" fill="#1c1a17" text-anchor="middle" letter-spacing="14">ERRATA</text>
+<text x="532" y="214" font-family="Georgia, Times New Roman, serif" font-size="22" font-weight="400" fill="#7b7366" text-anchor="middle" font-style="italic">SigKollect regulatory scoping, first draft</text>
+<line x1="300" y1="244" x2="764" y2="244" stroke="#1c1a17" stroke-width="1.5"/>
+<text x="110" y="320" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="22" font-weight="700" fill="#9e2a22" text-anchor="start" >R-2</text>
+<text x="190" y="320" font-family="Georgia, Times New Roman, serif" font-size="26" font-weight="700" fill="#1c1a17" text-anchor="start" >CBN cybersecurity framework</text>
+<text x="110" y="368" font-family="Georgia, Times New Roman, serif" font-size="22" font-weight="400" fill="#7b7366" text-anchor="start" font-style="italic">For</text>
+<text x="190" y="368" font-family="Georgia, Times New Roman, serif" font-size="23" font-weight="400" fill="#7b7366" text-anchor="start" >The 2024 framework covers payment companies.</text>
+<text x="110" y="414" font-family="Georgia, Times New Roman, serif" font-size="22" font-weight="700" fill="#9e2a22" text-anchor="start" font-style="italic">read</text>
+<text x="190" y="414" font-family="Georgia, Times New Roman, serif" font-size="23" font-weight="700" fill="#1c1a17" text-anchor="start" >It covers banks only. What covers a payment</text>
+<text x="190" y="446" font-family="Georgia, Times New Roman, serif" font-size="23" font-weight="700" fill="#1c1a17" text-anchor="start" >company now is unclear. Until advised, report</text>
+<text x="190" y="478" font-family="Georgia, Times New Roman, serif" font-size="23" font-weight="700" fill="#1c1a17" text-anchor="start" >to the CBN within 24 hours (stricter reading).</text>
+<line x1="110" y1="524" x2="954" y2="524" stroke="#d8cfbd" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="110" y="578" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="22" font-weight="700" fill="#9e2a22" text-anchor="start" >R-5</text>
+<text x="190" y="578" font-family="Georgia, Times New Roman, serif" font-size="26" font-weight="700" fill="#1c1a17" text-anchor="start" >PCI DSS</text>
+<text x="110" y="626" font-family="Georgia, Times New Roman, serif" font-size="22" font-weight="400" fill="#7b7366" text-anchor="start" font-style="italic">For</text>
+<text x="190" y="626" font-family="Georgia, Times New Roman, serif" font-size="23" font-weight="400" fill="#7b7366" text-anchor="start" >Choose the merchant questionnaire that fits</text>
+<text x="190" y="658" font-family="Georgia, Times New Roman, serif" font-size="23" font-weight="400" fill="#7b7366" text-anchor="start" >how Checkout passes card data.</text>
+<text x="110" y="704" font-family="Georgia, Times New Roman, serif" font-size="22" font-weight="700" fill="#9e2a22" text-anchor="start" font-style="italic">read</text>
+<text x="190" y="704" font-family="Georgia, Times New Roman, serif" font-size="23" font-weight="700" fill="#1c1a17" text-anchor="start" >A payment gateway is a service provider:</text>
+<text x="190" y="736" font-family="Georgia, Times New Roman, serif" font-size="23" font-weight="700" fill="#1c1a17" text-anchor="start" >SAQ D for Service Providers.</text>
+<line x1="110" y1="782" x2="954" y2="782" stroke="#d8cfbd" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="110" y="836" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="22" font-weight="700" fill="#9e2a22" text-anchor="start" >R-3</text>
+<text x="190" y="836" font-family="Georgia, Times New Roman, serif" font-size="26" font-weight="700" fill="#1c1a17" text-anchor="start" >Cybercrimes Act, section 21</text>
+<text x="110" y="884" font-family="Georgia, Times New Roman, serif" font-size="22" font-weight="400" fill="#7b7366" text-anchor="start" font-style="italic">For</text>
+<text x="190" y="884" font-family="Georgia, Times New Roman, serif" font-size="23" font-weight="400" fill="#7b7366" text-anchor="start" >Report within 72 hours.</text>
+<text x="110" y="930" font-family="Georgia, Times New Roman, serif" font-size="22" font-weight="700" fill="#9e2a22" text-anchor="start" font-style="italic">read</text>
+<text x="190" y="930" font-family="Georgia, Times New Roman, serif" font-size="23" font-weight="700" fill="#1c1a17" text-anchor="start" >Report to ngCERT immediately (s.21(1)). Not</text>
+<text x="190" y="962" font-family="Georgia, Times New Roman, serif" font-size="23" font-weight="700" fill="#1c1a17" text-anchor="start" >reporting within 72 hours of detection is an</text>
+<text x="190" y="994" font-family="Georgia, Times New Roman, serif" font-size="23" font-weight="700" fill="#1c1a17" text-anchor="start" >offence (s.21(3), as amended in 2024).</text>
+<line x1="110" y1="1040" x2="954" y2="1040" stroke="#d8cfbd" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="532" y="1112" font-family="Georgia, Times New Roman, serif" font-size="34" font-weight="700" fill="#1c1a17" text-anchor="middle" >Summaries for scoping.</text>
+<text x="532" y="1156" font-family="Georgia, Times New Roman, serif" font-size="34" font-weight="700" fill="#9e2a22" text-anchor="middle" font-style="italic">Primary text for decisions.</text>
+<line x1="110" y1="1190" x2="954" y2="1190" stroke="#d8cfbd" stroke-width="1.5"/>
+<text x="110" y="1236" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="400" fill="#7b7366" text-anchor="start" >Lawal Oyinlola ·</text>
+<g aria-label="IAM LAWAL LTD" role="img"><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#1c1a17" text-anchor="middle" transform="translate(297.1 1236)">I</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#1c1a17" text-anchor="middle" transform="translate(310.3 1236)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#1c1a17" text-anchor="middle" transform="translate(323.5 1236)">M</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#1c1a17" text-anchor="middle" transform="translate(349.9 1236) scale(-1 1)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#1c1a17" text-anchor="middle" transform="translate(363.1 1236)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#1c1a17" text-anchor="middle" transform="translate(376.3 1236)">W</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#1c1a17" text-anchor="middle" transform="translate(389.5 1236)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#1c1a17" text-anchor="middle" transform="translate(402.7 1236) scale(-1 1)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#1c1a17" text-anchor="middle" transform="translate(429.1 1236)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#1c1a17" text-anchor="middle" transform="translate(442.3 1236)">T</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#1c1a17" text-anchor="middle" transform="translate(455.5 1236)">D</text></g>
+<text x="954" y="1236" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="16" font-weight="400" fill="#7b7366" text-anchor="end" >SigKollect build log · Part 10</text>
+</svg>

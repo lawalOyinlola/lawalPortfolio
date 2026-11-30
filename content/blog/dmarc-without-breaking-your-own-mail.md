@@ -2,6 +2,7 @@
 title: "DMARC without breaking your own mail"
 description: "How I took a small SaaS from a monitoring-only DMARC record to p=reject on evidence: an SPF record one lookup over the limit, DKIM signed in the app, a tag that quietly cancels the policy, and what 3,718 report messages did and did not prove."
 date: 2026-11-10
+updated: 2026-11-30
 tags: [security, devops, email, webdev]
 cover: /images/blog/dmarc-without-breaking-your-own-mail/coverimage-v2.jpg
 coverAlt: "Three pale blue airmail envelopes with red and blue striped borders lie on a dark burgundy desk: one shows a stamp, one has an intact red wax seal and the one on top has a cracked seal. Beside them, a brass wire tray sits empty. Headline: Not yet protecting anything."
@@ -11,7 +12,7 @@ devto_url: https://dev.to/lawaloyinlola/dmarc-without-breaking-your-own-mail-3b6
 devto_published: true
 ---
 
-My app sends invitation, password-reset and alert emails, and for a long time nothing seemed wrong with them. They were sent, they mostly arrived, and the DMARC record said `p=none`. That setting tells receivers to do nothing about mail that fails authentication, so a forged email claiming to come from my domain got delivered exactly as often as a real one. Anyone could have sent a password-reset email in my app's name with their own link in it, and my DNS would not have asked a single receiver to stop it.
+My app sends invitation, password-reset and alert emails, and for a long time nothing seemed wrong with them. They were sent, they mostly arrived, and the DMARC record said `p=none`. That setting expresses no preference about mail that fails authentication. Receivers still run their own spam filtering, but my domain gave them no instruction to refuse a forged email claiming to come from me. Anyone could have sent a password-reset email in my app's name with their own link in it, and my DNS would not have asked a single receiver to stop it.
 
 `p=none` is how you start, and it is not useless. With a `rua=` address in the record, it gets you daily aggregate reports from the receivers that send them, and since February 2024 Gmail has required a DMARC record from anyone sending it more than 5,000 messages a day. But Gmail accepts `none` for that rule, so a domain can meet it while protecting nothing.
 
@@ -43,9 +44,9 @@ Before going any stricter I checked the one thing that proves the setup is coher
 
 With SPF valid and DKIM signing, the record went from `p=none` to `p=quarantine` on 12 September. Quarantine asks receivers to treat failing mail as suspicious, which usually means the spam folder rather than a refusal. Each receiver makes its own call and some may reject or drop it anyway, but a mistake on my side was more likely to cost a message in a spam folder, where someone could still find it.
 
-The setting that matters most here is one I deliberately left out. The `sp=` tag sets the policy for subdomains, and without it subdomains inherit `p`. My mail is sent from a subdomain. Add `sp=none` to be tidy, and the policy silently stops applying to the very mail it was there to protect, while the record still looks like it says `quarantine`.
+The setting that matters most here is one I deliberately left out. The `sp=` tag sets the policy for subdomains, and without it subdomains inherit `p`. My mail is sent from a subdomain. Add `sp=none` to be tidy, and the policy silently stops applying to the very mail it was there to protect, while the record still looks like it says `quarantine`. That holds for any subdomain that relies on the main record. A subdomain that publishes its own DMARC record uses that record instead, and RFC 9989 adds an `np=` tag for subdomains that do not exist at all.
 
-The second trap is quieter still. Add a new DMARC record beside the old one instead of editing it, and receivers discard both, so the domain behaves as if it had no policy at all. The setup notes now warn whoever edits that record next about both.
+The second trap is quieter still. Add a new DMARC record beside the old one instead of editing it, and receivers discard both (an unrelated TXT record at the same name does no such harm), so the domain behaves as if it had no policy at all. The setup notes now warn whoever edits that record next about both.
 
 ![Two DMARC records side by side. With no sp= tag, the root domain is at quarantine and the sending subdomain inherits quarantine, so the policy covers the mail. With sp=none added, the root domain is still at quarantine but the sending subdomain is at none, so the policy stops applying to the very mail it was there for. In both cases the record still looks like it says quarantine.](/images/blog/dmarc-without-breaking-your-own-mail/sp-tag-trap-v2.png)
 
@@ -69,7 +70,7 @@ My earlier plan was to stage it with `pct=25` and raise the percentage over a we
 
 All of those reports came from Google. They cover mail sent to Gmail addresses and say nothing about Outlook, Yahoo or company mailboxes. That mail leaves through the same relay with the same signature, so I expect it to pass, but I have not measured it. Mail the app sends rarely, such as a monthly report or an alert type that has not fired yet, may not have appeared in 59 days at all. If you can, send one of each kind yourself before you enforce, and look for it in the next report.
 
-The other gap is one I could open myself. If I ever set up a mail client to send as my domain through another provider, that mail leaves servers that are not in my SPF record, and under reject it does not land in spam. It never arrives. Adding the provider's include and its DKIM key is not enough on its own. Many providers send from their own bounce address and sign with their own domain, so SPF and DKIM both pass for the provider and DMARC still fails for you. Set up a return path on your domain or have the provider sign as your domain, then send a test message and check its headers say `dmarc=pass` before you rely on it. And check you have lookups to spare.
+The other gap is one I could open myself. If I ever set up a mail client to send as my domain through another provider, that mail leaves servers that are not in my SPF record, and a receiver that honours reject refuses it rather than filing it in spam. It never arrives. Adding the provider's include and its DKIM key is not enough on its own. Many providers send from their own bounce address and sign with their own domain, so SPF and DKIM both pass for the provider and DMARC still fails for you. Set up a return path on your domain or have the provider sign as your domain, then send a test message and check its headers say `dmarc=pass` before you rely on it. And check you have lookups to spare.
 
 ## Check your own
 
@@ -80,6 +81,6 @@ dig +short TXT _dmarc.yourdomain.com
 dig +short TXT yourdomain.com | grep spf
 ```
 
-If the first returns nothing, that domain has no DMARC record of its own. For a subdomain, receivers then use the parent domain's record, so run it there and read its `sp=`, or its `p=` if there is no `sp=`. If it returns two, you effectively have none. If it says `p=none`, you are gathering evidence and not yet protecting anything, and if it has an `sp=` tag, read what it says. Look for a `rua=` address too: without one, nobody sends you reports, and with one, only the receivers that take part will.
+If the first returns nothing, that domain has no DMARC record of its own. For a subdomain, receivers then use the parent domain's record, so run it there and read its `sp=`, or its `p=` if there is no `sp=`. If it returns two DMARC records, both starting `v=DMARC1`, you effectively have none. If it says `p=none`, you are gathering evidence and not yet protecting anything, and if it has an `sp=` tag, read what it says. Look for a `rua=` address too: without one, nobody sends you reports, and with one, only the receivers that take part will.
 
 Then count the lookups in your SPF record. Every `include:`, `a`, `mx`, `ptr`, `exists` and `redirect=` costs one, and so does each of those inside the records an include pulls in. One over the limit fails as quietly as mine did.

@@ -30,7 +30,7 @@ The carousel PDF is built from the same SVGs, so its text stays vector. Rebuild 
 python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-2 "SigKollect log 2: Five events, none found by a control." events-ledger finding-evidence
 ```
 
-`tasks/` is gitignored; if the script is gone, put the PNGs into a PDF in any tool, one per page, in the order above. The IAM ⅃AWA⅃ LTD wordmark on the cards comes from `tasks/linkedin-wordmark.py` (real L's flipped with `scale(-1 1)`).
+`tasks/` is gitignored; if the script is gone, put the PNGs into a PDF in any tool, one per page, in the order above. The IAM ⅃AWA⅃ LTD wordmark on the cards comes from `tasks/linkedin_wordmark.py` (real L's flipped with `scale(-1 1)`).
 
 Document title (LinkedIn asks for one when you upload `carousel.pdf`, 58 characters at most; it is also the PDF's own title): **SigKollect log 2: Five events, none found by a control.**
 
@@ -84,7 +84,7 @@ A kraft-paper card headed "Finding and evidence" and "Decision D-27". The headli
 ## Related
 
 - Earlier: [Part 1, what I'm building](../sigkollect-build-log-1/post.md)
-- Next: Part 3, the gap analysis (link added when it is posted)
+- Next: [Part 3, the gap analysis](../sigkollect-build-log-3/post.md)
 
 ## Claims
 
