@@ -9,7 +9,7 @@ status: draft
 
 # LinkedIn: SigKollect build log, part 5
 
-Post as a document (carousel): upload `carousel.pdf` (2 pages: row 19, then the real page 14 of the pack). Fallback: a two-image post with `row-19.png`, then `page-14.png` (both 2160×2700, 4:5 portrait). No first comment needed. Images: SVG sources here, made by `tasks/linkedin-cards-456.py`; render each SVG to PNG with headless Chrome (same command as part 1), then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-5 "SigKollect log 5: The questionnaire went to Sales." row-19 page-14`. Next in the series: part 6, the risk appetite. `tasks/` is gitignored; if the script is gone, put the PNGs into a PDF in any tool, one per page, in the order above.
+Post as a document (carousel): upload `carousel.pdf` (2 pages: row 19, then the real page 14 of the pack). Fallback: a two-image post with `row-19.png`, then `page-14.png` (both 2160×2700, 4:5 portrait). LinkedIn takes only a title for a document, no alt text, so post the page descriptions below straight after publishing: page 1 as the first comment, page 2 as a reply to it. Images: SVG sources here, made by `tasks/linkedin-cards-456.py`; render each SVG to PNG with headless Chrome (same command as part 1), then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-5 "SigKollect log 5: The questionnaire went to Sales." row-19 page-14`. Next in the series: part 6, the risk appetite. `tasks/` is gitignored; if the script is gone, put the PNGs into a PDF in any tool, one per page, in the order above.
 
 Document title (LinkedIn asks for one when you upload `carousel.pdf`, 58 characters at most; it is also the PDF's own title): **SigKollect log 5: The questionnaire went to Sales.**
 
@@ -31,15 +31,15 @@ Part 6 is the risk appetite, and the $100,000 limit that turned out to mean $1.2
 #CyberSecurity #GRC #SecurityGovernance #InformationSecurity #SigKollectBuildLog
 ```
 
-## Image alt text (LinkedIn: Add alt text, one per image)
+## Page descriptions (comments for the document; alt text for the image fallback)
 
-Image 1, `row-19.png`:
+Page 1, `row-19.png`:
 
 ```text
 A card on squared paper, headed "RACI, row 19". The headline reads "The questionnaire went to Sales." Under it: "The first RACI had no column for Sales." Row 19, "Answer a customer's security questionnaire", is shown as a small table: CEO, I; security lead, A/R; CTO, C; Head of Compliance, C; Head of Sales, R. The Head of Sales column is marked with yellow highlighter and the note "added in review". A key explains each letter: A/R, the security lead owns the answers and writes them; R, Sales sends them; C, the CTO and Head of Compliance are asked first; I, the CEO is told after. A banner reads "Exactly one A in each row." Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 5.
 ```
 
-Image 2, `page-14.png`:
+Page 2, `page-14.png`:
 
 ```text
 A card headed "The real page: page 14 of 44". The headline reads "20 activities. 12 roles. One A in every row." Below it, a screenshot of the full RACI matrix from the SigKollect governance pack: rows 1 to 19 with 10a and 10b, and columns Board, CEO, SC, SL, CTO, HoE, IT, HoP, HoC, HoS, SO and Staff. Row 19 and the HoS column are outlined in yellow. Caption: "Outlined: row 19 and the Head of Sales column, added in review. Screenshot of the published pack. Nothing on the page is edited." Three rules: Rule 1, exactly one A in each row. Rule 2, at least one R in each row. Rule 5, whoever does the work is not the only one who checks it. Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 5.

@@ -9,7 +9,7 @@ status: draft
 
 # LinkedIn: SigKollect build log, part 9
 
-Post as a document (carousel): upload `carousel.pdf` (2 pages: where each class of data may go, then how AI was used on this programme). Fallback: a two-image post with `data-classes.png`, then `how-ai-was-used.png` (both 2160×2700, 4:5 portrait). No first comment needed. Images: SVG sources here, made by `tasks/linkedin-cards-789.py`; render each SVG to PNG with headless Chrome, then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-9 "SigKollect log 9: A prompt is a disclosure." data-classes how-ai-was-used`. Next in the series: part 10, primary texts over assumptions. `tasks/` is gitignored; if the script is gone, put the PNGs into a PDF in any tool, one per page, in the order above.
+Post as a document (carousel): upload `carousel.pdf` (2 pages: where each class of data may go, then how AI was used on this programme). Fallback: a two-image post with `data-classes.png`, then `how-ai-was-used.png` (both 2160×2700, 4:5 portrait). LinkedIn takes only a title for a document, no alt text, so post the page descriptions below straight after publishing: page 1 as the first comment, page 2 as a reply to it. Images: SVG sources here, made by `tasks/linkedin-cards-789.py`; render each SVG to PNG with headless Chrome, then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-9 "SigKollect log 9: A prompt is a disclosure." data-classes how-ai-was-used`. Next in the series: part 10, primary texts over assumptions. `tasks/` is gitignored; if the script is gone, put the PNGs into a PDF in any tool, one per page, in the order above.
 
 Document title (LinkedIn asks for one when you upload `carousel.pdf`, 58 characters at most; it is also the PDF's own title): **SigKollect log 9: A prompt is a disclosure.**
 
@@ -33,15 +33,15 @@ Part 10 is the regulatory assessment, and three assumptions the primary legal te
 #CyberSecurity #GRC #AIGovernance #AISecurity #SigKollectBuildLog
 ```
 
-## Image alt text (LinkedIn: Add alt text, one per image)
+## Page descriptions (comments for the document; alt text for the image fallback)
 
-Image 1, `data-classes.png`:
+Page 1, `data-classes.png`:
 
 ```text
 A card in a terminal style: dark background, green and amber monospace text, headed "AI use policy, section 6". The headline reads "A prompt is a disclosure." Four rows, one per data class, each showing where that data may go. Restricted (card data, BVN, NIN, bank details, secrets, incident details): only a SigKollect-controlled model, such as one in its own Azure tenant. Confidential (customer and staff records, contracts, source code): approved tools whose register entry allows it. Internal: approved AI tools. Public: any AI tool. A red line: "Secrets: never. Pasted by mistake? Rotate it and tell the security lead within 1 hour." Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 9.
 ```
 
-Image 2, `how-ai-was-used.png`:
+Page 2, `how-ai-was-used.png`:
 
 ```text
 The same terminal style, headed "Disclosure". The headline reads "How AI was used on this programme." Two columns. "The agent drafted, I decided the open points": the charter, the KPIs, the AI use policy, the regulatory assessment. "I did the first pass, the agent reviewed": the RACI letters, the risk appetite, the framework scores, the cadence. A note under them: "Gap analysis: I wrote the first rows, the agent completed the rest." Three checks below: every decision logged with who made it; every legal claim checked against the primary text; every document through automated review before publishing. Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 9.

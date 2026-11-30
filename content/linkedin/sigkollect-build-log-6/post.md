@@ -9,7 +9,7 @@ status: draft
 
 # LinkedIn: SigKollect build log, part 6
 
-Post as a document (carousel): upload `carousel.pdf` (2 pages: the receipt, then the appetite scale and its two rules). Fallback: a two-image post with `receipt.png`, then `appetite-scale.png` (both 2160×2700, 4:5 portrait). No first comment needed. Images: SVG sources here, made by `tasks/linkedin-cards-456.py`; render each SVG to PNG with headless Chrome (same command as part 1), then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-6 "SigKollect log 6: A monthly limit is a yearly budget." receipt appetite-scale`. Next in the series: part 7, the framework choice. `tasks/` is gitignored; if the script is gone, put the PNGs into a PDF in any tool, one per page, in the order above.
+Post as a document (carousel): upload `carousel.pdf` (2 pages: the receipt, then the appetite scale and its two rules). Fallback: a two-image post with `receipt.png`, then `appetite-scale.png` (both 2160×2700, 4:5 portrait). LinkedIn takes only a title for a document, no alt text, so post the page descriptions below straight after publishing: page 1 as the first comment, page 2 as a reply to it. Images: SVG sources here, made by `tasks/linkedin-cards-456.py`; render each SVG to PNG with headless Chrome (same command as part 1), then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-6 "SigKollect log 6: A monthly limit is a yearly budget." receipt appetite-scale`. Next in the series: part 7, the framework choice. `tasks/` is gitignored; if the script is gone, put the PNGs into a PDF in any tool, one per page, in the order above.
 
 Document title (LinkedIn asks for one when you upload `carousel.pdf`, 58 characters at most; it is also the PDF's own title): **SigKollect log 6: A monthly limit is a yearly budget.**
 
@@ -31,15 +31,15 @@ Part 7 is the framework choice, where my own scoring put ISO 27001 first and Sig
 #CyberSecurity #GRC #RiskManagement #SecurityGovernance #SigKollectBuildLog
 ```
 
-## Image alt text (LinkedIn: Add alt text, one per image)
+## Page descriptions (comments for the document; alt text for the image fallback)
 
-Image 1, `receipt.png`:
+Page 1, `receipt.png`:
 
 ```text
 A paper receipt on a dark desk. Above it, the headline: "A monthly limit is a yearly budget." The receipt is headed IAM LAWAL LTD, "Risk appetite, row 4, financial loss from security events". First pass: limit per month $100,000, times 12 months, per year $1,200,000, 20% of revenue. A red stamp across it reads "Revised". Final: per event $50,000, per year $100,000, 1.7% of revenue, accepted by the CFO. Footer: revenue about $6,000,000 a year, prepared by Lawal Oyinlola, SigKollect build log, Part 6, and a barcode.
 ```
 
-Image 2, `appetite-scale.png`:
+Page 2, `appetite-scale.png`:
 
 ```text
 A dark card headed "Seven categories. One scale." It shows the figure from the SigKollect governance pack: the appetite scale from averse to eager, with the seven categories placed on it. Customer and merchant data and legal and regulatory compliance at averse; availability, financial loss, third parties and reputation at minimal; technology change, including AI, at open. The figure itself notes: "When a risk fits two categories, the lower appetite wins. An AI feature that reads customer data is handled under row 1, not row 6." Below, two rules. "Every category names one person who may accept a risk in it. Customer data: the CEO only. Financial loss: the CFO. Technology change: the CTO." "Zero tolerance is not a threshold of zero. Zero is the outcome: no confirmed exposure. The threshold, 4, is the risk that may remain." Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 6.

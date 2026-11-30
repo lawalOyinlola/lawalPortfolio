@@ -9,7 +9,7 @@ status: draft
 
 # LinkedIn: SigKollect build log, part 12
 
-Post as a document (carousel): upload `carousel.pdf` (2 pages: the loop as a pull request diff, then what the reviews caught and the one finding declined). Fallback: a two-image post with `the-loop.png`, then `review-ledger.png` (both 2160×2700, 4:5 portrait). No first comment needed. Images: SVG sources here, made by `tasks/linkedin-cards-1012.py`; render each SVG to PNG with headless Chrome, then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-12 "SigKollect log 12: The reviewer found a loop." the-loop review-ledger`. Next: the log goes live with lab 2, the risk register. `tasks/` is gitignored; if the script is gone, put the PNGs into a PDF in any tool, one per page, in the order above.
+Post as a document (carousel): upload `carousel.pdf` (2 pages: the loop as a pull request diff, then what the reviews caught and the one finding declined). Fallback: a two-image post with `the-loop.png`, then `review-ledger.png` (both 2160×2700, 4:5 portrait). Post the links below as the first comment. LinkedIn takes only a title for a document, no alt text, so also post the page descriptions: page 1 as a second comment, page 2 as a reply to it. Images: SVG sources here, made by `tasks/linkedin-cards-1012.py`; render each SVG to PNG with headless Chrome, then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-12 "SigKollect log 12: The reviewer found a loop." the-loop review-ledger`. Next: the log goes live with lab 2, the risk register. `tasks/` is gitignored; if the script is gone, put the PNGs into a PDF in any tool, one per page, in the order above.
 
 Document title (LinkedIn asks for one when you upload `carousel.pdf`, 58 characters at most; it is also the PDF's own title): **SigKollect log 12: The reviewer found a loop.**
 
@@ -44,15 +44,15 @@ The case study: https://github.com/lawalOyinlola/cybersecurity-portfolio/tree/ma
 The 44-page governance pack (PDF): https://github.com/lawalOyinlola/cybersecurity-portfolio/blob/main/labs/sigkollect-governance/sigkollect-governance-pack-v1.1.pdf
 ```
 
-## Image alt text (LinkedIn: Add alt text, one per image)
+## Page descriptions (comments for the document; alt text for the image fallback)
 
-Image 1, `the-loop.png`:
+Page 1, `the-loop.png`:
 
 ```text
 A light card styled as a pull request diff, headed "Files changed: 04-risk-appetite.md". The headline reads "The reviewer found a loop. The CEO approved the CEO." Two context lines: "Nobody approves their own acceptance. If the approver also prepared it, their line manager approves it". A removed line in red: "instead. For an executive, that is the CEO. This follows RACI rule 5." An added line in green: "instead. For an executive, that is the CEO. For the CEO, it is the board. This follows RACI rule 5." A review comment from "AI reviewer": "A CEO-prepared acceptance is sent back to the CEO. The approval loops to the person who prepared it." A resolved marker: "Fixed. Charter and RACI note updated to match." Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 12.
 ```
 
-Image 2, `review-ledger.png`:
+Page 2, `review-ledger.png`:
 
 ```text
 The same pull request style, headed "Review findings, four pull requests". The headline reads "Most findings were right. One was not." Accepted findings, each with a green tick: the Cybercrimes Act, report immediately, 72 hours is the offence point; the self-approval loop ends at the board; leaver removal proven by a timestamped record; all three GAID Article 33(4) triggers, every relevant authority; the processor's notice under the NDPA, not only the GDPR; affected people, the clock starts on awareness. One declined finding with a red cross: "The clock starts at occurrence." Reason: "Section 21(3) as amended says detection." Footer: "Every legal finding checked against the statute before anything changed." Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 12.
