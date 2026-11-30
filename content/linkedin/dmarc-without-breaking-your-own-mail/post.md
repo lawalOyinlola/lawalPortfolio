@@ -34,7 +34,7 @@ One honest caveat: every report came from Google, so Outlook and company inboxes
 
 Check your own door in under a minute:
 
-dig +short TXT _dmarc.yourdomain.com
+dig +short TXT _dmarc.[yourdomain].com
 
 Nothing back means no bouncer at that door, and for a subdomain, check the main domain's door too. Two DMARC records mean no bouncer either. And p=none means yours is still taking notes.
 
@@ -57,7 +57,7 @@ The full write-up, including the rollback plan and what the reports did not prov
 
 ## Notes
 
-**Posted 2026-11-11** (about 11:26 Lagos time, read from the post's activity ID). Moved here from `tasks/` on 2026-11-30.
+**Posted 2026-11-11** (about 11:26 Lagos time, read from the post's activity ID). **Edited live 2026-11-30** with the corrected copy above. Moved here from `tasks/` on 2026-11-30.
 
 **The opening is a figure, not a fact.** The bouncer who checks IDs and lets everyone in is what p=none does,
 in a form a non-email reader gets at once. The closing lines pay it off: two bouncers arguing, one taking notes.
@@ -77,9 +77,9 @@ provider trap. All are in the blog.
 ## Review notes (2026-11-30, after posting)
 
 A review of PR #140 found five places where the posted text was simpler than the standard. The copy
-block above is the corrected text, edited on 2026-11-30, for Lawal to paste into the live post (Edit
-post on LinkedIn). Until that is done, the live post still reads as first posted. The changed
-paragraphs, as first posted on 2026-11-11:
+block above is the corrected text. Lawal edited the live post to match on 2026-11-30, and wrote the
+domain in the dig line as `[yourdomain]` so it reads as a placeholder. The changed paragraphs, as
+first posted on 2026-11-11:
 
 - "But it tells every inbox to deliver mail that fails authentication as if it had passed, so anyone
   could have sent a password reset in my app's name with their own link in it."
@@ -88,6 +88,7 @@ paragraphs, as first posted on 2026-11-11:
 - "Under reject that matters, because a failing message does not land in spam. It just never
   arrives."
 - "Nothing back means no bouncer. Two records mean no bouncer either. ..."
+- The dig line read `_dmarc.yourdomain.com`.
 
 Why each changed:
 
