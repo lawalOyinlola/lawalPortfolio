@@ -1,0 +1,49 @@
+<svg viewBox="0 0 1080 1350" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" font-family="Helvetica, Arial, sans-serif">
+<rect width="1080" height="1350" fill="#26262a"/>
+<text x="80" y="100" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="700" fill="#f2b84b" text-anchor="start" letter-spacing="3">RISK APPETITE</text>
+<text x="1000" y="100" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="400" fill="#a9a9b0" text-anchor="end" >SigKollect build log · Part 6</text>
+<text x="80" y="196" font-family="Helvetica, Arial, sans-serif" font-size="66" font-weight="700" fill="#f4f1ea" text-anchor="start" letter-spacing="-1">A monthly limit</text>
+<text x="80" y="272" font-family="Helvetica, Arial, sans-serif" font-size="66" font-weight="700" fill="#f2b84b" text-anchor="start" letter-spacing="-1">is a yearly budget.</text>
+<path d="M 225 352 L 875 352 L 875 1212 L 225 1212 Z" fill="#000" opacity="0.35"/>
+<path d="M 215 340 L 865 340 L 865 1200 L 840 1186 L 815 1200 L 790 1186 L 765 1200 L 740 1186 L 715 1200 L 690 1186 L 665 1200 L 640 1186 L 615 1200 L 590 1186 L 565 1200 L 540 1186 L 515 1200 L 490 1186 L 465 1200 L 440 1186 L 415 1200 L 390 1186 L 365 1200 L 340 1186 L 315 1200 L 290 1186 L 265 1200 L 240 1186 L 215 1200 L 215 1200 Z" fill="#fbfaf6"/>
+<g aria-label="IAM LAWAL LTD" role="img"><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="30" font-weight="700" fill="#232323" text-anchor="middle" transform="translate(408.0 410)">I</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="30" font-weight="700" fill="#232323" text-anchor="middle" transform="translate(430.0 410)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="30" font-weight="700" fill="#232323" text-anchor="middle" transform="translate(452.0 410)">M</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="30" font-weight="700" fill="#232323" text-anchor="middle" transform="translate(496.0 410) scale(-1 1)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="30" font-weight="700" fill="#232323" text-anchor="middle" transform="translate(518.0 410)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="30" font-weight="700" fill="#232323" text-anchor="middle" transform="translate(540.0 410)">W</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="30" font-weight="700" fill="#232323" text-anchor="middle" transform="translate(562.0 410)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="30" font-weight="700" fill="#232323" text-anchor="middle" transform="translate(584.0 410) scale(-1 1)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="30" font-weight="700" fill="#232323" text-anchor="middle" transform="translate(628.0 410)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="30" font-weight="700" fill="#232323" text-anchor="middle" transform="translate(650.0 410)">T</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="30" font-weight="700" fill="#232323" text-anchor="middle" transform="translate(672.0 410)">D</text></g>
+<text x="540.0" y="446" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="19" font-weight="400" fill="#232323" text-anchor="middle" >Risk appetite · row 4</text>
+<text x="540.0" y="472" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="19" font-weight="400" fill="#232323" text-anchor="middle" >Financial loss from security events</text>
+<text x="540.0" y="506" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="16" font-weight="400" fill="#232323" text-anchor="middle" >- - - - - - - - - - - - - - - - - - - - - - - - - - </text>
+<text x="255" y="546" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="21" font-weight="700" fill="#232323" text-anchor="start" xml:space="preserve">FIRST PASS</text>
+<text x="255" y="580" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="21" font-weight="400" fill="#232323" text-anchor="start" xml:space="preserve">Limit / month ................... $100,000</text>
+<text x="255" y="614" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="21" font-weight="400" fill="#232323" text-anchor="start" xml:space="preserve">x 12 months</text>
+<text x="255" y="648" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="21" font-weight="700" fill="#232323" text-anchor="start" xml:space="preserve">Per year ...................... $1,200,000</text>
+<text x="255" y="682" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="21" font-weight="400" fill="#232323" text-anchor="start" xml:space="preserve">Share of revenue ..................... 20%</text>
+<g transform="rotate(-8 690.0 526)" opacity="0.9"><rect x="590.0" y="494" width="200" height="60" rx="6" fill="#fbfaf6" stroke="#c0392b" stroke-width="5"/><text x="690.0" y="536" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="30" font-weight="700" fill="#c0392b" text-anchor="middle" letter-spacing="4">REVISED</text></g>
+<text x="540.0" y="722" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="16" font-weight="400" fill="#232323" text-anchor="middle" >- - - - - - - - - - - - - - - - - - - - - - - - - - </text>
+<text x="255" y="762" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="21" font-weight="700" fill="#232323" text-anchor="start" xml:space="preserve">FINAL</text>
+<text x="255" y="796" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="21" font-weight="700" fill="#232323" text-anchor="start" xml:space="preserve">Per event ........................ $50,000</text>
+<text x="255" y="830" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="21" font-weight="700" fill="#232323" text-anchor="start" xml:space="preserve">Per year ........................ $100,000</text>
+<text x="255" y="864" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="21" font-weight="400" fill="#232323" text-anchor="start" xml:space="preserve">Share of revenue .................... 1.7%</text>
+<text x="255" y="898" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="21" font-weight="400" fill="#232323" text-anchor="start" xml:space="preserve">Accepted by .......................... CFO</text>
+<text x="540.0" y="938" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="16" font-weight="400" fill="#232323" text-anchor="middle" >- - - - - - - - - - - - - - - - - - - - - - - - - - </text>
+<text x="540.0" y="976" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="400" fill="#232323" text-anchor="middle" >Revenue: about $6,000,000 a year</text>
+<text x="540.0" y="1004" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="400" fill="#232323" text-anchor="middle" >Prepared by Lawal Oyinlola</text>
+<text x="540.0" y="1032" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="400" fill="#232323" text-anchor="middle" >SigKollect build log · Part 6</text>
+<rect x="370.0" y="1058" width="7.8" height="54" fill="#232323"/>
+<rect x="384.8" y="1058" width="5.2" height="54" fill="#232323"/>
+<rect x="397.0" y="1058" width="10.4" height="54" fill="#232323"/>
+<rect x="417.0" y="1058" width="2.6" height="54" fill="#232323"/>
+<rect x="431.8" y="1058" width="2.6" height="54" fill="#232323"/>
+<rect x="441.40000000000003" y="1058" width="5.2" height="54" fill="#232323"/>
+<rect x="461.40000000000003" y="1058" width="2.6" height="54" fill="#232323"/>
+<rect x="473.6" y="1058" width="7.8" height="54" fill="#232323"/>
+<rect x="488.40000000000003" y="1058" width="5.2" height="54" fill="#232323"/>
+<rect x="500.6" y="1058" width="2.6" height="54" fill="#232323"/>
+<rect x="515.4000000000001" y="1058" width="5.2" height="54" fill="#232323"/>
+<rect x="527.6" y="1058" width="10.4" height="54" fill="#232323"/>
+<rect x="545.0" y="1058" width="5.2" height="54" fill="#232323"/>
+<rect x="559.8" y="1058" width="2.6" height="54" fill="#232323"/>
+<rect x="574.5999999999999" y="1058" width="2.6" height="54" fill="#232323"/>
+<rect x="586.7999999999998" y="1058" width="2.6" height="54" fill="#232323"/>
+<rect x="604.1999999999998" y="1058" width="5.2" height="54" fill="#232323"/>
+<rect x="616.3999999999997" y="1058" width="2.6" height="54" fill="#232323"/>
+<rect x="631.1999999999997" y="1058" width="5.2" height="54" fill="#232323"/>
+<rect x="645.9999999999997" y="1058" width="2.6" height="54" fill="#232323"/>
+</svg>
