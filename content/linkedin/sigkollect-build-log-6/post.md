@@ -9,7 +9,7 @@ status: draft
 
 # LinkedIn: SigKollect build log, part 6
 
-Post as a document (carousel): upload `carousel.pdf` (2 pages: the receipt, then the appetite scale and its two rules). Fallback: a two-image post with `receipt.png`, then `appetite-scale.png` (both 2160×2700, 4:5 portrait). No first comment needed. Images: SVG sources here, made by `tasks/linkedin-cards-456.py`; render each SVG to PNG with headless Chrome (same command as part 1), then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-6 "SigKollect log 6: A monthly limit is a yearly budget." receipt appetite-scale`. Next in the series: part 7, the framework choice.
+Post as a document (carousel): upload `carousel.pdf` (2 pages: the receipt, then the appetite scale and its two rules). Fallback: a two-image post with `receipt.png`, then `appetite-scale.png` (both 2160×2700, 4:5 portrait). No first comment needed. Images: SVG sources here, made by `tasks/linkedin-cards-456.py`; render each SVG to PNG with headless Chrome (same command as part 1), then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-6 "SigKollect log 6: A monthly limit is a yearly budget." receipt appetite-scale`. Next in the series: part 7, the framework choice. `tasks/` is gitignored; if the script is gone, put the PNGs into a PDF in any tool, one per page, in the order above.
 
 Document title (LinkedIn asks for one when you upload `carousel.pdf`, 58 characters at most; it is also the PDF's own title): **SigKollect log 6: A monthly limit is a yearly budget.**
 
@@ -24,7 +24,7 @@ The monthly limit was the row that taught me the most. SigKollect earns about $6
 
 Two rules hold the table together. When a risk fits two categories, the lower appetite wins, so a new AI feature that reads customer data is judged as customer data, not as innovation. And zero tolerance doesn't mean a threshold of zero. Zero is about the outcome, no confirmed exposure, while the threshold is about the risk that may remain, because no system that holds data is ever risk-free.
 
-If your appetite has a limit per month or per quarter, multiply it out to a year and compare it with revenue. That is the number your board actually approved.
+If your appetite has a limit per month or per quarter, multiply it out to a year and compare it with revenue. That is the yearly exposure your board actually allowed, unless another limit caps it.
 
 Part 7 is the framework choice, where my own scoring put ISO 27001 first and SigKollect still went with NIST CSF 2.0.
 
