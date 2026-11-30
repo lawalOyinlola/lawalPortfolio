@@ -9,7 +9,7 @@ status: draft
 
 # LinkedIn: SigKollect build log, part 8
 
-Post as a document (carousel): upload `carousel.pdf` (2 pages: fourteen measures with five lit, then the board's five questions). Fallback: a two-image post with `fourteen-five.png`, then `board-questions.png` (both 2160×2700, 4:5 portrait). No first comment needed. Images: SVG sources here, made by `tasks/linkedin-cards-789.py`; render each SVG to PNG with headless Chrome, then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-8 "SigKollect log 8: 14 measures, the board sees 5." fourteen-five board-questions`. Next in the series: part 9, the AI use policy. `tasks/` is gitignored; if the script is gone, put the PNGs into a PDF in any tool, one per page, in the order above.
+Post as a document (carousel): upload `carousel.pdf` (2 pages: fourteen measures with five lit, then the board's five questions). Fallback: a two-image post with `fourteen-five.png`, then `board-questions.png` (both 2160×2700, 4:5 portrait). LinkedIn takes only a title for a document, no alt text, so post the page descriptions below straight after publishing: page 1 as the first comment, page 2 as a reply to it. Images: SVG sources here, made by `tasks/linkedin-cards-789.py`; render each SVG to PNG with headless Chrome, then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-8 "SigKollect log 8: 14 measures, the board sees 5." fourteen-five board-questions`. Next in the series: part 9, the AI use policy. `tasks/` is gitignored; if the script is gone, put the PNGs into a PDF in any tool, one per page, in the order above.
 
 Document title (LinkedIn asks for one when you upload `carousel.pdf`, 58 characters at most; it is also the PDF's own title): **SigKollect log 8: 14 measures, the board sees 5.**
 
@@ -35,18 +35,18 @@ Part 9 is the AI use policy, and how AI was used to build this programme.
 #CyberSecurity #GRC #SecurityGovernance #SecurityMetrics #SigKollectBuildLog
 ```
 
-## Image alt text (LinkedIn: Add alt text, one per image)
+## Page descriptions (comments for the document; alt text for the image fallback)
 
-Image 1, `fourteen-five.png`:
+Page 1, `fourteen-five.png`:
 
 ```text
-A cream annual-report page with a burgundy accent, headed "Governance KPIs". The headline reads "14 measures. The board sees 5." Fourteen numbered tiles in a grid. Five are filled in burgundy and marked "board": 1, charter objectives on track; 2, risks above the appetite without a decision; 6, MFA on systems with customer data; 12, regulator notifications on time; 14, customer questionnaires answered on time. The other nine are outlined and marked with where they go instead: 3, core policies approved; 4, suppliers assessed; 5, systems with a named owner; 7, leaver access removed on time; 8, access review complete; 9, critical vulnerabilities fixed on time; 10, training complete; 11, suspected incidents reported on time; 13, unplanned downtime. Footer: "Three directors. About 15 minutes for security. Five slides." Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 8.
+A cream annual-report page with a burgundy accent, headed "Governance KPIs". The headline reads "14 measures. The board sees 5." Fourteen numbered tiles in a grid. Five are filled in burgundy and marked "board": 1, charter objectives on track; 2, risks above the appetite without a decision; 6, MFA on systems with customer data; 12, regulator notifications on time; 14, customer questionnaires answered on time. The other nine are outlined and marked with where they go instead: 3, core policies approved, steering committee; 4, suppliers assessed, risk review; 5, systems with a named owner, risk review; 7, leaver access removed on time, risk review; 8, access review complete, steering committee; 9, critical fixes on time, risk review; 10, training complete, steering committee; 11, incidents reported within 1 hour, incident review; 13, unplanned downtime, steering committee. Footer: "Three directors. About 15 minutes for security. Five slides." Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 8.
 ```
 
-Image 2, `board-questions.png`:
+Page 2, `board-questions.png`:
 
 ```text
-The same annual-report style, headed "What the board asks". The headline reads "Five questions. One measure each." Five rows: Is the programme on track? Measure 1, charter objectives on track, 8 of 8 green by 30 April 2027. Is any risk waiting for us? Measure 2, risks above the appetite waiting more than 30 days, target 0. Is customer data protected? Measure 6, MFA on systems with customer data, 100%. Are we meeting the law? Measure 12, regulator notifications on time, 100%. Are customers getting answers? Measure 14, questionnaires answered within 15 working days, 100%. A rule at the foot: "Two months off target: it goes to the steering committee as a decision, not an update." Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 8.
+The same annual-report style, headed "What the board asks". The headline reads "Five questions. One measure each." Five rows: Is the programme on track? Measure 1, charter objectives on track, 8 of 8 green by 30 April 2027. Is any risk waiting for us? Measure 2, risks above the appetite waiting more than 30 days, target 0. Is customer data protected? Measure 6, MFA on systems with customer data, target 100%. Are we meeting the law? Measure 12, regulator notifications on time, target 100%. Are customers getting answers? Measure 14, questionnaires answered within 15 working days, target 100%. A rule at the foot: "Two months off target: it goes to the steering committee as a decision, not an update." Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 8.
 ```
 
 ## Notes
