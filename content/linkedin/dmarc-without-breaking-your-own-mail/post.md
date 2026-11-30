@@ -68,11 +68,33 @@ concrete harm a non-email person understands, and the closing line returns to it
 **The Google-only limit stays in.** It is the line that makes the 3,718 figure trustworthy, and it
 sets up why reject is less forgiving than quarantine.
 
-**The check is root-domain only.** For a subdomain an empty result falls back to the parent's
-record, which the blog explains. The post says "root domain" instead of spending a paragraph on it.
+**The check is meant for the organisational domain.** For a subdomain an empty result falls back to the parent's
+record, which the blog explains. The post itself says `yourdomain.com` and does not spell this out (see the review notes).
 
 **Held back:** alignment, `rua=`, the 60-second TTL rollback, RFC 9989 and `pct`, the second
 provider trap. All are in the blog.
+
+## Review notes (2026-11-30, after posting)
+
+The copy block above is the text as posted on 2026-11-11, so it stays unchanged. A review of PR #140
+found five places where it is simpler than the standard. Use these wordings if the live post is
+edited, and in any repost:
+
+- **p=none.** It asks for no DMARC-specific action ("The Domain Owner offers no expression of
+  preference", RFC 9989 section 4.7). Receivers still apply their own filtering, so failing mail can
+  still be rejected or sent to spam. The post's "deliver it as if it had passed" overstates this.
+- **sp=none.** It sets the policy for existing subdomains that inherit the organisational domain's
+  record. A subdomain with its own DMARC record uses that record, and non-existent subdomains follow
+  `np` when it is set (RFC 9989 section 4.7, `sp` and `np`).
+- **p=reject.** A receiver that honours the policy rejects the failing message. Final handling is
+  always the receiver's local policy (RFC 9989 section 5.4), so "it just never arrives" is the likely
+  outcome, not a guaranteed one.
+- **The dig check on a subdomain.** An empty answer for `_dmarc.sub.example.com` does not mean no
+  policy: discovery walks up to the organisational domain (RFC 9989 section 4.10). Check the
+  organisational domain too, or read "nothing back" as "no record at this name".
+- **Two records.** Two DMARC records (both starting `v=DMARC1`) are both discarded (RFC 9989 section
+  4.10, step 2). An unrelated TXT record at the same name is discarded on its own and does not stop
+  the DMARC record from working.
 
 ## Claims in this post, and where they are checked
 
