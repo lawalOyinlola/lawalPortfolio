@@ -9,7 +9,7 @@ status: draft
 
 # LinkedIn: SigKollect build log, part 9
 
-Post as a document (carousel): upload `carousel.pdf` (2 pages: where each class of data may go, then how AI was used on this programme). Fallback: a two-image post with `data-classes.png`, then `how-ai-was-used.png` (both 2160×2700, 4:5 portrait). No first comment needed. Images: SVG sources here, made by `tasks/linkedin-cards-789.py`; render each SVG to PNG with headless Chrome, then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-9 "SigKollect log 9: A prompt is a disclosure." data-classes how-ai-was-used`. Next in the series: part 10, primary texts over assumptions.
+Post as a document (carousel): upload `carousel.pdf` (2 pages: where each class of data may go, then how AI was used on this programme). Fallback: a two-image post with `data-classes.png`, then `how-ai-was-used.png` (both 2160×2700, 4:5 portrait). No first comment needed. Images: SVG sources here, made by `tasks/linkedin-cards-789.py`; render each SVG to PNG with headless Chrome, then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-9 "SigKollect log 9: A prompt is a disclosure." data-classes how-ai-was-used`. Next in the series: part 10, primary texts over assumptions. `tasks/` is gitignored; if the script is gone, put the PNGs into a PDF in any tool, one per page, in the order above.
 
 Document title (LinkedIn asks for one when you upload `carousel.pdf`, 58 characters at most; it is also the PDF's own title): **SigKollect log 9: A prompt is a disclosure.**
 
@@ -26,7 +26,7 @@ The first principle is that a person owns every AI output, so here is how AI was
 
 This is a starting policy for a 150-person company. It doesn't settle how the EU AI Act applies, which sits in the regulatory assessment instead.
 
-Try one check: list the AI tools your team actually uses and the accounts they sign in with. Any tool used through a personal account is outside every rule your policy has.
+Try one check: list the AI tools your team actually uses and the accounts they sign in with. Any tool used through a personal account sits outside every control the company manages, even where the policy forbids it.
 
 Part 10 is the regulatory assessment, and three assumptions the primary legal texts overturned.
 
