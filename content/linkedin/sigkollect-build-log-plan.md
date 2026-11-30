@@ -9,7 +9,9 @@ Rules for every part:
   delivers by name.
 - Check each fact against its source before drafting. Each post file keeps a claims table.
 - Say who decided what. Many lab 1 choices were the agent's recommendation, accepted by Lawal (see
-  `labs_infra/programme/decisions.md`). A post must not claim sole authorship of those. Part 9
+  `labs_infra/programme/decisions.md`, in the private workspace repository
+  `lawalOyinlola/sigkollect-workspace`; the public account of who decided what is
+  `labs/sigkollect-governance/analysis.md` in cybersecurity-portfolio). A post must not claim sole authorship of those. Part 9
   says plainly how AI was used to build the pack.
 - No hashtag `#LearningInPublic`. Credit IAM ⅃AWA⅃ LTD on the images.
 - Cadence: daily, or five days a week (Lawal, 2026-11-26). Parts 2 to 12 then take about two weeks.
@@ -34,5 +36,6 @@ After part 12 the log is live: lab 2 (risk register) posts follow the work as it
 
 Open choices for Lawal:
 
-- Merge parts 8 and 9, or parts 10 and 11, for a shorter run (10 parts instead of 12).
+- Merge parts 8 and 9, parts 10 and 11, or both, for a shorter run (11 parts with one merge, 10 with
+  both, instead of 12).
 - Whether part 12 names CodeRabbit, or says "an automated reviewer".
