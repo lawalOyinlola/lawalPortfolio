@@ -1,0 +1,47 @@
+<svg viewBox="0 0 1080 1350" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+<defs></defs>
+<rect width="1080" height="1350" fill="#06080b"/>
+<rect x="40" y="40" width="1000" height="1270" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<path d="M 40 56 Q 40 40 56 40 L 1024 40 Q 1040 40 1040 56 L 1040 100 L 40 100 Z" fill="#161b22"/>
+<circle cx="80" cy="70" r="9" fill="#ff5f56"/><circle cx="110" cy="70" r="9" fill="#ffbd2e"/><circle cx="140" cy="70" r="9" fill="#27c93f"/>
+<text x="540" y="77" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="400" fill="#8b949e" text-anchor="middle" >sigkollect / ai-use-policy.md · section 6</text>
+<text x="990" y="77" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="16" font-weight="400" fill="#8b949e" text-anchor="end" >Part 9</text>
+<text x="80" y="160" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="400" fill="#3fb950" text-anchor="start" >$ grep -A4 "Data in prompts" ai-use-policy.md</text>
+<text x="80" y="250" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="66" font-weight="700" fill="#c9d1d9" text-anchor="start" >A prompt is</text>
+<text x="80" y="326" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="66" font-weight="700" fill="#d29922" text-anchor="start" >a disclosure.</text>
+<rect x="80" y="380" width="920" height="150" rx="8" fill="#11161d" stroke="#30363d" stroke-width="1.5"/>
+<rect x="80" y="380" width="8" height="150" fill="#f85149"/>
+<text x="108" y="420" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="22" font-weight="700" fill="#f85149" text-anchor="start" >[RESTRICTED]</text>
+<text x="108" y="458" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="19" font-weight="400" fill="#c9d1d9" text-anchor="start" >card data, BVN, NIN, bank details,</text>
+<text x="108" y="486" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="19" font-weight="400" fill="#c9d1d9" text-anchor="start" >secrets, incident details</text>
+<text x="600" y="420" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="22" font-weight="700" fill="#8b949e" text-anchor="start" >-></text>
+<text x="650" y="420" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="19" font-weight="400" fill="#c9d1d9" text-anchor="start" ></text>
+<text x="600" y="458" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#c9d1d9" text-anchor="start" >a SigKollect-controlled model only</text>
+<text x="600" y="486" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="400" fill="#8b949e" text-anchor="start" >(such as its own Azure tenant)</text>
+<rect x="80" y="548" width="920" height="150" rx="8" fill="#11161d" stroke="#30363d" stroke-width="1.5"/>
+<rect x="80" y="548" width="8" height="150" fill="#d29922"/>
+<text x="108" y="588" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="22" font-weight="700" fill="#d29922" text-anchor="start" >[CONFIDENTIAL]</text>
+<text x="108" y="626" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="19" font-weight="400" fill="#c9d1d9" text-anchor="start" >customer and staff records,</text>
+<text x="108" y="654" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="19" font-weight="400" fill="#c9d1d9" text-anchor="start" >contracts, source code</text>
+<text x="600" y="588" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="22" font-weight="700" fill="#8b949e" text-anchor="start" >-></text>
+<text x="650" y="588" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="19" font-weight="400" fill="#c9d1d9" text-anchor="start" ></text>
+<text x="600" y="626" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#c9d1d9" text-anchor="start" >approved tools whose register</text>
+<text x="600" y="654" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="400" fill="#8b949e" text-anchor="start" >entry allows it</text>
+<rect x="80" y="716" width="920" height="110" rx="8" fill="#11161d" stroke="#30363d" stroke-width="1.5"/>
+<rect x="80" y="716" width="8" height="110" fill="#3fb950"/>
+<text x="108" y="756" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="22" font-weight="700" fill="#3fb950" text-anchor="start" >[INTERNAL]</text>
+<text x="108" y="794" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="19" font-weight="400" fill="#c9d1d9" text-anchor="start" >process notes, internal documents</text>
+<text x="600" y="756" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="22" font-weight="700" fill="#8b949e" text-anchor="start" >-></text>
+<text x="650" y="756" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="19" font-weight="400" fill="#c9d1d9" text-anchor="start" >approved AI tools</text>
+<rect x="80" y="844" width="920" height="110" rx="8" fill="#11161d" stroke="#30363d" stroke-width="1.5"/>
+<rect x="80" y="844" width="8" height="110" fill="#8b949e"/>
+<text x="108" y="884" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="22" font-weight="700" fill="#8b949e" text-anchor="start" >[PUBLIC]</text>
+<text x="108" y="922" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="19" font-weight="400" fill="#c9d1d9" text-anchor="start" >published website, public API docs</text>
+<text x="600" y="884" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="22" font-weight="700" fill="#8b949e" text-anchor="start" >-></text>
+<text x="650" y="884" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="19" font-weight="400" fill="#c9d1d9" text-anchor="start" >any AI tool</text>
+<rect x="80" y="978" width="920" height="96" rx="8" fill="#2d1214" stroke="#f85149" stroke-width="2"/>
+<text x="108" y="1018" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="24" font-weight="700" fill="#f85149" text-anchor="start" >secrets: never.</text>
+<text x="108" y="1054" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="400" fill="#c9d1d9" text-anchor="start" >pasted by mistake? rotate it, tell the security lead within 1 hour.</text>
+<text x="80" y="1268" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="400" fill="#8b949e" text-anchor="start" ># Lawal Oyinlola ·</text>
+<g aria-label="IAM LAWAL LTD" role="img"><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#3fb950" text-anchor="middle" transform="translate(303.4 1268)">I</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#3fb950" text-anchor="middle" transform="translate(317.2 1268)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#3fb950" text-anchor="middle" transform="translate(331.0 1268)">M</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#3fb950" text-anchor="middle" transform="translate(358.6 1268) scale(-1 1)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#3fb950" text-anchor="middle" transform="translate(372.4 1268)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#3fb950" text-anchor="middle" transform="translate(386.2 1268)">W</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#3fb950" text-anchor="middle" transform="translate(400.0 1268)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#3fb950" text-anchor="middle" transform="translate(413.8 1268) scale(-1 1)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#3fb950" text-anchor="middle" transform="translate(441.4 1268)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#3fb950" text-anchor="middle" transform="translate(455.2 1268)">T</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#3fb950" text-anchor="middle" transform="translate(469.0 1268)">D</text></g>
+</svg>
