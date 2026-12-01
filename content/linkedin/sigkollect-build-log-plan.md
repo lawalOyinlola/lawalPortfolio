@@ -31,8 +31,14 @@ Rules for every part:
 | 10 | Primary texts over assumptions | Three assumptions the statutes overturned: the CBN framework (banks only), PCI DSS (service provider, not merchant), the Cybercrimes Act (report immediately) | Carousel: assumption, then the text | regulatory assessment, D-52, D-53, D-55 | Drafted |
 | 11 | The breach clocks | ngCERT immediately, the CBN within 24 hours (stricter reading, D-69), NDPC 72 hours, affected people on awareness, and the processor notice | Video: the 72-hour clock | doc 06, doc 09, D-61 to D-66 | Drafted |
 | 12 | Governance as code | The pack went through pull requests and automated review rounds like code. What the reviews caught. Lab 1 is published; lab 2 starts | Before and after of one fix | D-54 to D-68, PRs #35 to #37, #134 | Drafted |
+| 13 | One severe consequence is enough | Impact is the worst of five areas, not the average (R-13: reputation 4, money 3, so 4); likelihood bands name their evidence | Carousel: R-13's five areas, then the likelihood bands | scales, D-72, D-28 | Drafted (no images yet) |
+| 14 | The residual scores | "We have a control now" is not a reason to lower impact: my first residuals corrected in review; impact-5 data risks cannot reach the appetite on likelihood alone | Carousel: the corrected scores, then the impact-5 row against the threshold | D-79, D-80, D-82, D-85 | Drafted (no images yet) |
+| 15 | The baseline gap | The CIS IG1 baseline chosen in lab 1 did not cover the failures SigKollect actually had | Safeguards by implementation group | D-77 | Planned |
+| 16 | The insurance cost test | The policy failed its own cost test on the risk it was bought for, and was kept for a different reason | ALE table | `ale.md`, D-81, D-82 | Planned |
+| 17 | The board paper | Three decisions, not a status update; heat maps before and after; lab 2 published | Carousel: both heat maps | D-84, D-85, the board paper | Planned, after lab 2 is published |
 
-After part 12 the log is live: lab 2 (risk register) posts follow the work as it happens.
+After part 12 the log is live: lab 2 (risk register) posts follow the work as it happens. Parts 13 to 17
+were proposed on 2026-12-01 and accepted by Lawal.
 
 Open choices for Lawal:
 
