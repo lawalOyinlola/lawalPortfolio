@@ -70,8 +70,8 @@ it usable: the evidence that points there.
 | Score | Level | Over 12 months | Evidence that points here |
 |---|---|---|---|
 | 1 | Rare | Under 5% | No sign of it at SigKollect or at similar companies |
-| 2 | Unlikely | 5% to 20% | Seen at similar companies, not at SigKollect |
-| 3 | Possible | 20% to 50% | Attempts seen at SigKollect, or common at similar companies |
+| 2 | Unlikely | 5% to under 20% | Seen at similar companies, not at SigKollect |
+| 3 | Possible | 20% to under 50% | Attempts seen at SigKollect, or common at similar companies |
 | 4 | Likely | 50% to 80% | It happened at SigKollect in the last two years and the cause is only partly fixed |
 | 5 | Almost certain | Over 80% | It happened at SigKollect in 2026 and the cause is still open |
 
@@ -220,10 +220,12 @@ event smaller. If you cannot, put the impact back.
 
 **Goal:** a decision for every risk still above its threshold.
 
-After the residual scores, 13 risks were still above the appetite, and one finding explained most of
-them. For customer data and legal risks the threshold is 4. A risk whose worst outcome is a breach of
-restricted data for 1,000 people or more has impact 5, so even at likelihood 1 it scores 5. **No
-amount of prevention brings it within the appetite.**
+After the residual scores, 13 of the first 17 risks were still above the appetite, and one finding
+explained most of them. For customer data and legal risks the threshold is 4. A risk whose worst
+outcome is a breach of restricted data for 1,000 people or more has impact 5, so even at likelihood
+1 it scores 5. **No amount of prevention brings it within the appetite.**
+
+![Two rows of the 5 by 5 grid against a threshold of 4. Impact 4 scores 4, 8, 12, 16 and 20 across likelihood 1 to 5, and its first cell, 4, is within the threshold. Impact 5 scores 5, 10, 15, 20 and 25, and every cell is above it, even at likelihood 1.](/images/labs/sigkollect-risk-register/impact-5-row.svg)
 
 That leaves three ways out, and each risk got one or more:
 
@@ -234,8 +236,6 @@ That leaves three ways out, and each risk got one or more:
   views lowers the likelihood instead.
 - **TRANSFER.** Cyber insurance and contract clauses move the money side of a breach. They never
   move the legal duty to notify, so a transferred risk is usually accepted too.
-![Two rows of the 5 by 5 grid against a threshold of 4. Impact 4 scores 4, 8, 12, 16 and 20 across likelihood 1 to 5, and its first cell, 4, is within the threshold. Impact 5 scores 5, 10, 15, 20 and 25, and every cell is above it, even at likelihood 1.](/images/labs/sigkollect-risk-register/impact-5-row.svg)
-
 - **ACCEPT.** The board signs it, because the appetite says only the board accepts a risk above the
   threshold. Each accepted risk is reviewed at every monthly risk review and comes back to the board
   after 12 months.
@@ -244,7 +244,8 @@ That review rule replaced a fixed date. I first gave every accepted risk the sam
 June 2027, and the board paper then showed that five of them finish treatment on that same day. The
 review would have happened on the day of acceptance.
 
-The result: 7 risks within the appetite, and the rest for the board. Cutting further would need
+The result: 7 risks within the appetite, and 10 for the board. The eighteenth risk, found in step 9,
+makes it 11. Cutting further would need
 SigKollect to hold or reach less data, for example by separating the checkout from the identity and
 bank data. That is a larger project, written down and held for a later decision.
 
@@ -259,10 +260,11 @@ ALE is the loss from one event (the single loss expectancy) times how often it i
 - **a supplier breach**, to test the insurance from step 7.
 
 Write every input as a numbered assumption with its reason. Take each rate from the likelihood band
-(likelihood 2 is 5% to 20% a year, so 0.1 sits inside it). Do not use a published "average cost of a
+(likelihood 2 is 5% to under 20% a year, so 0.1 sits inside it). Do not use a published "average cost of a
 breach": those figures are vendor-reported and are not about your company. Build the loss from its
 parts instead: notification, investigation and legal costs, merchants who leave, and a penalty
-ceiling taken from the regulator's own published text rather than from an article about it.
+ceiling. Mine comes from the NDPC's FAQ page, which quotes section 48(2) of the Nigeria Data
+Protection Act, not from an article about the Act.
 
 | Risk | ALE before | ALE after | Drop | Yearly cost | Worth it on this risk alone? |
 |---|---|---|---|---|---|
@@ -343,8 +345,8 @@ in the paper. If you have to edit an output by hand, it will drift.
 The register has 18 risks, not every risk SigKollect has. The residual scores are targets: no
 action has been run, so no "done when" test has passed. The ALE covers two risks; the insurance is
 judged against the other four as a stated judgement, not a costed one. Whether Nigerian regulatory
-fines are insurable, and the penalty ceiling's wording in the Act itself, are not checked against a
-primary source. The data separation that would bring the impact-5 risks within the appetite is
+fines are insurable is not checked. The penalty ceiling was read on the NDPC's FAQ page only; the
+text of the Act itself was not re-read for it. The data separation that would bring the impact-5 risks within the appetite is
 written down, not designed.
 
 ## Lab status
