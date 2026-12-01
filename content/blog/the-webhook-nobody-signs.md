@@ -6,7 +6,9 @@ tags: [security, appsec, webdev, nestjs]
 cover: /images/blog/the-webhook-nobody-signs/coverimage.jpg
 coverAlt: "A flat poster illustration: a dark silhouette in a hat holds a letter out toward an open teal door in a terracotta brick wall, while warm light spills across the floor onto a doormat where another letter already lies. Headline: A 200 means the door is open."
 draft: false
-devto_published: false
+devto_id: 5158864
+devto_url: https://dev.to/lawaloyinlola/the-webhook-nobody-signs-1bpp
+devto_published: true
 ---
 
 Here is a request that a lot of production apps will answer with a cheerful 200:
@@ -31,9 +33,11 @@ The comparison itself is constant-time, with a length check ahead of it because 
 const secretBuf = Buffer.from(incomingSecret);
 const expectedBuf = Buffer.from(expectedSecret);
 
-if (secretBuf.length !== expectedBuf.length ||
-    !crypto.timingSafeEqual(secretBuf, expectedBuf)) {
-  throw new UnauthorizedException('Invalid webhook secret');
+if (
+  secretBuf.length !== expectedBuf.length ||
+  !crypto.timingSafeEqual(secretBuf, expectedBuf)
+) {
+  throw new UnauthorizedException("Invalid webhook secret");
 }
 ```
 
@@ -45,13 +49,13 @@ And the secret must never be logged. This is in the code as a comment, and it is
 
 The other door belongs to Meta's WhatsApp Cloud API, and here the sender is a third party, so a shared secret in a header would be the wrong shape. Meta signs each delivery instead. The request carries `X-Hub-Signature-256`, an HMAC-SHA256 of the body, keyed with an app secret that only Meta and I know. If the signature matches, the body is the one Meta sent, unchanged.
 
-The trap is in the word *body*. It means the exact bytes that arrived. Most web frameworks parse a JSON body before your handler sees it, and if you take the parsed object, serialise it again and hash that, the whitespace and key order may differ from what Meta signed. The signatures will not match, and the failure looks like an attack on every single request. The fix in this app is to keep the raw bytes around, and the handler hashes those:
+The trap is in the word _body_. It means the exact bytes that arrived. Most web frameworks parse a JSON body before your handler sees it, and if you take the parsed object, serialise it again and hash that, the whitespace and key order may differ from what Meta signed. The signatures will not match, and the failure looks like an attack on every single request. The fix in this app is to keep the raw bytes around, and the handler hashes those:
 
 ```ts
 const expected = crypto
-  .createHmac('sha256', appSecret)
+  .createHmac("sha256", appSecret)
   .update(req.rawBody)
-  .digest('hex');
+  .digest("hex");
 ```
 
 Three rules sit around that call. A missing app secret is a hard error and never a skipped check. A signature header without the `sha256=` prefix is rejected before any hashing. And if the raw body is unavailable, which means the app was deployed without the setting that keeps it, the request fails too, because that is a deployment fault and the safe response to a fault in a security check is to refuse.
