@@ -234,6 +234,8 @@ That leaves three ways out, and each risk got one or more:
   views lowers the likelihood instead.
 - **TRANSFER.** Cyber insurance and contract clauses move the money side of a breach. They never
   move the legal duty to notify, so a transferred risk is usually accepted too.
+![Two rows of the 5 by 5 grid against a threshold of 4. Impact 4 scores 4, 8, 12, 16 and 20 across likelihood 1 to 5, and its first cell, 4, is within the threshold. Impact 5 scores 5, 10, 15, 20 and 25, and every cell is above it, even at likelihood 1.](/images/labs/sigkollect-risk-register/impact-5-row.svg)
+
 - **ACCEPT.** The board signs it, because the appetite says only the board accepts a risk above the
   threshold. Each accepted risk is reviewed at every monthly risk review and comes back to the board
   after 12 months.
@@ -292,6 +294,8 @@ was an attacker, a mistake or a rule. Nothing was structural or environmental, w
 register had no availability risk at all**, for a payments company whose merchants lose sales every
 minute the checkout is down.
 
+![Risks per threat source type. Adversarial 13, accidental 3, structural 1, environmental 0 and none 4. The single structural risk is R-18, added after the structural row was found empty. With the first 17 risks, the structural and environmental rows were both empty, so the register had no availability risk.](/images/labs/sigkollect-risk-register/threat-sources.svg)
+
 The evidence for one was already in lab 1: nightly database backups exist, and nobody has ever
 tested a restore. That became the eighteenth risk. Its treatment is a 4-hour recovery target, a
 runbook and a timed restore every quarter. It still sits above the availability threshold, because
@@ -326,7 +330,10 @@ the 11 residual risks above the appetite, and buy the insurance. It has an empty
 for the board to fill in, the key figures, the heat maps, each risk for acceptance with its actions
 and the date its last action is due, and the ALE. It explains in plain words why some risks stay
 above the appetite, because a board asked to accept a risk should know why it cannot be treated
-away.
+away. Read the whole [board risk paper](/files/sigkollect-board-risk-paper-v1.0.pdf) (PDF, three
+pages).
+
+[![Page 1 of the SigKollect board risk paper, version 1.0, 1 December 2026. Three decisions asked of the board: approve the treatment plan of 24 actions, accept 11 residual risks above the appetite, and approve buying cyber insurance. Below them an empty board decision record, three figures (18 risks in the register, 0 then 7 within the appetite, 11 for the board to accept), and a section on why some risks stay above the appetite.](/images/labs/sigkollect-risk-register/board-paper-page-1.png)](/files/sigkollect-board-risk-paper-v1.0.pdf)
 
 **Checkpoint:** change one score in the CSV, run the script, and find the change in the heat map and
 in the paper. If you have to edit an output by hand, it will drift.
@@ -348,8 +355,9 @@ needs, and staff who can read customer records with nobody looking.
 
 ## Where this sits
 
-The register, the treatment plan, the build script, both heat maps, the board paper and a case
-study of this lab are in my
+The [board risk paper](/files/sigkollect-board-risk-paper-v1.0.pdf) is the deliverable. The
+register, the treatment plan, the build script, both heat maps and a case study of this lab are in
+my
 [cybersecurity portfolio](https://github.com/lawalOyinlola/cybersecurity-portfolio/tree/main/labs/sigkollect-risk).
 The governance pack it scores against is
 [lab 1](/security/labs/security-governance-from-nothing).
