@@ -1,0 +1,28 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='910' height='500' viewBox='0 0 910 500' role='img' aria-label='Risks by threat source type'>
+<rect width='100%' height='100%' fill='#fbfaf7'/>
+<text x='60' y='52' font-family='Helvetica, Arial, sans-serif' font-size='26' font-weight='700' fill='#1f1a17'>Where the 18 risks come from</text>
+<text x='60' y='84' font-family='Helvetica, Arial, sans-serif' font-size='15' fill='#4a413c'>Risks per threat source type (NIST SP 800-30 Rev 1, Table D-2). A risk can have more than one. SigKollect is fictional.</text>
+<text x='280' y='138' font-family='Helvetica, Arial, sans-serif' font-size='17' font-weight='700' fill='#1f1a17' text-anchor='end'>Adversarial</text>
+<text x='280' y='157' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#7a6e66' text-anchor='end'>someone who means harm</text>
+<rect x='300' y='120' width='468' height='40' rx='4' fill='#3b2a26'/>
+<text x='780' y='147' font-family='Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#1f1a17'>13</text>
+<text x='280' y='204' font-family='Helvetica, Arial, sans-serif' font-size='17' font-weight='700' fill='#1f1a17' text-anchor='end'>Accidental</text>
+<text x='280' y='223' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#7a6e66' text-anchor='end'>a mistake at work</text>
+<rect x='300' y='186' width='108' height='40' rx='4' fill='#3b2a26'/>
+<text x='420' y='213' font-family='Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#1f1a17'>3</text>
+<text x='280' y='270' font-family='Helvetica, Arial, sans-serif' font-size='17' font-weight='700' fill='#1f1a17' text-anchor='end'>Structural</text>
+<text x='280' y='289' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#7a6e66' text-anchor='end'>failing equipment or software</text>
+<rect x='300' y='252' width='36' height='40' rx='4' fill='#3b2a26'/>
+<text x='348' y='279' font-family='Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#1f1a17'>1</text>
+<text x='376' y='279' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#b3332a' font-weight='700'>R-18, added after this row was found empty</text>
+<text x='280' y='336' font-family='Helvetica, Arial, sans-serif' font-size='17' font-weight='700' fill='#1f1a17' text-anchor='end'>Environmental</text>
+<text x='280' y='355' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#7a6e66' text-anchor='end'>disaster or outside outage</text>
+<rect x='300' y='318' width='144' height='40' rx='4' fill='none' stroke='#7a6e66' stroke-width='2' stroke-dasharray='6 5'/>
+<text x='456' y='345' font-family='Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#1f1a17'>0</text>
+<text x='280' y='402' font-family='Helvetica, Arial, sans-serif' font-size='17' font-weight='700' fill='#1f1a17' text-anchor='end'>None</text>
+<text x='280' y='421' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#7a6e66' text-anchor='end'>a consequence, such as a missed duty</text>
+<rect x='300' y='384' width='144' height='40' rx='4' fill='#3b2a26'/>
+<text x='456' y='411' font-family='Helvetica, Arial, sans-serif' font-size='18' font-weight='700' fill='#1f1a17'>4</text>
+<text x='60' y='466' font-family='Helvetica, Arial, sans-serif' font-size='15' fill='#1f1a17'>With 17 risks, the structural and environmental rows were both empty: no availability risk at all.</text>
+<text x='60' y='488' font-family='Helvetica, Arial, sans-serif' font-size='15' fill='#1f1a17'>The eighteenth, a database restore that has never been tested, came from that gap.</text>
+</svg>
