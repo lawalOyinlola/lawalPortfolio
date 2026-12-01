@@ -35,10 +35,12 @@ Rules for every part:
 | 14 | The residual scores | "We have a control now" is not a reason to lower impact: my first residuals corrected in review; impact-5 data risks cannot reach the appetite on likelihood alone | Carousel: the corrected scores, then the impact-5 row against the threshold | D-79, D-80, D-82, D-85 | Drafted (no images yet) |
 | 15 | The baseline gap | The CIS IG1 baseline chosen in lab 1 did not cover the failures SigKollect actually had | Safeguards by implementation group | D-77 | Planned |
 | 16 | The insurance cost test | The policy failed its own cost test on the risk it was bought for, and was kept for a different reason | ALE table | `ale.md`, D-81, D-82 | Planned |
-| 17 | The board paper | Three decisions, not a status update; heat maps before and after; lab 2 published | Carousel: both heat maps | D-84, D-85, the board paper | Planned, after lab 2 is published |
+| 17 | The risk nobody listed | Grouping threats by source (NIST SP 800-30 Table D-2) showed every source was an attacker or a rule, so the register had no availability risk; R-18, an untested restore, joined as the eleventh for the board | Threat catalogue table with the empty structural and environmental rows | D-86, D-87, D-88 | Planned |
+| 18 | The board paper | Three decisions, not a status update; heat maps before and after; lab 2 published | Carousel: both heat maps | D-84, D-85, D-88, the board paper | Planned, after lab 2 is published |
 
 After part 12 the log is live: lab 2 (risk register) posts follow the work as it happens. Parts 13 to 17
-were proposed on 2026-12-01 and accepted by Lawal.
+were proposed on 2026-12-01 and accepted by Lawal. Part 17 (the risk nobody listed) was added the same
+day after R-18 (D-88), so the board paper moved to part 18.
 
 Open choices for Lawal:
 
