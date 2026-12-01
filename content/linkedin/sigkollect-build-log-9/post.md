@@ -9,7 +9,7 @@ status: draft
 
 # LinkedIn: SigKollect build log, part 9
 
-Post as a document (carousel): upload `carousel.pdf` (2 pages: where each class of data may go, then how AI was used on this programme). Fallback: a two-image post with `data-classes.png`, then `how-ai-was-used.png` (both 2160×2700, 4:5 portrait). LinkedIn takes only a title for a document, no alt text, so post the page descriptions below straight after publishing: page 1 as the first comment, page 2 as a reply to it. Images: SVG sources here, made by `tasks/linkedin-cards-789.py`; render each SVG to PNG with headless Chrome, then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-9 "SigKollect log 9: A prompt is a disclosure." data-classes how-ai-was-used`. Next in the series: part 10, primary texts over assumptions. `tasks/` is gitignored; if the script is gone, put the PNGs into a PDF in any tool, one per page, in the order above.
+Post as a document (carousel): upload `carousel.pdf` (2 pages: where each class of data may go, then how AI was used on this programme). Fallback: a two-image post with `data-classes.png`, then `how-ai-was-used.png` (both 2160×2700, 4:5 portrait). LinkedIn takes only a title for a document, no alt text. The page descriptions below are kept as the record and serve as alt text for the image fallback; they are not posted as comments (Lawal, 2026-11-30). Images: SVG sources here, made by `tasks/linkedin-cards-789.py`; render each SVG to PNG with headless Chrome, then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-9 "SigKollect log 9: A prompt is a disclosure." data-classes how-ai-was-used`. Next in the series: part 10, primary texts over assumptions. `tasks/` is gitignored; if the script is gone, put the PNGs into a PDF in any tool, one per page, in the order above.
 
 Document title (LinkedIn asks for one when you upload `carousel.pdf`, 58 characters at most; it is also the PDF's own title): **SigKollect log 9: A prompt is a disclosure.**
 
@@ -33,7 +33,7 @@ Part 10 is the regulatory assessment, and three assumptions the primary legal te
 #CyberSecurity #GRC #AIGovernance #AISecurity #SigKollectBuildLog
 ```
 
-## Page descriptions (comments for the document; alt text for the image fallback)
+## Page descriptions (the record; alt text for the image fallback)
 
 Page 1, `data-classes.png`:
 

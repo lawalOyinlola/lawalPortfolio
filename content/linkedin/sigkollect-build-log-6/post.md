@@ -9,7 +9,7 @@ status: draft
 
 # LinkedIn: SigKollect build log, part 6
 
-Post as a document (carousel): upload `carousel.pdf` (2 pages: the receipt, then the appetite scale and its two rules). Fallback: a two-image post with `receipt.png`, then `appetite-scale.png` (both 2160×2700, 4:5 portrait). LinkedIn takes only a title for a document, no alt text, so post the page descriptions below straight after publishing: page 1 as the first comment, page 2 as a reply to it. Images: SVG sources here, made by `tasks/linkedin-cards-456.py`; render each SVG to PNG with headless Chrome (same command as part 1), then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-6 "SigKollect log 6: A monthly limit is a yearly budget." receipt appetite-scale`. Next in the series: part 7, the framework choice. `tasks/` is gitignored; if the script is gone, put the PNGs into a PDF in any tool, one per page, in the order above.
+Post as a document (carousel): upload `carousel.pdf` (2 pages: the receipt, then the appetite scale and its two rules). Fallback: a two-image post with `receipt.png`, then `appetite-scale.png` (both 2160×2700, 4:5 portrait). LinkedIn takes only a title for a document, no alt text. The page descriptions below are kept as the record and serve as alt text for the image fallback; they are not posted as comments (Lawal, 2026-11-30). Images: SVG sources here, made by `tasks/linkedin-cards-456.py`; render each SVG to PNG with headless Chrome (same command as part 1), then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-6 "SigKollect log 6: A monthly limit is a yearly budget." receipt appetite-scale`. Next in the series: part 7, the framework choice. `tasks/` is gitignored; if the script is gone, put the PNGs into a PDF in any tool, one per page, in the order above.
 
 Document title (LinkedIn asks for one when you upload `carousel.pdf`, 58 characters at most; it is also the PDF's own title): **SigKollect log 6: A monthly limit is a yearly budget.**
 
@@ -31,7 +31,7 @@ Part 7 is the framework choice, where my own scoring put ISO 27001 first and Sig
 #CyberSecurity #GRC #RiskManagement #SecurityGovernance #SigKollectBuildLog
 ```
 
-## Page descriptions (comments for the document; alt text for the image fallback)
+## Page descriptions (the record; alt text for the image fallback)
 
 Page 1, `receipt.png`:
 
