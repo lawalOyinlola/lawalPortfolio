@@ -234,10 +234,21 @@ function normalizeUrl(value) {
   }
 }
 
+/**
+ * dev.to rewrites an opening code fence with no language to ```plaintext when
+ * it saves a post. Comparing the bodies as sent and as returned would then
+ * differ on every run, so a post with a bare fence was updated by every sync
+ * (the DMARC post's DNS record block). Both sides are normalised the same way.
+ */
+function sameBody(local, remote) {
+  const normalize = (md) => (md ?? "").trim().replace(/^```plaintext[ \t]*$/gm, "```");
+  return normalize(local) === normalize(remote);
+}
+
 function sameArticle(local, remote) {
   return (
     local.title === remote.title &&
-    local.body_markdown.trim() === (remote.body_markdown ?? "").trim() &&
+    sameBody(local.body_markdown, remote.body_markdown) &&
     local.description === remote.description &&
     sameCover(local, remote) &&
     local.tags.join(",") === remoteTags(remote).join(",") &&
