@@ -16,7 +16,7 @@ skills: [risk-assessment, risk-scoring, risk-treatment, ale, threat-modelling, b
 status: own-lab
 series: "GRC labs · The SigKollect programme"
 order: 1
-draft: true
+draft: false
 ---
 
 > **⚠️ A lab, not advice.** SigKollect, its people, its figures and its history are invented. Nothing
