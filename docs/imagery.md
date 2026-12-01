@@ -150,6 +150,10 @@ node scripts/theme-svg.mjs --check public/images/labs/<lab>/*.svg  # verify
   read the same on either page.
 - Every lab's diagrams are converted. Run the script on each new lab's SVGs
   before linking them, and `--check` all of them after any colour change.
+- **Exception:** `sigkollect-risk-register`. Its heat maps are built by the
+  lab's own script and carry their own cream background, so they read the same
+  on either page; the impact-5 and threat-source figures copy that style. They
+  stay unthemed. Do not run `theme-svg.mjs` on them.
 
 Blog diagrams do not need this: each has its own background and is linked as
 a PNG, which dev.to copies.
