@@ -35,7 +35,7 @@ as one piece and looks different from its neighbours on the index.
 | `cicd-security-pipeline` (lab) | the refused-deploy screenshot, framed on navy with gold outlines | navy and brass gold, themed |
 | `waf-runtime-defence` (lab) | two terminal screenshots, the level 2 false positives with the 200-against-403 pair laid over them, on plum with rose outlines | navy and brass gold, themed |
 | `security-governance-from-nothing` (lab) | the pack cover with the RACI page laid over its corner, on deep green with cream outlines | the pack palette (dark green, cream, brick red), themed |
-| `sigkollect-risk-register` (lab) | board paper page 1 with the residual heat map laid over its right side, on brick brown with cream outlines | the register's own built heat maps (cream ground, green to red levels), not themed |
+| `sigkollect-risk-register` (lab) | board paper page 1 with the residual heat map laid over its right side, on brick brown with cream outlines | the register's own built heat maps (cream ground, green to red levels, dark chips), not themed; the impact-5 and threat-source figures copy that style |
 
 Add a row when a post gets its imagery.
 
