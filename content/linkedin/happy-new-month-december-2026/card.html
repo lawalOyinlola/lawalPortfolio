@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Happy new month, December 2026</title>
+<style>
+  :root {
+    --cream: #f6eee0;
+    --gold: #e2b35a;
+    --red: #d2392e;
+    --ink: #1c1714;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1350px; overflow: hidden; background: #07120e; }
+  body { position: relative; font-family: -apple-system, "SF Pro Display", "Helvetica Neue", Arial, sans-serif; color: var(--cream); }
+  canvas { position: absolute; inset: 0; width: 1080px; height: 1350px; }
+  #bg { z-index: 0; }
+  #fx { z-index: 5; pointer-events: none; }
+
+  .head { position: absolute; left: 84px; top: 140px; z-index: 3; }
+  .kicker { font: 700 22px/1 -apple-system, "Helvetica Neue", sans-serif; letter-spacing: .42em; color: var(--gold); text-shadow: 0 0 18px rgba(226,179,90,.45); }
+  .month { margin-top: 18px; font: 400 118px/0.95 "New York", "Iowan Old Style", Georgia, serif; letter-spacing: -.02em; color: #fbf4e6; text-shadow: 0 6px 30px rgba(0,0,0,.55); }
+  .month em { font-style: italic; color: var(--gold); }
+
+  /* Frosted session dialog */
+  .dialog {
+    position: absolute; z-index: 3; left: 84px; right: 84px; top: 448px;
+    border-radius: 34px; padding: 0 0 44px;
+    background: linear-gradient(160deg, rgba(255,250,240,.20), rgba(255,250,240,.07) 55%, rgba(255,250,240,.11));
+    backdrop-filter: blur(26px) saturate(140%);
+    -webkit-backdrop-filter: blur(26px) saturate(140%);
+    border: 1.5px solid rgba(255,245,225,.28);
+    box-shadow: 0 50px 90px rgba(0,0,0,.55), 0 10px 24px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.35);
+    overflow: hidden;
+  }
+  .dialog::before { /* glass sheen */
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(118deg, rgba(255,255,255,.16) 0%, rgba(255,255,255,0) 32%, rgba(255,255,255,0) 70%, rgba(255,255,255,.05) 100%);
+  }
+  .bar { display: flex; align-items: center; height: 74px; padding: 0 30px; border-bottom: 1px solid rgba(255,245,225,.16); background: rgba(255,250,240,.06); }
+  .dots { display: flex; gap: 12px; }
+  .dots i { width: 16px; height: 16px; border-radius: 50%; display: block; box-shadow: inset 0 -2px 3px rgba(0,0,0,.25); }
+  .dots i:nth-child(1) { background: #ff5f57; } .dots i:nth-child(2) { background: #febc2e; } .dots i:nth-child(3) { background: #28c840; }
+  .url { flex: 1; text-align: center; margin-right: 76px; font: 500 21px/1 "SF Mono", Menlo, monospace; color: rgba(255,245,225,.72); }
+  .url b { color: var(--gold); font-weight: 600; }
+
+  .body { padding: 40px 60px 0; position: relative; }
+  .title { font: 700 50px/1.12 -apple-system, "SF Pro Display", "Helvetica Neue", sans-serif; letter-spacing: -.015em; color: #fff8ec; max-width: 640px; }
+  .label { margin-top: 32px; font: 700 18px/1 -apple-system, sans-serif; letter-spacing: .32em; color: rgba(255,245,225,.62); }
+  .count { margin-top: 10px; display: flex; align-items: baseline; gap: 18px; }
+  .count .n { font: 800 136px/0.9 "SF Mono", Menlo, monospace; letter-spacing: -.04em; color: #ff5b4a; text-shadow: 0 0 40px rgba(255,80,60,.45), 0 0 2px rgba(255,120,100,.8); }
+  .count .u { font: 600 54px/1 "SF Mono", Menlo, monospace; color: #ffb3a8; }
+  .track { margin-top: 26px; height: 18px; border-radius: 9px; background: rgba(255,245,225,.14); box-shadow: inset 0 1px 3px rgba(0,0,0,.4); overflow: hidden; }
+  .fill { width: calc(334 / 365 * 100%); height: 100%; border-radius: 9px;
+    background: linear-gradient(90deg, #e2b35a, #f0a04a 60%, #ff5b4a);
+    box-shadow: 0 0 22px rgba(255,140,70,.7); }
+  .meta { margin-top: 14px; display: flex; justify-content: space-between; font: 500 20px/1 "SF Mono", Menlo, monospace; color: rgba(255,245,225,.66); }
+  .btns { margin-top: 36px; display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+  .btn { height: 104px; border-radius: 20px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; }
+  .ghost { border: 2px dashed rgba(255,245,225,.30); color: rgba(255,245,225,.42); font: 600 30px/1 -apple-system, sans-serif; }
+  .ghost small { font: 500 17px/1 "SF Mono", Menlo, monospace; color: rgba(255,245,225,.42); }
+  .ghost span { text-decoration: line-through; text-decoration-thickness: 2px; }
+  .cta { background: linear-gradient(180deg, #ef4a3c, #c42c22); color: #fff; font: 700 34px/1 -apple-system, sans-serif;
+    box-shadow: 0 16px 34px rgba(210,57,46,.55), inset 0 1px 0 rgba(255,255,255,.35); }
+
+  .foot { position: absolute; z-index: 3; left: 84px; right: 84px; top: 1158px; }
+  .foot p { font: 500 30px/1.35 -apple-system, "Helvetica Neue", sans-serif; color: #f3ead9; text-shadow: 0 2px 14px rgba(0,0,0,.6); }
+  .foot p b { color: var(--gold); font-weight: 600; }
+  .sig { position: absolute; z-index: 3; left: 84px; right: 84px; bottom: 44px; display: flex; justify-content: space-between; align-items: center;
+    font: 500 21px/1 -apple-system, sans-serif; color: rgba(226,179,90,.95); }
+  .sig span:last-child { font-family: "SF Mono", Menlo, monospace; font-size: 18px; color: rgba(255,245,225,.5); }
+</style>
+</head>
+<body>
+<canvas id="bg" width="2160" height="2700"></canvas>
+
+<div class="head">
+  <div class="kicker">HAPPY NEW MONTH</div>
+  <div class="month">December<br><em>2026</em></div>
+</div>
+
+<div class="dialog">
+  <div class="bar">
+    <div class="dots"><i></i><i></i><i></i></div>
+    <div class="url">year.2026 / <b>session</b></div>
+  </div>
+  <div class="body">
+    <div class="title">Your 2026 session is about to expire.</div>
+    <div class="label">TIME REMAINING</div>
+    <div class="count"><span class="n">31</span><span class="u">days</span></div>
+    <div class="track"><div class="fill"></div></div>
+    <div class="meta"><span>334 / 365 days used</span><span>exp 31-12-2026 23:59</span></div>
+    <div class="btns">
+      <div class="btn ghost"><span>Stay signed in</span><small>no refresh token</small></div>
+      <div class="btn cta">Make it count</div>
+    </div>
+  </div>
+</div>
+
+<div class="foot">
+  <p><b>December access review:</b> revoke every goal that hasn't logged in since March.</p>
+</div>
+<div class="sig"><span>Lawal Oyinlola</span><span>logout(2026)</span></div>
+
+<canvas id="fx" width="2160" height="2700"></canvas>
+
+<script>
+// Deterministic random so every render is identical.
+let seed = 20261201;
+const rnd = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296);
+const S = 2, W = 1080 * S, H = 1350 * S;
+
+const bg = document.getElementById('bg').getContext('2d');
+const fx = document.getElementById('fx').getContext('2d');
+
+// 1. Night base: evergreen to black, warm glow behind the dialog.
+let g = bg.createLinearGradient(0, 0, 0, H);
+g.addColorStop(0, '#0e2a20'); g.addColorStop(0.55, '#0a1d16'); g.addColorStop(1, '#050c09');
+bg.fillStyle = g; bg.fillRect(0, 0, W, H);
+g = bg.createRadialGradient(W * 0.62, H * 0.52, 0, W * 0.62, H * 0.52, W * 0.75);
+g.addColorStop(0, 'rgba(255,150,70,0.20)'); g.addColorStop(1, 'rgba(255,150,70,0)');
+bg.fillStyle = g; bg.fillRect(0, 0, W, H);
+
+// 2. Out-of-focus fairy lights (bokeh), three depth layers.
+const warm = [[255,196,110],[255,170,80],[255,226,170],[235,70,55],[255,120,70],[120,210,150]];
+function bokeh(ctx, n, rMin, rMax, aMin, aMax, blur) {
+  ctx.save(); ctx.filter = `blur(${blur}px)`; ctx.globalCompositeOperation = 'lighter';
+  for (let i = 0; i < n; i++) {
+    const x = rnd() * W, y = Math.pow(rnd(), 1.3) * H, r = rMin + rnd() * (rMax - rMin);
+    const c = warm[Math.floor(rnd() * (rnd() < 0.8 ? 3 : warm.length))];
+    const a = aMin + rnd() * (aMax - aMin);
+    const rg = ctx.createRadialGradient(x, y, 0, x, y, r);
+    rg.addColorStop(0, `rgba(${c},${a * 0.55})`);
+    rg.addColorStop(0.82, `rgba(${c},${a * 0.75})`);
+    rg.addColorStop(0.95, `rgba(${c},${a})`);
+    rg.addColorStop(1, `rgba(${c},0)`);
+    ctx.fillStyle = rg; ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill();
+  }
+  ctx.restore();
+}
+bokeh(bg, 26, 110, 240, 0.05, 0.12, 18);
+bokeh(bg, 55, 40, 110, 0.08, 0.22, 7);
+bokeh(bg, 90, 10, 34, 0.25, 0.6, 2.5);
+
+// 3. A string of lights across the top, sagging in two swags, in focus.
+function swag(x0, y0, x1, y1, sag) {
+  const pts = [];
+  for (let t = 0; t <= 1.0001; t += 0.004) {
+    const x = x0 + (x1 - x0) * t;
+    const y = y0 + (y1 - y0) * t + sag * 4 * t * (1 - t);
+    pts.push([x, y]);
+  }
+  return pts;
+}
+const wire = [...swag(-60, 40, W * 0.52, 30, 110), ...swag(W * 0.52, 30, W + 60, 60, 130)];
+bg.save();
+bg.strokeStyle = 'rgba(20,14,10,0.95)'; bg.lineWidth = 5; bg.beginPath();
+wire.forEach(([x, y], i) => i ? bg.lineTo(x, y) : bg.moveTo(x, y)); bg.stroke();
+bg.strokeStyle = 'rgba(255,210,150,0.12)'; bg.lineWidth = 1.5; bg.stroke();
+bg.restore();
+const bulbCols = [[255,200,110],[255,90,70],[255,225,160],[255,160,70]];
+for (let i = 10; i < wire.length - 5; i += 24) {
+  const [x, y] = wire[i], c = bulbCols[(i / 24 | 0) % bulbCols.length];
+  // halo
+  bg.save(); bg.globalCompositeOperation = 'lighter';
+  let h = bg.createRadialGradient(x, y + 22, 0, x, y + 22, 120);
+  h.addColorStop(0, `rgba(${c},0.55)`); h.addColorStop(0.25, `rgba(${c},0.18)`); h.addColorStop(1, `rgba(${c},0)`);
+  bg.fillStyle = h; bg.beginPath(); bg.arc(x, y + 22, 120, 0, Math.PI * 2); bg.fill(); bg.restore();
+  // socket
+  bg.fillStyle = '#1a130e'; bg.fillRect(x - 7, y - 2, 14, 14);
+  // bulb
+  bg.save(); bg.translate(x, y + 24);
+  let b = bg.createRadialGradient(-3, -4, 1, 0, 0, 16);
+  b.addColorStop(0, '#fffaf0'); b.addColorStop(0.35, `rgb(${c})`); b.addColorStop(1, `rgba(${c},0.75)`);
+  bg.fillStyle = b; bg.beginPath(); bg.ellipse(0, 0, 10, 16, 0, 0, Math.PI * 2); bg.fill(); bg.restore();
+}
+
+// 4. A glossy padlock ornament hanging from the string, top right.
+(function ornament() {
+  const ax = wire[Math.floor(wire.length * 0.78)][0], ay = wire[Math.floor(wire.length * 0.78)][1];
+  const cx = ax, cy = ay + 270;
+  bg.save();
+  // ribbon
+  bg.strokeStyle = 'rgba(226,179,90,0.9)'; bg.lineWidth = 3;
+  bg.beginPath(); bg.moveTo(ax, ay + 4); bg.lineTo(cx, cy - 150); bg.stroke();
+  // shackle (gold metal)
+  const sg = bg.createLinearGradient(cx - 80, 0, cx + 80, 0);
+  sg.addColorStop(0, '#7a5a22'); sg.addColorStop(0.3, '#f6dc9a'); sg.addColorStop(0.55, '#c8963e'); sg.addColorStop(1, '#5c4015');
+  bg.strokeStyle = sg; bg.lineWidth = 30; bg.lineCap = 'round';
+  bg.beginPath(); bg.moveTo(cx - 62, cy - 10); bg.lineTo(cx - 62, cy - 70);
+  bg.arc(cx, cy - 70, 62, Math.PI, 0); bg.lineTo(cx + 62, cy - 30); bg.stroke();
+  // body glow
+  bg.globalCompositeOperation = 'lighter';
+  let gl = bg.createRadialGradient(cx, cy + 70, 0, cx, cy + 70, 260);
+  gl.addColorStop(0, 'rgba(230,60,45,0.30)'); gl.addColorStop(1, 'rgba(230,60,45,0)');
+  bg.fillStyle = gl; bg.beginPath(); bg.arc(cx, cy + 70, 260, 0, Math.PI * 2); bg.fill();
+  bg.globalCompositeOperation = 'source-over';
+  // body (glossy red)
+  const bw = 210, bh = 180, bx = cx - bw / 2, by = cy - 20, r = 34;
+  bg.shadowColor = 'rgba(0,0,0,0.55)'; bg.shadowBlur = 40; bg.shadowOffsetY = 18;
+  let rb = bg.createLinearGradient(bx, by, bx + bw, by + bh);
+  rb.addColorStop(0, '#ff6a55'); rb.addColorStop(0.35, '#d4271c'); rb.addColorStop(0.8, '#8e130d'); rb.addColorStop(1, '#5a0a07');
+  bg.fillStyle = rb; bg.beginPath(); bg.roundRect(bx, by, bw, bh, r); bg.fill();
+  bg.shadowColor = 'transparent';
+  // specular highlight
+  let sp = bg.createLinearGradient(bx, by, bx, by + bh * 0.5);
+  sp.addColorStop(0, 'rgba(255,255,255,0.55)'); sp.addColorStop(1, 'rgba(255,255,255,0)');
+  bg.fillStyle = sp; bg.beginPath(); bg.roundRect(bx + 16, by + 10, bw - 32, bh * 0.42, [24, 24, 60, 60]); bg.fill();
+  // keyhole
+  bg.fillStyle = '#2a0806';
+  bg.beginPath(); bg.arc(cx, by + 82, 20, 0, Math.PI * 2); bg.fill();
+  bg.beginPath(); bg.moveTo(cx - 10, by + 90); bg.lineTo(cx + 10, by + 90); bg.lineTo(cx + 14, by + 138); bg.lineTo(cx - 14, by + 138); bg.closePath(); bg.fill();
+  // sparkle on the highlight
+  bg.globalCompositeOperation = 'lighter';
+  let st = bg.createRadialGradient(bx + 52, by + 34, 0, bx + 52, by + 34, 26);
+  st.addColorStop(0, 'rgba(255,255,255,0.95)'); st.addColorStop(1, 'rgba(255,255,255,0)');
+  bg.fillStyle = st; bg.beginPath(); bg.arc(bx + 52, by + 34, 26, 0, Math.PI * 2); bg.fill();
+  bg.restore();
+})();
+
+// 5. Foreground snow on top of everything, with depth blur.
+function snow(n, rMin, rMax, a, blur) {
+  fx.save(); fx.filter = `blur(${blur}px)`;
+  for (let i = 0; i < n; i++) {
+    const x = rnd() * W, y = rnd() * H, r = rMin + rnd() * (rMax - rMin);
+    fx.fillStyle = `rgba(255,252,245,${a * (0.5 + rnd() * 0.5)})`;
+    fx.beginPath(); fx.arc(x, y, r, 0, Math.PI * 2); fx.fill();
+  }
+  fx.restore();
+}
+snow(220, 1.5, 3.5, 0.55, 0.6);
+snow(60, 5, 9, 0.35, 3);
+snow(10, 16, 26, 0.18, 9);
+
+// 6. Vignette and film grain.
+g = fx.createRadialGradient(W / 2, H * 0.48, W * 0.35, W / 2, H * 0.5, W * 0.95);
+g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,0.55)');
+fx.fillStyle = g; fx.fillRect(0, 0, W, H);
+const img = fx.getImageData(0, 0, W, H), d = img.data;
+for (let i = 0; i < d.length; i += 4) {
+  const n = (rnd() - 0.5) * 22;
+  d[i] = Math.max(0, Math.min(255, d[i] + n));
+  d[i + 1] = Math.max(0, Math.min(255, d[i + 1] + n));
+  d[i + 2] = Math.max(0, Math.min(255, d[i + 2] + n));
+  d[i + 3] = Math.max(d[i + 3], 14);
+}
+fx.putImageData(img, 0, 0);
+</script>
+</body>
+</html>
