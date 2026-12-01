@@ -17,10 +17,10 @@ Edit the HTML and re-render, never the image:
 
 ```bash
 (
-  cd content/linkedin/happy-new-month-december-2026
+  cd content/linkedin/happy-new-month-december-2026 &&
   "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --disable-gpu --hide-scrollbars \
     --force-device-scale-factor=2 --window-size=1080,1350 --virtual-time-budget=3000 \
-    --screenshot="$PWD/card.png" "file://$PWD/card.html"
+    --screenshot="$PWD/card.png" "file://$PWD/card.html" &&
   python3 -c "from PIL import Image; Image.open('card.png').convert('RGB').save('card.jpg', quality=92, optimize=True, progressive=True)"
 )
 ```
