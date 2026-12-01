@@ -1,0 +1,94 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='910' height='890' viewBox='0 0 910 890' role='img' aria-label='SigKollect risks after treatment (residual)'>
+<rect width='100%' height='100%' fill='#fbfaf7'/>
+<text x='120' y='48' font-family='Helvetica, Arial, sans-serif' font-size='26' font-weight='700' fill='#1f1a17'>SigKollect risks after treatment (residual)</text>
+<text x='120' y='80' font-family='Helvetica, Arial, sans-serif' font-size='15' fill='#4a413c'>18 risks: 7 within appetite, 11 above. SigKollect is fictional.</text>
+<rect x='120' y='592' width='150' height='118' fill='#d8ecd3' stroke='#fbfaf7' stroke-width='3'/>
+<text x='262' y='610' text-anchor='end' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#7a6e66'>1</text>
+<rect x='270' y='592' width='150' height='118' fill='#d8ecd3' stroke='#fbfaf7' stroke-width='3'/>
+<text x='412' y='610' text-anchor='end' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#7a6e66'>2</text>
+<rect x='420' y='592' width='150' height='118' fill='#d8ecd3' stroke='#fbfaf7' stroke-width='3'/>
+<text x='562' y='610' text-anchor='end' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#7a6e66'>3</text>
+<g><title>R-13 Payouts redirected through a compromised account: 1 x 3 = 3 (Low), threshold 4, within appetite</title><rect x='430' y='618' width='60' height='24' rx='12' fill='#ffffff' stroke='#3b2a26' stroke-width='1.5'/><text x='460.0' y='634.5' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='700' fill='#3b2a26'>R-13</text></g>
+<g><title>R-17 The CBN report cannot be sent in time: 1 x 3 = 3 (Low), threshold 4, within appetite</title><rect x='496' y='618' width='60' height='24' rx='12' fill='#ffffff' stroke='#3b2a26' stroke-width='1.5'/><text x='526.0' y='634.5' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='700' fill='#3b2a26'>R-17</text></g>
+<rect x='570' y='592' width='150' height='118' fill='#d8ecd3' stroke='#fbfaf7' stroke-width='3'/>
+<text x='712' y='610' text-anchor='end' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#7a6e66'>4</text>
+<g><title>R-01 Forgotten server compromised: 1 x 4 = 4 (Low), threshold 4, within appetite</title><rect x='580' y='618' width='60' height='24' rx='12' fill='#ffffff' stroke='#3b2a26' stroke-width='1.5'/><text x='610.0' y='634.5' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='700' fill='#3b2a26'>R-01</text></g>
+<g><title>R-02 Unknown systems left unmanaged: 1 x 4 = 4 (Low), threshold 4, within appetite</title><rect x='646' y='618' width='60' height='24' rx='12' fill='#ffffff' stroke='#3b2a26' stroke-width='1.5'/><text x='676.0' y='634.5' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='700' fill='#3b2a26'>R-02</text></g>
+<g><title>R-07 Support agent account taken over by phishing: 1 x 4 = 4 (Low), threshold 4, within appetite</title><rect x='580' y='646' width='60' height='24' rx='12' fill='#ffffff' stroke='#3b2a26' stroke-width='1.5'/><text x='610.0' y='662.5' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='700' fill='#3b2a26'>R-07</text></g>
+<g><title>R-09 Leavers keep their access: 1 x 4 = 4 (Low), threshold 4, within appetite</title><rect x='646' y='646' width='60' height='24' rx='12' fill='#ffffff' stroke='#3b2a26' stroke-width='1.5'/><text x='676.0' y='662.5' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='700' fill='#3b2a26'>R-09</text></g>
+<g><title>R-11 Staff misuse customer data through broad access: 1 x 4 = 4 (Low), threshold 4, within appetite</title><rect x='580' y='674' width='60' height='24' rx='12' fill='#ffffff' stroke='#3b2a26' stroke-width='1.5'/><text x='610.0' y='690.5' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='700' fill='#3b2a26'>R-11</text></g>
+<rect x='720' y='592' width='150' height='118' fill='#fbe8b5' stroke='#fbfaf7' stroke-width='3'/>
+<text x='862' y='610' text-anchor='end' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#7a6e66'>5</text>
+<g><title>R-05 SQL injection on the payment-link page succeeds: 1 x 5 = 5 (Medium), threshold 4, above appetite</title><rect x='730' y='618' width='60' height='24' rx='12' fill='#3b2a26' stroke='#3b2a26' stroke-width='1.5'/><text x='760.0' y='634.5' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='700' fill='#ffffff'>R-05</text></g>
+<g><title>R-12 A compromised GitHub account ships malicious code: 1 x 5 = 5 (Medium), threshold 4, above appetite</title><rect x='796' y='618' width='60' height='24' rx='12' fill='#3b2a26' stroke='#3b2a26' stroke-width='1.5'/><text x='826.0' y='634.5' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='700' fill='#ffffff'>R-12</text></g>
+<g><title>R-16 Data protection duties not met: 1 x 5 = 5 (Medium), threshold 4, above appetite</title><rect x='730' y='646' width='60' height='24' rx='12' fill='#3b2a26' stroke='#3b2a26' stroke-width='1.5'/><text x='760.0' y='662.5' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='700' fill='#ffffff'>R-16</text></g>
+<rect x='120' y='474' width='150' height='118' fill='#d8ecd3' stroke='#fbfaf7' stroke-width='3'/>
+<text x='262' y='492' text-anchor='end' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#7a6e66'>2</text>
+<rect x='270' y='474' width='150' height='118' fill='#d8ecd3' stroke='#fbfaf7' stroke-width='3'/>
+<text x='412' y='492' text-anchor='end' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#7a6e66'>4</text>
+<rect x='420' y='474' width='150' height='118' fill='#fbe8b5' stroke='#fbfaf7' stroke-width='3'/>
+<text x='562' y='492' text-anchor='end' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#7a6e66'>6</text>
+<g><title>R-06 An attack goes undetected and its evidence is lost: 2 x 3 = 6 (Medium), threshold 4, above appetite</title><rect x='430' y='500' width='60' height='24' rx='12' fill='#3b2a26' stroke='#3b2a26' stroke-width='1.5'/><text x='460.0' y='516.5' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='700' fill='#ffffff'>R-06</text></g>
+<rect x='570' y='474' width='150' height='118' fill='#fbe8b5' stroke='#fbfaf7' stroke-width='3'/>
+<text x='712' y='492' text-anchor='end' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#7a6e66'>8</text>
+<g><title>R-08 A breach notification is missed: 2 x 4 = 8 (Medium), threshold 4, above appetite</title><rect x='580' y='500' width='60' height='24' rx='12' fill='#3b2a26' stroke='#3b2a26' stroke-width='1.5'/><text x='610.0' y='516.5' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='700' fill='#ffffff'>R-08</text></g>
+<g><title>R-10 Access is wider than the work needs: 2 x 4 = 8 (Medium), threshold 4, above appetite</title><rect x='646' y='500' width='60' height='24' rx='12' fill='#3b2a26' stroke='#3b2a26' stroke-width='1.5'/><text x='676.0' y='516.5' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='700' fill='#ffffff'>R-10</text></g>
+<g><title>R-14 The EU merchant deal is lost: 2 x 4 = 8 (Medium), threshold 6, above appetite</title><rect x='580' y='528' width='60' height='24' rx='12' fill='#3b2a26' stroke='#3b2a26' stroke-width='1.5'/><text x='610.0' y='544.5' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='700' fill='#ffffff'>R-14</text></g>
+<rect x='720' y='474' width='150' height='118' fill='#f8cfa6' stroke='#fbfaf7' stroke-width='3'/>
+<text x='862' y='492' text-anchor='end' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#7a6e66'>10</text>
+<g><title>R-03 Known vulnerability exploited before it is patched: 2 x 5 = 10 (High), threshold 4, above appetite</title><rect x='730' y='500' width='60' height='24' rx='12' fill='#3b2a26' stroke='#3b2a26' stroke-width='1.5'/><text x='760.0' y='516.5' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='700' fill='#ffffff'>R-03</text></g>
+<g><title>R-04 Vulnerable code or secrets reach production: 2 x 5 = 10 (High), threshold 4, above appetite</title><rect x='796' y='500' width='60' height='24' rx='12' fill='#3b2a26' stroke='#3b2a26' stroke-width='1.5'/><text x='826.0' y='516.5' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='700' fill='#ffffff'>R-04</text></g>
+<g><title>R-15 A supplier breach exposes SigKollect data: 2 x 5 = 10 (High), threshold 4, above appetite</title><rect x='730' y='528' width='60' height='24' rx='12' fill='#3b2a26' stroke='#3b2a26' stroke-width='1.5'/><text x='760.0' y='544.5' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='700' fill='#ffffff'>R-15</text></g>
+<rect x='120' y='356' width='150' height='118' fill='#d8ecd3' stroke='#fbfaf7' stroke-width='3'/>
+<text x='262' y='374' text-anchor='end' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#7a6e66'>3</text>
+<rect x='270' y='356' width='150' height='118' fill='#fbe8b5' stroke='#fbfaf7' stroke-width='3'/>
+<text x='412' y='374' text-anchor='end' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#7a6e66'>6</text>
+<rect x='420' y='356' width='150' height='118' fill='#fbe8b5' stroke='#fbfaf7' stroke-width='3'/>
+<text x='562' y='374' text-anchor='end' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#7a6e66'>9</text>
+<g><title>R-18 Payments cannot be restored after an outage: 3 x 3 = 9 (Medium), threshold 6, above appetite</title><rect x='430' y='382' width='60' height='24' rx='12' fill='#3b2a26' stroke='#3b2a26' stroke-width='1.5'/><text x='460.0' y='398.5' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='700' fill='#ffffff'>R-18</text></g>
+<rect x='570' y='356' width='150' height='118' fill='#f8cfa6' stroke='#fbfaf7' stroke-width='3'/>
+<text x='712' y='374' text-anchor='end' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#7a6e66'>12</text>
+<rect x='720' y='356' width='150' height='118' fill='#f2b3ab' stroke='#fbfaf7' stroke-width='3'/>
+<text x='862' y='374' text-anchor='end' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#7a6e66'>15</text>
+<rect x='120' y='238' width='150' height='118' fill='#d8ecd3' stroke='#fbfaf7' stroke-width='3'/>
+<text x='262' y='256' text-anchor='end' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#7a6e66'>4</text>
+<rect x='270' y='238' width='150' height='118' fill='#fbe8b5' stroke='#fbfaf7' stroke-width='3'/>
+<text x='412' y='256' text-anchor='end' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#7a6e66'>8</text>
+<rect x='420' y='238' width='150' height='118' fill='#f8cfa6' stroke='#fbfaf7' stroke-width='3'/>
+<text x='562' y='256' text-anchor='end' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#7a6e66'>12</text>
+<rect x='570' y='238' width='150' height='118' fill='#f2b3ab' stroke='#fbfaf7' stroke-width='3'/>
+<text x='712' y='256' text-anchor='end' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#7a6e66'>16</text>
+<rect x='720' y='238' width='150' height='118' fill='#f2b3ab' stroke='#fbfaf7' stroke-width='3'/>
+<text x='862' y='256' text-anchor='end' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#7a6e66'>20</text>
+<rect x='120' y='120' width='150' height='118' fill='#fbe8b5' stroke='#fbfaf7' stroke-width='3'/>
+<text x='262' y='138' text-anchor='end' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#7a6e66'>5</text>
+<rect x='270' y='120' width='150' height='118' fill='#f8cfa6' stroke='#fbfaf7' stroke-width='3'/>
+<text x='412' y='138' text-anchor='end' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#7a6e66'>10</text>
+<rect x='420' y='120' width='150' height='118' fill='#f2b3ab' stroke='#fbfaf7' stroke-width='3'/>
+<text x='562' y='138' text-anchor='end' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#7a6e66'>15</text>
+<rect x='570' y='120' width='150' height='118' fill='#f2b3ab' stroke='#fbfaf7' stroke-width='3'/>
+<text x='712' y='138' text-anchor='end' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#7a6e66'>20</text>
+<rect x='720' y='120' width='150' height='118' fill='#f2b3ab' stroke='#fbfaf7' stroke-width='3'/>
+<text x='862' y='138' text-anchor='end' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#7a6e66'>25</text>
+<text x='195.0' y='734' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='15' fill='#1f1a17'>1</text>
+<text x='102' y='656.0' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='15' fill='#1f1a17'>1</text>
+<text x='345.0' y='734' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='15' fill='#1f1a17'>2</text>
+<text x='102' y='538.0' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='15' fill='#1f1a17'>2</text>
+<text x='495.0' y='734' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='15' fill='#1f1a17'>3</text>
+<text x='102' y='420.0' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='15' fill='#1f1a17'>3</text>
+<text x='645.0' y='734' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='15' fill='#1f1a17'>4</text>
+<text x='102' y='302.0' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='15' fill='#1f1a17'>4</text>
+<text x='795.0' y='734' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='15' fill='#1f1a17'>5</text>
+<text x='102' y='184.0' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='15' fill='#1f1a17'>5</text>
+<text x='495.0' y='762' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='16' font-weight='700' fill='#1f1a17'>Impact</text>
+<text x='58' y='415.0' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='16' font-weight='700' fill='#1f1a17' transform='rotate(-90 58 415.0)'>Likelihood</text>
+<rect x='120' y='794' width='18' height='18' fill='#d8ecd3'/><text x='146' y='808' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#1f1a17'>Low</text>
+<rect x='230' y='794' width='18' height='18' fill='#fbe8b5'/><text x='256' y='808' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#1f1a17'>Medium</text>
+<rect x='340' y='794' width='18' height='18' fill='#f8cfa6'/><text x='366' y='808' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#1f1a17'>High</text>
+<rect x='450' y='794' width='18' height='18' fill='#f2b3ab'/><text x='476' y='808' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#1f1a17'>Critical</text>
+<g><title>R-xx : 0 x 0 = 0 (), threshold 0, above appetite</title><rect x='120' y='823' width='60' height='24' rx='12' fill='#3b2a26' stroke='#3b2a26' stroke-width='1.5'/><text x='150.0' y='839.5' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='700' fill='#ffffff'>R-xx</text></g>
+<text x='188' y='840' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#1f1a17'>Above appetite</text>
+<g><title>R-xx : 0 x 0 = 0 (), threshold 0, within appetite</title><rect x='330' y='823' width='60' height='24' rx='12' fill='#ffffff' stroke='#3b2a26' stroke-width='1.5'/><text x='360.0' y='839.5' text-anchor='middle' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='700' fill='#3b2a26'>R-xx</text></g>
+<text x='398' y='840' font-family='Helvetica, Arial, sans-serif' font-size='14' fill='#1f1a17'>Within appetite</text>
+<text x='120' y='872' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#4a413c'>Cell colour is the risk level. Appetite is per category, so each risk is marked against its own threshold.</text>
+</svg>

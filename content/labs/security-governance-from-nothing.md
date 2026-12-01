@@ -546,6 +546,9 @@ should not leave your workspace.
 **Checkpoint:** change one sentence in a final, run the script, and see it in both the PDF and the
 DOCX. If you have to edit the PDF by hand, the pack will drift.
 
+The result is the [SigKollect governance pack v1.1](/files/sigkollect-governance-pack-v1.1.pdf)
+(PDF, 44 pages).
+
 ## What this does not cover
 
 The pack is a design. It has not been run: no meeting has met, and no KPI has a baseline. The control
@@ -564,7 +567,8 @@ leaver measure describe.
 
 ## Where this sits
 
-The full pack, the ten documents as Markdown and a case study of this lab are in my
+The full pack is [here as a PDF](/files/sigkollect-governance-pack-v1.1.pdf). The ten documents as
+Markdown, the editable DOCX and a case study of this lab are in my
 [cybersecurity portfolio](https://github.com/lawalOyinlola/cybersecurity-portfolio/tree/main/labs/sigkollect-governance).
 For a different kind of GRC work, the
 [HanTech security assessment](https://github.com/lawalOyinlola/cybersecurity-portfolio/tree/main/labs/hantech-security-assessment)

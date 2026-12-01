@@ -1,0 +1,55 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='910' height='520' viewBox='0 0 910 520' role='img' aria-label='Impact 4 and impact 5 rows against a threshold of 4'>
+<rect width='100%' height='100%' fill='#fbfaf7'/>
+<text x='60' y='52' font-family='Helvetica, Arial, sans-serif' font-size='26' font-weight='700' fill='#1f1a17'>Impact 5 never gets within a threshold of 4</text>
+<text x='60' y='84' font-family='Helvetica, Arial, sans-serif' font-size='15' fill='#4a413c'>Customer data and legal risks: treat if the score is above 4. SigKollect is fictional.</text>
+<text x='180' y='191.0' font-family='Helvetica, Arial, sans-serif' font-size='17' font-weight='700' fill='#1f1a17' text-anchor='end'>Impact 5</text>
+<rect x='200' y='130' width='130' height='110' fill='#fbe8b5' stroke='#ffffff' stroke-width='2'/>
+<text x='265.0' y='182' font-family='Helvetica, Arial, sans-serif' font-size='34' font-weight='700' fill='#1f1a17' text-anchor='middle'>5</text>
+<rect x='219.0' y='198' width='92' height='26' rx='13' fill='#3b2a26'/>
+<text x='265.0' y='216' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='700' fill='#ffffff' text-anchor='middle'>above</text>
+<rect x='336' y='130' width='130' height='110' fill='#f8cfa6' stroke='#ffffff' stroke-width='2'/>
+<text x='401.0' y='182' font-family='Helvetica, Arial, sans-serif' font-size='34' font-weight='700' fill='#1f1a17' text-anchor='middle'>10</text>
+<rect x='355.0' y='198' width='92' height='26' rx='13' fill='#3b2a26'/>
+<text x='401.0' y='216' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='700' fill='#ffffff' text-anchor='middle'>above</text>
+<rect x='472' y='130' width='130' height='110' fill='#f2b3ab' stroke='#ffffff' stroke-width='2'/>
+<text x='537.0' y='182' font-family='Helvetica, Arial, sans-serif' font-size='34' font-weight='700' fill='#1f1a17' text-anchor='middle'>15</text>
+<rect x='491.0' y='198' width='92' height='26' rx='13' fill='#3b2a26'/>
+<text x='537.0' y='216' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='700' fill='#ffffff' text-anchor='middle'>above</text>
+<rect x='608' y='130' width='130' height='110' fill='#f2b3ab' stroke='#ffffff' stroke-width='2'/>
+<text x='673.0' y='182' font-family='Helvetica, Arial, sans-serif' font-size='34' font-weight='700' fill='#1f1a17' text-anchor='middle'>20</text>
+<rect x='627.0' y='198' width='92' height='26' rx='13' fill='#3b2a26'/>
+<text x='673.0' y='216' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='700' fill='#ffffff' text-anchor='middle'>above</text>
+<rect x='744' y='130' width='130' height='110' fill='#f2b3ab' stroke='#ffffff' stroke-width='2'/>
+<text x='809.0' y='182' font-family='Helvetica, Arial, sans-serif' font-size='34' font-weight='700' fill='#1f1a17' text-anchor='middle'>25</text>
+<rect x='763.0' y='198' width='92' height='26' rx='13' fill='#3b2a26'/>
+<text x='809.0' y='216' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='700' fill='#ffffff' text-anchor='middle'>above</text>
+<text x='180' y='307.0' font-family='Helvetica, Arial, sans-serif' font-size='17' font-weight='700' fill='#1f1a17' text-anchor='end'>Impact 4</text>
+<rect x='200' y='246' width='130' height='110' fill='#d8ecd3' stroke='#ffffff' stroke-width='2'/>
+<text x='265.0' y='298' font-family='Helvetica, Arial, sans-serif' font-size='34' font-weight='700' fill='#1f1a17' text-anchor='middle'>4</text>
+<rect x='219.0' y='314' width='92' height='26' rx='13' fill='#ffffff' stroke='#3b2a26' stroke-width='2'/>
+<text x='265.0' y='332' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='700' fill='#3b2a26' text-anchor='middle'>within</text>
+<rect x='336' y='246' width='130' height='110' fill='#fbe8b5' stroke='#ffffff' stroke-width='2'/>
+<text x='401.0' y='298' font-family='Helvetica, Arial, sans-serif' font-size='34' font-weight='700' fill='#1f1a17' text-anchor='middle'>8</text>
+<rect x='355.0' y='314' width='92' height='26' rx='13' fill='#3b2a26'/>
+<text x='401.0' y='332' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='700' fill='#ffffff' text-anchor='middle'>above</text>
+<rect x='472' y='246' width='130' height='110' fill='#f8cfa6' stroke='#ffffff' stroke-width='2'/>
+<text x='537.0' y='298' font-family='Helvetica, Arial, sans-serif' font-size='34' font-weight='700' fill='#1f1a17' text-anchor='middle'>12</text>
+<rect x='491.0' y='314' width='92' height='26' rx='13' fill='#3b2a26'/>
+<text x='537.0' y='332' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='700' fill='#ffffff' text-anchor='middle'>above</text>
+<rect x='608' y='246' width='130' height='110' fill='#f2b3ab' stroke='#ffffff' stroke-width='2'/>
+<text x='673.0' y='298' font-family='Helvetica, Arial, sans-serif' font-size='34' font-weight='700' fill='#1f1a17' text-anchor='middle'>16</text>
+<rect x='627.0' y='314' width='92' height='26' rx='13' fill='#3b2a26'/>
+<text x='673.0' y='332' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='700' fill='#ffffff' text-anchor='middle'>above</text>
+<rect x='744' y='246' width='130' height='110' fill='#f2b3ab' stroke='#ffffff' stroke-width='2'/>
+<text x='809.0' y='298' font-family='Helvetica, Arial, sans-serif' font-size='34' font-weight='700' fill='#1f1a17' text-anchor='middle'>20</text>
+<rect x='763.0' y='314' width='92' height='26' rx='13' fill='#3b2a26'/>
+<text x='809.0' y='332' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='700' fill='#ffffff' text-anchor='middle'>above</text>
+<text x='265.0' y='390' font-family='Helvetica, Arial, sans-serif' font-size='16' fill='#1f1a17' text-anchor='middle'>1</text>
+<text x='401.0' y='390' font-family='Helvetica, Arial, sans-serif' font-size='16' fill='#1f1a17' text-anchor='middle'>2</text>
+<text x='537.0' y='390' font-family='Helvetica, Arial, sans-serif' font-size='16' fill='#1f1a17' text-anchor='middle'>3</text>
+<text x='673.0' y='390' font-family='Helvetica, Arial, sans-serif' font-size='16' fill='#1f1a17' text-anchor='middle'>4</text>
+<text x='809.0' y='390' font-family='Helvetica, Arial, sans-serif' font-size='16' fill='#1f1a17' text-anchor='middle'>5</text>
+<text x='537.0' y='418' font-family='Helvetica, Arial, sans-serif' font-size='17' font-weight='700' fill='#1f1a17' text-anchor='middle'>Likelihood</text>
+<text x='60' y='486' font-family='Helvetica, Arial, sans-serif' font-size='15' fill='#1f1a17'>Even at the lowest likelihood, impact 5 scores 5. Only a control that makes one event smaller,</text>
+<text x='60' y='508' font-family='Helvetica, Arial, sans-serif' font-size='15' fill='#1f1a17'>insurance for the money, or the board's signature can deal with what is left.</text>
+</svg>
