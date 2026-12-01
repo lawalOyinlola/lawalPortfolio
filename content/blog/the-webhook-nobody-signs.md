@@ -72,22 +72,34 @@ I have described verifying the sender. I have not described replay protection, w
 
 ## Run it against your own
 
-Aim the request from the top of this post at your own webhook, with a plausible body and no credentials:
+Take a real event body for your endpoint, the kind your provider actually sends (its documentation has examples, and so do your logs), and keep it in a variable. Use the same body in every request below, so that a rejection can only come from the check you are testing, not from a body your code fails to parse. With no credentials:
 
 ```bash
+BODY='{"event":"payment.succeeded","amount":5000,"customer":"cus_123"}'  # your provider's real event shape
 curl -s -o /dev/null -w "%{http_code}\n" -X POST https://your-api.example/webhooks/your-endpoint \
-  -H "Content-Type: application/json" -d '{"test":true}'
+  -H "Content-Type: application/json" -d "$BODY"
 ```
 
-You want a `401` or a `403`. A `200` means the door is open. If you do get a rejection, send it again with a valid signature to make sure the good path works, then change one character of the body and send it once more:
+You want a `401` or a `403`. A `200` means the door is open, or may be: some endpoints answer 200 to everything and quietly drop what fails, and some acknowledge first and check later. So after a 200, look in the logs or the data for whether the event was acted on. A `400` proves nothing either way, because it usually means the body failed validation before any check ran.
+
+If you do get a rejection, send the same body with a valid signature to make sure the good path works:
 
 ```bash
-BODY='{"test":true}'
 SIG=$(printf '%s' "$BODY" | openssl dgst -sha256 -hmac "$YOUR_APP_SECRET" | sed 's/^.* //')
 curl -s -o /dev/null -w "%{http_code}\n" -X POST https://your-api.example/webhooks/your-endpoint \
   -H "Content-Type: application/json" -H "X-Hub-Signature-256: sha256=$SIG" -d "$BODY"
 ```
 
-The first request should pass, and the same signature on a changed body should fail. If both pass, the signature is being read and then ignored.
+Then change one value in the body, keep the old signature, and send it again:
 
-![Three requests to aim at your own webhook. With no credentials and a plausible body you want a 401 or 403, and a 200 means the door is open. With a valid signature you want it to pass. With the same signature and one character of the body changed you want it to fail, and if both of those last two pass, the signature is read and then ignored.](/images/blog/the-webhook-nobody-signs/test-your-own.png)
+```bash
+TAMPERED='{"event":"payment.succeeded","amount":9000,"customer":"cus_123"}'  # the same body, one value changed
+curl -s -o /dev/null -w "%{http_code}\n" -X POST https://your-api.example/webhooks/your-endpoint \
+  -H "Content-Type: application/json" -H "X-Hub-Signature-256: sha256=$SIG" -d "$TAMPERED"
+```
+
+The signed request should pass and be processed, and the tampered one should fail and leave no trace in the data. The tampered body is still valid JSON in the same shape, so if it is rejected, the signature check rejected it. If both pass, the signature is being read and then ignored.
+
+If your endpoint uses a shared secret in a header instead, like the first door above, run the same pair with that header: the right secret should pass, and the same request with one character of the secret changed should fail.
+
+![Three requests to aim at your own webhook. With no credentials and a plausible body you want a 401 or 403, and a 200 means the door is open. With a valid signature you want it to pass. With the same signature and one value in the body changed you want it to fail, and if both of those last two pass, the signature is read and then ignored.](/images/blog/the-webhook-nobody-signs/test-your-own.png)
