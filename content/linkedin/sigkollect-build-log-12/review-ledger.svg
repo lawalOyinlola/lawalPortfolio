@@ -1,0 +1,38 @@
+<svg viewBox="0 0 1080 1350" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+<rect width="1080" height="1350" fill="#f6f8fa"/>
+<text x="80" y="100" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="19" font-weight="700" fill="#59636e" text-anchor="start" letter-spacing="2">REVIEW FINDINGS · FOUR PULL REQUESTS</text>
+<text x="1000" y="100" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="400" fill="#59636e" text-anchor="end" >SigKollect build log · Part 12</text>
+<text x="80" y="196" font-family="Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#1f2328" text-anchor="start" letter-spacing="-1">Most findings were right.</text>
+<text x="80" y="258" font-family="Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#cf222e" text-anchor="start" letter-spacing="-1">One was not.</text>
+<rect x="80" y="310" width="920" height="526" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
+<text x="104" y="352" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#1a7f37" text-anchor="start" letter-spacing="2">Accepted</text>
+<circle cx="122" cy="402" r="15" fill="#1a7f37"/>
+<path d="M 114 402 L 120 408 L 131 395" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="154" y="410" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#1f2328" text-anchor="start" >Cybercrimes Act: report immediately; 72 hours is the offence point</text>
+<circle cx="122" cy="478" r="15" fill="#1a7f37"/>
+<path d="M 114 478 L 120 484 L 131 471" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="154" y="486" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#1f2328" text-anchor="start" >The self-approval loop now ends at the board</text>
+<circle cx="122" cy="554" r="15" fill="#1a7f37"/>
+<path d="M 114 554 L 120 560 L 131 547" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="154" y="562" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#1f2328" text-anchor="start" >Leaver removal proven by a timestamped record</text>
+<circle cx="122" cy="630" r="15" fill="#1a7f37"/>
+<path d="M 114 630 L 120 636 L 131 623" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="154" y="638" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#1f2328" text-anchor="start" >GAID Art 33(4): all three triggers, every relevant authority</text>
+<circle cx="122" cy="706" r="15" fill="#1a7f37"/>
+<path d="M 114 706 L 120 712 L 131 699" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="154" y="714" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#1f2328" text-anchor="start" >The processor's notice under the NDPA, not only the GDPR</text>
+<circle cx="122" cy="782" r="15" fill="#1a7f37"/>
+<path d="M 114 782 L 120 788 L 131 775" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="154" y="790" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#1f2328" text-anchor="start" >Affected people: the clock starts on awareness</text>
+<rect x="80" y="866" width="920" height="196" rx="10" fill="#ffffff" stroke="#cf222e" stroke-width="2"/>
+<text x="104" y="908" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#cf222e" text-anchor="start" letter-spacing="2">Declined</text>
+<circle cx="122" cy="950" r="15" fill="#cf222e"/>
+<path d="M 115 943 L 129 957 M 129 943 L 115 957" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>
+<text x="154" y="958" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#1f2328" text-anchor="start" >"The Cybercrimes Act clock starts at occurrence."</text>
+<text x="154" y="1002" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="400" fill="#59636e" text-anchor="start" >Reason: section 21(3), as amended in 2024,</text>
+<text x="154" y="1032" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="400" fill="#59636e" text-anchor="start" >says "within 72 hours of its detection".</text>
+<text x="80" y="1196" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#1f2328" text-anchor="start" >Every legal finding was checked against the statute</text>
+<text x="80" y="1230" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#1f2328" text-anchor="start" >before anything changed.</text>
+<text x="80" y="1288" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="400" fill="#59636e" text-anchor="start" >Lawal Oyinlola ·</text>
+<g aria-label="IAM LAWAL LTD" role="img"><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#0969da" text-anchor="middle" transform="translate(267.1 1288)">I</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#0969da" text-anchor="middle" transform="translate(280.3 1288)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#0969da" text-anchor="middle" transform="translate(293.5 1288)">M</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#0969da" text-anchor="middle" transform="translate(319.9 1288) scale(-1 1)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#0969da" text-anchor="middle" transform="translate(333.1 1288)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#0969da" text-anchor="middle" transform="translate(346.3 1288)">W</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#0969da" text-anchor="middle" transform="translate(359.5 1288)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#0969da" text-anchor="middle" transform="translate(372.7 1288) scale(-1 1)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#0969da" text-anchor="middle" transform="translate(399.1 1288)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#0969da" text-anchor="middle" transform="translate(412.3 1288)">T</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#0969da" text-anchor="middle" transform="translate(425.5 1288)">D</text></g>
+</svg>

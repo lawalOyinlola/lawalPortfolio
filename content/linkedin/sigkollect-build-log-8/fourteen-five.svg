@@ -1,0 +1,71 @@
+<svg viewBox="0 0 1080 1350" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+<defs></defs>
+<rect width="1080" height="1350" fill="#f6f1e7"/>
+<text x="80" y="100" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="19" font-weight="700" fill="#7a1f2b" text-anchor="start" letter-spacing="4">GOVERNANCE KPIs</text>
+<text x="1000" y="100" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="400" fill="#8a7f74" text-anchor="end" >SigKollect build log · Part 8</text>
+<line x1="80" y1="122" x2="1000" y2="122" stroke="#2a2422" stroke-width="1.5"/>
+<line x1="80" y1="128" x2="1000" y2="128" stroke="#2a2422" stroke-width="0.6"/>
+<text x="80" y="222" font-family="Georgia, Times New Roman, serif" font-size="74" font-weight="700" fill="#2a2422" text-anchor="start" >14 measures.</text>
+<text x="80" y="302" font-family="Georgia, Times New Roman, serif" font-size="74" font-weight="700" fill="#7a1f2b" text-anchor="start" font-style="italic">The board sees 5.</text>
+<rect x="80" y="352" width="450" height="92" rx="6" fill="#7a1f2b" stroke="#7a1f2b" stroke-width="2"/>
+<text x="102" y="392" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="700" fill="#f6f1e7" text-anchor="start" >01</text>
+<text x="152" y="392" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#f6f1e7" text-anchor="start" >Charter objectives on track</text>
+<text x="152" y="422" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="15" font-weight="700" fill="#f3d9b1" text-anchor="start" letter-spacing="2">BOARD</text>
+<rect x="550" y="352" width="450" height="92" rx="6" fill="#7a1f2b" stroke="#7a1f2b" stroke-width="2"/>
+<text x="572" y="392" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="700" fill="#f6f1e7" text-anchor="start" >02</text>
+<text x="622" y="392" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#f6f1e7" text-anchor="start" >Risks waiting for a decision</text>
+<text x="622" y="422" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="15" font-weight="700" fill="#f3d9b1" text-anchor="start" letter-spacing="2">BOARD</text>
+<rect x="80" y="460" width="450" height="92" rx="6" fill="none" stroke="#d9cfbf" stroke-width="2"/>
+<text x="102" y="500" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="700" fill="#8a7f74" text-anchor="start" >03</text>
+<text x="152" y="500" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="400" fill="#2a2422" text-anchor="start" >Core policies approved</text>
+<text x="152" y="530" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="15" font-weight="400" fill="#8a7f74" text-anchor="start" >Steering committee</text>
+<rect x="550" y="460" width="450" height="92" rx="6" fill="none" stroke="#d9cfbf" stroke-width="2"/>
+<text x="572" y="500" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="700" fill="#8a7f74" text-anchor="start" >04</text>
+<text x="622" y="500" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="400" fill="#2a2422" text-anchor="start" >Suppliers assessed</text>
+<text x="622" y="530" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="15" font-weight="400" fill="#8a7f74" text-anchor="start" >Risk review</text>
+<rect x="80" y="568" width="450" height="92" rx="6" fill="none" stroke="#d9cfbf" stroke-width="2"/>
+<text x="102" y="608" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="700" fill="#8a7f74" text-anchor="start" >05</text>
+<text x="152" y="608" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="400" fill="#2a2422" text-anchor="start" >Systems with a named owner</text>
+<text x="152" y="638" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="15" font-weight="400" fill="#8a7f74" text-anchor="start" >Risk review</text>
+<rect x="550" y="568" width="450" height="92" rx="6" fill="#7a1f2b" stroke="#7a1f2b" stroke-width="2"/>
+<text x="572" y="608" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="700" fill="#f6f1e7" text-anchor="start" >06</text>
+<text x="622" y="608" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#f6f1e7" text-anchor="start" >MFA on customer-data systems</text>
+<text x="622" y="638" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="15" font-weight="700" fill="#f3d9b1" text-anchor="start" letter-spacing="2">BOARD</text>
+<rect x="80" y="676" width="450" height="92" rx="6" fill="none" stroke="#d9cfbf" stroke-width="2"/>
+<text x="102" y="716" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="700" fill="#8a7f74" text-anchor="start" >07</text>
+<text x="152" y="716" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="400" fill="#2a2422" text-anchor="start" >Leaver access removed on time</text>
+<text x="152" y="746" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="15" font-weight="400" fill="#8a7f74" text-anchor="start" >Risk review</text>
+<rect x="550" y="676" width="450" height="92" rx="6" fill="none" stroke="#d9cfbf" stroke-width="2"/>
+<text x="572" y="716" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="700" fill="#8a7f74" text-anchor="start" >08</text>
+<text x="622" y="716" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="400" fill="#2a2422" text-anchor="start" >Access review complete</text>
+<text x="622" y="746" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="15" font-weight="400" fill="#8a7f74" text-anchor="start" >Steering committee</text>
+<rect x="80" y="784" width="450" height="92" rx="6" fill="none" stroke="#d9cfbf" stroke-width="2"/>
+<text x="102" y="824" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="700" fill="#8a7f74" text-anchor="start" >09</text>
+<text x="152" y="824" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="400" fill="#2a2422" text-anchor="start" >Critical fixes on time</text>
+<text x="152" y="854" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="15" font-weight="400" fill="#8a7f74" text-anchor="start" >Risk review</text>
+<rect x="550" y="784" width="450" height="92" rx="6" fill="none" stroke="#d9cfbf" stroke-width="2"/>
+<text x="572" y="824" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="700" fill="#8a7f74" text-anchor="start" >10</text>
+<text x="622" y="824" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="400" fill="#2a2422" text-anchor="start" >Training complete</text>
+<text x="622" y="854" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="15" font-weight="400" fill="#8a7f74" text-anchor="start" >Steering committee</text>
+<rect x="80" y="892" width="450" height="92" rx="6" fill="none" stroke="#d9cfbf" stroke-width="2"/>
+<text x="102" y="932" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="700" fill="#8a7f74" text-anchor="start" >11</text>
+<text x="152" y="932" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="400" fill="#2a2422" text-anchor="start" >Incidents reported in 1 hour</text>
+<text x="152" y="962" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="15" font-weight="400" fill="#8a7f74" text-anchor="start" >Incident review</text>
+<rect x="550" y="892" width="450" height="92" rx="6" fill="#7a1f2b" stroke="#7a1f2b" stroke-width="2"/>
+<text x="572" y="932" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="700" fill="#f6f1e7" text-anchor="start" >12</text>
+<text x="622" y="932" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#f6f1e7" text-anchor="start" >Regulator notices on time</text>
+<text x="622" y="962" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="15" font-weight="700" fill="#f3d9b1" text-anchor="start" letter-spacing="2">BOARD</text>
+<rect x="80" y="1000" width="450" height="92" rx="6" fill="none" stroke="#d9cfbf" stroke-width="2"/>
+<text x="102" y="1040" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="700" fill="#8a7f74" text-anchor="start" >13</text>
+<text x="152" y="1040" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="400" fill="#2a2422" text-anchor="start" >Unplanned downtime</text>
+<text x="152" y="1070" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="15" font-weight="400" fill="#8a7f74" text-anchor="start" >Steering committee</text>
+<rect x="550" y="1000" width="450" height="92" rx="6" fill="#7a1f2b" stroke="#7a1f2b" stroke-width="2"/>
+<text x="572" y="1040" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="700" fill="#f6f1e7" text-anchor="start" >14</text>
+<text x="622" y="1040" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#f6f1e7" text-anchor="start" >Questionnaires answered on time</text>
+<text x="622" y="1070" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="15" font-weight="700" fill="#f3d9b1" text-anchor="start" letter-spacing="2">BOARD</text>
+<text x="80" y="1150" font-family="Georgia, Times New Roman, serif" font-size="26" font-weight="400" fill="#2a2422" text-anchor="start" >Three directors. About 15 minutes for security.</text>
+<text x="80" y="1188" font-family="Georgia, Times New Roman, serif" font-size="26" font-weight="700" fill="#7a1f2b" text-anchor="start" font-style="italic">Five slides.</text>
+<line x1="80" y1="1244" x2="1000" y2="1244" stroke="#d9cfbf" stroke-width="1.5"/>
+<text x="80" y="1284" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="400" fill="#8a7f74" text-anchor="start" >Lawal Oyinlola ·</text>
+<g aria-label="IAM LAWAL LTD" role="img"><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#7a1f2b" text-anchor="middle" transform="translate(273.4 1284)">I</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#7a1f2b" text-anchor="middle" transform="translate(287.2 1284)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#7a1f2b" text-anchor="middle" transform="translate(301.0 1284)">M</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#7a1f2b" text-anchor="middle" transform="translate(328.6 1284) scale(-1 1)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#7a1f2b" text-anchor="middle" transform="translate(342.4 1284)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#7a1f2b" text-anchor="middle" transform="translate(356.2 1284)">W</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#7a1f2b" text-anchor="middle" transform="translate(370.0 1284)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#7a1f2b" text-anchor="middle" transform="translate(383.8 1284) scale(-1 1)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#7a1f2b" text-anchor="middle" transform="translate(411.4 1284)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#7a1f2b" text-anchor="middle" transform="translate(425.2 1284)">T</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#7a1f2b" text-anchor="middle" transform="translate(439.0 1284)">D</text></g>
+</svg>

@@ -1,0 +1,47 @@
+<svg viewBox="0 0 1080 1350" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+<rect width="1080" height="1350" fill="#f6f8fa"/>
+<text x="80" y="100" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="19" font-weight="700" fill="#59636e" text-anchor="start" letter-spacing="2">PULL REQUEST · FILES CHANGED</text>
+<text x="1000" y="100" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="400" fill="#59636e" text-anchor="end" >SigKollect build log · Part 12</text>
+<text x="80" y="196" font-family="Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#1f2328" text-anchor="start" letter-spacing="-1">The reviewer found a loop.</text>
+<text x="80" y="258" font-family="Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#cf222e" text-anchor="start" letter-spacing="-1">The CEO approved the CEO.</text>
+<rect x="80" y="310" width="920" height="452" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
+<path d="M 80 320 Q 80 310 90 310 L 990 310 Q 1000 310 1000 320 L 1000 360 L 80 360 Z" fill="#f6f8fa"/>
+<line x1="80" y1="360" x2="1000" y2="360" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="104" y="343" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="19" font-weight="700" fill="#1f2328" text-anchor="start" >lab1-governance/04-risk-appetite.md</text>
+<text x="976" y="343" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="400" fill="#59636e" text-anchor="end" >+1 -1</text>
+<text x="104" y="394" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="700" fill="#1f2328" text-anchor="start" > </text>
+<text x="136" y="394" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="400" fill="#1f2328" text-anchor="start" >Nobody approves their own acceptance. If the</text>
+<text x="104" y="442" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="700" fill="#1f2328" text-anchor="start" > </text>
+<text x="136" y="442" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="400" fill="#1f2328" text-anchor="start" >approver also prepared it, their line manager</text>
+<text x="104" y="490" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="700" fill="#1f2328" text-anchor="start" > </text>
+<text x="136" y="490" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="400" fill="#1f2328" text-anchor="start" >approves it</text>
+<rect x="82" y="506" width="916" height="48" fill="#ffebe9"/>
+<text x="104" y="538" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="700" fill="#82071e" text-anchor="start" >-</text>
+<text x="136" y="538" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="400" fill="#82071e" text-anchor="start" >instead. For an executive, that is the CEO.</text>
+<rect x="82" y="554" width="916" height="48" fill="#ffebe9"/>
+<text x="104" y="586" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="700" fill="#82071e" text-anchor="start" >-</text>
+<text x="136" y="586" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="400" fill="#82071e" text-anchor="start" >This follows RACI rule 5.</text>
+<rect x="82" y="602" width="916" height="48" fill="#dafbe1"/>
+<text x="104" y="634" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="700" fill="#116329" text-anchor="start" >+</text>
+<text x="136" y="634" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="400" fill="#116329" text-anchor="start" >instead. For an executive, that is the CEO.</text>
+<rect x="82" y="650" width="916" height="48" fill="#dafbe1"/>
+<rect x="132" y="659" width="410" height="30" rx="4" fill="#aceebb"/>
+<text x="104" y="682" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="700" fill="#116329" text-anchor="start" >+</text>
+<text x="136" y="682" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="400" fill="#116329" text-anchor="start" >For the CEO, it is the board.</text>
+<rect x="82" y="698" width="916" height="48" fill="#dafbe1"/>
+<text x="104" y="730" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="700" fill="#116329" text-anchor="start" >+</text>
+<text x="136" y="730" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="400" fill="#116329" text-anchor="start" >This follows RACI rule 5.</text>
+<rect x="80" y="796" width="920" height="232" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
+<circle cx="122" cy="842" r="20" fill="#0969da"/>
+<text x="122" y="849" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle" >AI</text>
+<text x="156" y="838" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1f2328" text-anchor="start" >AI reviewer</text>
+<text x="156" y="864" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#59636e" text-anchor="start" >commented on the diff</text>
+<text x="104" y="916" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="400" fill="#1f2328" text-anchor="start" >A CEO-prepared acceptance is sent back to the CEO.</text>
+<text x="104" y="952" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="400" fill="#1f2328" text-anchor="start" >The approval loops to the person who prepared it.</text>
+<rect x="104" y="976" width="370" height="36" rx="18" fill="#dafbe1"/>
+<text x="124" y="1000" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1a7f37" text-anchor="start" >Resolved · fixed in the next commit</text>
+<text x="80" y="1100" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#1f2328" text-anchor="start" >The rule came from an earlier review.</text>
+<text x="80" y="1138" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="400" fill="#59636e" text-anchor="start" >The next review found what it did at the top.</text>
+<text x="80" y="1288" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="400" fill="#59636e" text-anchor="start" >Lawal Oyinlola ·</text>
+<g aria-label="IAM LAWAL LTD" role="img"><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#0969da" text-anchor="middle" transform="translate(267.1 1288)">I</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#0969da" text-anchor="middle" transform="translate(280.3 1288)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#0969da" text-anchor="middle" transform="translate(293.5 1288)">M</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#0969da" text-anchor="middle" transform="translate(319.9 1288) scale(-1 1)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#0969da" text-anchor="middle" transform="translate(333.1 1288)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#0969da" text-anchor="middle" transform="translate(346.3 1288)">W</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#0969da" text-anchor="middle" transform="translate(359.5 1288)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#0969da" text-anchor="middle" transform="translate(372.7 1288) scale(-1 1)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#0969da" text-anchor="middle" transform="translate(399.1 1288)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#0969da" text-anchor="middle" transform="translate(412.3 1288)">T</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#0969da" text-anchor="middle" transform="translate(425.5 1288)">D</text></g>
+</svg>
