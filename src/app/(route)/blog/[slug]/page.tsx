@@ -12,6 +12,7 @@ import {
   toAbsoluteAssetUrl,
 } from "@/lib/content";
 import { renderMarkdown } from "@/lib/markdown";
+import BackToListLink from "@/components/content/BackToListLink";
 import Prose from "@/components/content/Prose";
 import TableOfContents from "@/components/content/TableOfContents";
 import ArticleJsonLd from "@/components/content/ArticleJsonLd";
@@ -125,12 +126,12 @@ export default async function BlogPostPage({
 
       <div className="wrapper mx-auto">
         <header className="max-w-3xl">
-          <Link
-            href="/blog"
+          <BackToListLink
+            path="/blog"
             className="text-xs uppercase tracking-widest text-muted-foreground transition-colors hover:text-primary"
           >
             ← All writing
-          </Link>
+          </BackToListLink>
 
           <h1 className="title mt-6 text-primary normal-case">{title}</h1>
 
