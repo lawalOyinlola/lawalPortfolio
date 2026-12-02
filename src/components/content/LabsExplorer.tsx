@@ -6,6 +6,7 @@ import type { CSSProperties } from "react";
 import Image from "next/image";
 import { CaretDownIcon, MagnifyingGlassIcon, XIcon } from "@phosphor-icons/react";
 import { useHeldHeight } from "@/hooks/useHeldHeight";
+import { useUrlPage } from "@/hooks/useUrlPage";
 import { getTagColor } from "@/lib/tag-colors";
 import CoverReveal from "./CoverReveal";
 import Pagination from "./Pagination";
@@ -162,7 +163,7 @@ export default function LabsExplorer({
   const [activeTags, setActiveTags] = useState<string[]>([]);
   const [sortKey, setSortKey] = useState("series");
   const [sortDir, setSortDir] = useState<SortDir>("asc");
-  const [page, setPage] = useState(1);
+  const { page, goToPage, resetPage } = useUrlPage();
   // Below lg, search, sort and topics fold behind one toggle so the labs
   // start near the top of the screen; from lg up they sit in the sidebar.
   // The same fold as the blog's.
@@ -234,25 +235,25 @@ export default function LabsExplorer({
         ? current.filter((t) => t !== tag)
         : [...current, tag],
     );
-    setPage(1);
+    resetPage();
     scrollToResults();
   }
 
   function clearAll() {
     setQuery("");
     setActiveTags([]);
-    setPage(1);
+    resetPage();
     scrollToResults();
   }
 
   function changeSort(key: string, dir: SortDir) {
     setSortKey(key);
     setSortDir(dir);
-    setPage(1);
+    resetPage();
   }
 
   function changePage(next: number) {
-    setPage(next);
+    goToPage(next);
     scrollToResults();
   }
 
@@ -394,7 +395,7 @@ export default function LabsExplorer({
               value={query}
               onChange={(e) => {
                 setQuery(e.target.value);
-                setPage(1);
+                resetPage();
               }}
               placeholder="Wazuh, phishing, UTM"
               className="search-field w-full rounded-full border border-border bg-transparent py-2 pl-9 pr-9 text-sm text-primary outline-none transition-colors placeholder:text-muted-foreground/70 focus-visible:border-ring"
@@ -404,7 +405,7 @@ export default function LabsExplorer({
                 type="button"
                 onClick={() => {
                   setQuery("");
-                  setPage(1);
+                  resetPage();
                 }}
                 aria-label="Clear search"
                 className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded-full p-1 text-muted-foreground transition-colors hover:text-primary"
