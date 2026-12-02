@@ -1,7 +1,6 @@
 import type { CSSProperties } from "react";
 import type { Metadata } from "next";
 import Image from "next/image";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BRAND } from "@/app/constants";
 import {
@@ -11,6 +10,7 @@ import {
   toAbsoluteAssetUrl,
 } from "@/lib/content";
 import { renderMarkdown } from "@/lib/markdown";
+import BackToListLink from "@/components/content/BackToListLink";
 import Prose from "@/components/content/Prose";
 import TableOfContents from "@/components/content/TableOfContents";
 import ArticleJsonLd from "@/components/content/ArticleJsonLd";
@@ -154,12 +154,12 @@ export default async function LabPostPage({
 
       <div className="wrapper mx-auto">
         <header className="max-w-3xl">
-          <Link
-            href="/security/labs"
+          <BackToListLink
+            path="/security/labs"
             className="text-xs uppercase tracking-widest text-muted-foreground transition-colors hover:text-primary"
           >
             ← All labs
-          </Link>
+          </BackToListLink>
 
           <h1 className="title mt-6 text-primary normal-case">{title}</h1>
 
