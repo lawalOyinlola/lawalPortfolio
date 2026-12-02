@@ -3,6 +3,7 @@
 import { useId, useMemo, useRef, useState } from "react";
 import { CaretDownIcon, MagnifyingGlassIcon, XIcon } from "@phosphor-icons/react";
 import { useHeldHeight } from "@/hooks/useHeldHeight";
+import { useUrlPage } from "@/hooks/useUrlPage";
 import { getTagColor } from "@/lib/tag-colors";
 import Pagination from "./Pagination";
 import PostCard, { type PostSummary } from "./PostCard";
@@ -40,7 +41,7 @@ export default function BlogExplorer({ posts }: { posts: PostSummary[] }) {
   const [activeTags, setActiveTags] = useState<string[]>([]);
   const [sortKey, setSortKey] = useState("date");
   const [sortDir, setSortDir] = useState<SortDir>("desc");
-  const [page, setPage] = useState(1);
+  const { page, goToPage, resetPage } = useUrlPage();
   // Below lg, search, sort and topics fold behind one toggle so the posts
   // start near the top of the screen; from lg up they sit in the sidebar.
   const [filtersOpen, setFiltersOpen] = useState(false);
@@ -144,7 +145,7 @@ export default function BlogExplorer({ posts }: { posts: PostSummary[] }) {
   const activeCount = activeTags.length + (query.trim() ? 1 : 0);
 
   function changePage(next: number) {
-    setPage(next);
+    goToPage(next);
     scrollToResults();
   }
 
@@ -154,14 +155,14 @@ export default function BlogExplorer({ posts }: { posts: PostSummary[] }) {
         ? current.filter((t) => t !== tag)
         : [...current, tag],
     );
-    setPage(1);
+    resetPage();
     scrollToResults();
   }
 
   function clearAll() {
     setQuery("");
     setActiveTags([]);
-    setPage(1);
+    resetPage();
     scrollToResults();
   }
 
@@ -171,7 +172,7 @@ export default function BlogExplorer({ posts }: { posts: PostSummary[] }) {
   function changeSort(key: string, dir: SortDir) {
     setSortKey(key);
     setSortDir(dir);
-    setPage(1);
+    resetPage();
   }
 
   return (
@@ -222,7 +223,7 @@ export default function BlogExplorer({ posts }: { posts: PostSummary[] }) {
               value={query}
               onChange={(e) => {
                 setQuery(e.target.value);
-                setPage(1);
+                resetPage();
               }}
               placeholder="WAF, careers, tooling"
               className="search-field w-full rounded-full border border-border bg-transparent py-2 pl-9 pr-9 text-sm text-primary outline-none transition-colors placeholder:text-muted-foreground/70 focus-visible:border-ring"
@@ -232,7 +233,7 @@ export default function BlogExplorer({ posts }: { posts: PostSummary[] }) {
                 type="button"
                 onClick={() => {
                   setQuery("");
-                  setPage(1);
+                  resetPage();
                 }}
                 aria-label="Clear search"
                 className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded-full p-1 text-muted-foreground transition-colors hover:text-primary"
