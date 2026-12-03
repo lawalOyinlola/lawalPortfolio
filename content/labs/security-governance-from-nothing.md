@@ -10,7 +10,7 @@ platform: "Self-hosted"
 target: "A fictional payments company (SigKollect)"
 difficulty: "Medium"
 os: "N/A"
-categories: [grc, governance, compliance]
+categories: [grc]
 tools: ["NIST CSF 2.0", "CIS Controls v8.1", "ISO/IEC 27001", Markdown, Python, "Headless Chrome"]
 cves: []
 skills: [gap-analysis, raci, risk-appetite, framework-selection, kpis, regulatory-scoping]

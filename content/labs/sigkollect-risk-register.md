@@ -9,7 +9,7 @@ platform: "Self-hosted"
 target: "A fictional payments company (SigKollect)"
 difficulty: "Medium"
 os: "N/A"
-categories: [grc, risk, compliance]
+categories: [grc]
 tools: ["NIST CSF 2.0", "CIS Controls v8.1", "NIST SP 800-30", Python, "Headless Chrome", CSV]
 cves: []
 skills: [risk-assessment, risk-scoring, risk-treatment, ale, threat-modelling, board-reporting]

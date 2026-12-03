@@ -9,7 +9,7 @@ platform: "Self-hosted"
 target: "OWASP Juice Shop"
 difficulty: "Medium"
 os: "Web"
-categories: [appsec, waf, runtime-defence]
+categories: [appsec]
 tools: [ModSecurity, "OWASP CRS", NGINX, Docker, "Juice Shop", Python, curl, jq]
 cves: []
 skills: [waf-tuning, owasp-crs, false-positive-analysis, virtual-patching, detection-engineering, defence-in-depth]
