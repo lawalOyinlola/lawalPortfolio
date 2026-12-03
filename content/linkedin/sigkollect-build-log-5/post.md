@@ -4,7 +4,9 @@ platform: linkedin
 series: SigKollect build log
 part: 5
 companion_to: none
-status: draft
+status: posted
+posted_url: https://lnkd.in/p/exkm3dsP
+posted_date: 2026-12-02
 ---
 
 # LinkedIn: SigKollect build log, part 5
@@ -61,7 +63,7 @@ A card headed "The real page: page 14 of 44". The headline reads "20 activities.
 ## Related
 
 - Earlier: [Part 4, the charter](../sigkollect-build-log-4/post.md)
-- Next: Part 6, the risk appetite (link added when it is posted)
+- Next: [Part 6, the risk appetite](https://lnkd.in/p/eYHxKSyb)
 
 ## Claims
 
