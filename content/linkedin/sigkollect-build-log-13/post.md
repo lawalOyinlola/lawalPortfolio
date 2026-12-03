@@ -1,5 +1,5 @@
 ---
-title: "SigKollect build log, part 13: one severe consequence is enough"
+title: "SigKollect build log, part 13: the risk nobody listed"
 platform: linkedin
 series: SigKollect build log
 part: 13
@@ -9,52 +9,59 @@ status: draft
 
 # LinkedIn: SigKollect build log, part 13
 
-Images: not made yet. Idea: a document (carousel) of two pages, the five impact areas for R-13 with the highest one circled, then the likelihood bands with the evidence each one needs. Next in the series: part 14, the residual scores.
+Images: two existing figures from the lab 2 page, as a carousel: `public/images/labs/sigkollect-risk-register/threat-sources.svg` (risks per threat source, the empty rows) and `board-paper-page-1.png` (the three decisions and the empty decision record). Both need a 1080×1350 card frame before `tasks/linkedin-carousel.py`; not made yet. Post after lab 2 is live (it is, since 2026-12-01). Next in the series: part 14, lab 3 (identity and access).
 
 ## Copy this
 
 ```text
-SigKollect's risk scales score impact as the worst of five consequences, not the average of them. One severe consequence is enough.
+SigKollect's risk register had 17 risks, and not one of them was about the checkout going down.
 
-SigKollect is the fictional Lagos payments company I'm building a security programme for, and lab 2 is its risk register: 18 risks, each scored for likelihood and impact on a 5 by 5 grid. Before a single risk got a number, the scales had to say what each number means in SigKollect's own terms. Impact has five areas: money lost, customer data, legal and regulatory, downtime of the checkout, and reputation. Each has five bands, tied to the risk appetite where it can be. Band 2 of the money scale ends at $50,000, because that is the most the appetite allows one event to cost.
+Sorting the threats by source, using the four types in NIST SP 800-30, showed it. Attackers, human mistakes and regulators were all there. The structural row, failing hardware and software, was empty, for a payments company whose merchants lose sales every minute it is offline. The evidence was already in lab 1: nightly database backups, and a restore nobody had ever tested.
 
-The rule that mattered most is how the five areas combine. Take payouts redirected through a phished support account. The money lost scores 3, and a merchant whose payout goes to an attacker is likely to leave, which scores 4 on reputation. An average would put that risk somewhere around 3.5 and start a debate about rounding. Taking the highest gives 4, and that is the honest answer, because the merchant doesn't leave by an average.
+That became risk 18: a 4-hour recovery target, a runbook and a timed restore every quarter. Restore tests don't stop outages, so it stays above the appetite and goes to the board with ten others.
 
-Likelihood got the same treatment. Each band names the evidence that points to it, not just a percentage. A 5 means it happened at SigKollect in 2026 and the cause is still open. A 4 means it happened in the last two years and the cause is only partly fixed. That only works because every event in the company's history has an exact month, which looked fussy when the brief was written and pays off here: "has this happened here, and when" becomes a question with an answer.
+The board paper asks for three decisions: approve 24 actions, accept those 11 risks, and buy the insurance. It ends with an empty decision record for the board to fill in. Lab 2 of this fictional payments company's programme is published.
 
-The bands themselves are assumptions for a company of about 150 people and $6 million in revenue, not benchmarks, and the scales say so at the top.
+Sort your own register by threat source. An empty row is either true, or nobody thought of it.
 
-If your risk method averages impact areas, find the risk with the biggest gap between its worst and its mildest consequence. That gap is what the average hides.
+Next: lab 3, where an HR file decides who gets an account.
 
-Part 14 is the residual scores, where my own first attempt lowered impact for the wrong reason.
+#CyberSecurity #GRC #RiskManagement #BusinessContinuity #SigKollectBuildLog
+```
 
-#CyberSecurity #GRC #RiskManagement #RiskAssessment #SigKollectBuildLog
+## First comment (links)
+
+Post straight after the post goes live. All three links were live on 2026-12-03.
+
+```text
+Lab 2 in full, if you want to go through it:
+The step-by-step guide: https://lawaloyinlola.com/security/labs/sigkollect-risk-register
+The case study: https://github.com/lawalOyinlola/cybersecurity-portfolio/tree/main/labs/sigkollect-risk
+The three-page board risk paper (PDF): https://lawaloyinlola.com/files/sigkollect-board-risk-paper-v1.0.pdf
 ```
 
 ## Notes
 
-- Drafted 2026-12-01, the first lab 2 post. Delivers part 12's close: "the build log runs live with
-  lab 2, SigKollect's risk register".
-- Authorship: the agent proposed the scales and Lawal reviewed them (D-72). The post says "the scales
-  had to say", not "I designed", and does not claim who scored which risk; part 14 says that.
-- The example is R-13 because its impact reason names two areas (reputation 4, financial 3).
-- "5 by 5" instead of the multiplication sign, so the copy pastes cleanly everywhere.
-- Held back: the availability bands and the legal bands; the appetite thresholds (part 14 uses one).
+- Drafted 2026-12-03 in LinkedIn mode, with the humanizer pass. Merges the old parts 17 (the risk
+  nobody listed) and 18 (the board paper), so lab 2 closes in one post. Delivers part 12's teaser.
+- The finding is the empty structural row, not the board paper; the board paper is the close.
+- "Attackers, human mistakes and regulators": the adversarial, accidental and "none" rows (a
+  regulator acting on a missed duty).
+- Limits: the residual scores are targets; no action has run yet. Not in the copy, because the
+  post makes no residual claim; keep it in mind for comments.
 
 ## Related
 
-- Earlier: Part 12, governance as code (`../sigkollect-build-log-12/post.md`)
-- Next: Part 14, the residual scores (link added when it is posted)
+- Earlier: [Part 12, the insurance cost test](../sigkollect-build-log-12/post.md)
+- Next: Part 14, lab 3 (link added when it is posted)
 
 ## Claims
 
 | Claim | Verified at |
 | --- | --- |
-| 18 risks, 5 × 5 scoring | `labs_infra/lab2-risk/risk-register.csv`; D-72; R-18 added 2026-12-01 (D-88) |
-| Impact is the highest of five areas, not the average | `labs_infra/lab2-risk/scales.md`, "How a risk is scored", step 2 |
-| The five impact areas | `scales.md`, impact table columns |
-| Money band 2 ends at $50,000, the appetite's limit for one event | `scales.md`, "Where the bands come from" (risk appetite row 4) |
-| R-13: financial 3, reputation 4, so 4 | `risk-register.csv`, R-13 `impact_reason` |
-| Likelihood 5 and 4 meanings | `scales.md`, likelihood table |
-| Every event has an exact month, for likelihood | D-28; `scales.md` note under the likelihood table |
-| About 150 staff, about $6 million revenue; bands are assumptions | `scales.md` header note; brief §1 |
+| 17 risks and no availability risk; the structural row empty | `content/labs/sigkollect-risk-register.md` §9; D-86, D-88 |
+| NIST SP 800-30 Rev 1, Appendix D, Table D-2: four source types | lab 2 page §9; D-86 |
+| Nightly backups, restore never tested (lab 1 evidence) | lab 2 page §9; D-88 |
+| R-18 treatment: 4-hour recovery target, runbook, timed restore every quarter; stays above the appetite; board accepts | lab 2 page §9; `labs_infra/lab2-risk/treatment-plan.csv` |
+| 11 risks to the board; 24 actions; three decisions; empty decision record | board paper v1.0 page 1; lab 2 case study, Result |
+| Lab 2 published | cybersecurity-portfolio PR #41 merged 2026-12-01; lab page live |
