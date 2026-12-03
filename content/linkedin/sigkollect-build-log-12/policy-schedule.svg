@@ -1,0 +1,58 @@
+<svg viewBox="0 0 1080 1350" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+<rect width="1080" height="1350" fill="#26313f"/>
+<rect x="58" y="62" width="964" height="1240" fill="#000" opacity="0.25"/>
+<rect x="50" y="50" width="964" height="1240" fill="#f7f3e8"/>
+<rect x="50" y="50" width="964" height="150" fill="#1d2d50"/>
+<rect x="50" y="200" width="964" height="6" fill="#b08d3c"/>
+<text x="100" y="125" font-family="Georgia, Times New Roman, serif" font-size="44" font-weight="700" fill="#ffffff" text-anchor="start" letter-spacing="6">POLICY SCHEDULE</text>
+<text x="100" y="168" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="21" font-weight="400" fill="#c9d3e6" text-anchor="start" >Cyber insurance · SigKollect (fictional) · treatment TR-23</text>
+<text x="100" y="300" font-family="Georgia, Times New Roman, serif" font-size="66" font-weight="700" fill="#1d2d50" text-anchor="start" >Not covered:</text>
+<text x="100" y="374" font-family="Georgia, Times New Roman, serif" font-size="66" font-weight="700" fill="#1d2d50" text-anchor="start" >its own cost.</text>
+<text x="100" y="430" font-family="Georgia, Times New Roman, serif" font-size="23" font-weight="400" fill="#6d675b" text-anchor="start" font-style="italic">Tested on the risk it was bought for: R-15, a supplier breach</text>
+<text x="100" y="462" font-family="Georgia, Times New Roman, serif" font-size="23" font-weight="400" fill="#6d675b" text-anchor="start" font-style="italic">that exposes 20,000 people's identity numbers.</text>
+<text x="100" y="530" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#b08d3c" text-anchor="start" letter-spacing="3">YEARLY COST</text>
+<line x1="100" y1="544" x2="964" y2="544" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="100" y="580" font-family="Georgia, Times New Roman, serif" font-size="25" font-weight="400" fill="#1c1b19" text-anchor="start" >Premium (assumed: no broker quote)</text>
+<text x="964" y="580" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="25" font-weight="400" fill="#1c1b19" text-anchor="end" >$15,000</text>
+<line x1="100" y1="596" x2="964" y2="596" stroke="#d9cfb8" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="100" y="626" font-family="Georgia, Times New Roman, serif" font-size="25" font-weight="400" fill="#1c1b19" text-anchor="start" >Supplier checks, TR-17</text>
+<text x="964" y="626" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="25" font-weight="400" fill="#1c1b19" text-anchor="end" >$5,000</text>
+<line x1="100" y1="642" x2="964" y2="642" stroke="#d9cfb8" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="100" y="672" font-family="Georgia, Times New Roman, serif" font-size="25" font-weight="700" fill="#1c1b19" text-anchor="start" >Total</text>
+<text x="964" y="672" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="25" font-weight="700" fill="#1c1b19" text-anchor="end" >$20,000</text>
+<line x1="100" y1="688" x2="964" y2="688" stroke="#d9cfb8" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="100" y="740" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#b08d3c" text-anchor="start" letter-spacing="3">EXPECTED YEARLY LOSS ON R-15 (ALE)</text>
+<line x1="100" y1="754" x2="964" y2="754" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="100" y="790" font-family="Georgia, Times New Roman, serif" font-size="25" font-weight="400" fill="#1c1b19" text-anchor="start" >Before</text>
+<text x="964" y="790" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="25" font-weight="400" fill="#1c1b19" text-anchor="end" >$23,000</text>
+<line x1="100" y1="806" x2="964" y2="806" stroke="#d9cfb8" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="100" y="836" font-family="Georgia, Times New Roman, serif" font-size="25" font-weight="400" fill="#1c1b19" text-anchor="start" >After the policy and the checks</text>
+<text x="964" y="836" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="25" font-weight="400" fill="#1c1b19" text-anchor="end" >$14,200</text>
+<line x1="100" y1="852" x2="964" y2="852" stroke="#d9cfb8" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="100" y="882" font-family="Georgia, Times New Roman, serif" font-size="25" font-weight="700" fill="#1c1b19" text-anchor="start" >Reduction</text>
+<text x="964" y="882" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="25" font-weight="700" fill="#1c1b19" text-anchor="end" >$8,800</text>
+<line x1="100" y1="898" x2="964" y2="898" stroke="#d9cfb8" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="100" y="950" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="400" fill="#6d675b" text-anchor="start" >costs</text>
+<rect x="200" y="930" width="560" height="28" fill="#1d2d50"/>
+<text x="772" y="951" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="700" fill="#1d2d50" text-anchor="start" >$20,000</text>
+<text x="100" y="992" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="400" fill="#6d675b" text-anchor="start" >saves</text>
+<rect x="200" y="972" width="246" height="28" fill="#b08d3c"/>
+<text x="458.4" y="993" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="700" fill="#b08d3c" text-anchor="start" >$8,800</text>
+<g transform="rotate(-7 790 296)">
+<rect x="610" y="236" width="360" height="120" rx="8" fill="none" stroke="#b3261e" stroke-width="5"/>
+<rect x="620" y="246" width="340" height="100" rx="5" fill="none" stroke="#b3261e" stroke-width="1.5"/>
+<text x="790" y="288" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="32" font-weight="700" fill="#b3261e" text-anchor="middle" letter-spacing="2">FAILS COST TEST</text>
+<text x="790" y="328" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="26" font-weight="700" fill="#b3261e" text-anchor="middle" letter-spacing="2">ON R-15 ALONE</text>
+</g>
+<text x="100" y="1052" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#b08d3c" text-anchor="start" letter-spacing="3">ENDORSEMENT</text>
+<line x1="100" y1="1066" x2="964" y2="1066" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="100" y="1098" font-family="Georgia, Times New Roman, serif" font-size="23" font-weight="400" fill="#1c1b19" text-anchor="start" >Kept. It pays notification, investigation and legal costs for six</text>
+<text x="100" y="1130" font-family="Georgia, Times New Roman, serif" font-size="23" font-weight="400" fill="#1c1b19" text-anchor="start" >breach risks, so it is judged on all six, not on R-15 alone.</text>
+<text x="100" y="1172" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#b08d3c" text-anchor="start" letter-spacing="3">EXCLUSION</text>
+<line x1="100" y1="1186" x2="964" y2="1186" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="100" y="1216" font-family="Georgia, Times New Roman, serif" font-size="23" font-weight="400" fill="#1c1b19" text-anchor="start" >$120,000 of merchants who leave after the headlines.</text>
+<line x1="100" y1="1246" x2="964" y2="1246" stroke="#d9cfb8" stroke-width="1.5"/>
+<text x="100" y="1274" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="400" fill="#6d675b" text-anchor="start" >Lawal Oyinlola ·</text>
+<g aria-label="IAM LAWAL LTD" role="img"><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#1c1b19" text-anchor="middle" transform="translate(287.1 1274)">I</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#1c1b19" text-anchor="middle" transform="translate(300.3 1274)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#1c1b19" text-anchor="middle" transform="translate(313.5 1274)">M</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#1c1b19" text-anchor="middle" transform="translate(339.9 1274) scale(-1 1)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#1c1b19" text-anchor="middle" transform="translate(353.1 1274)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#1c1b19" text-anchor="middle" transform="translate(366.3 1274)">W</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#1c1b19" text-anchor="middle" transform="translate(379.5 1274)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#1c1b19" text-anchor="middle" transform="translate(392.7 1274) scale(-1 1)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#1c1b19" text-anchor="middle" transform="translate(419.1 1274)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#1c1b19" text-anchor="middle" transform="translate(432.3 1274)">T</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#1c1b19" text-anchor="middle" transform="translate(445.5 1274)">D</text></g>
+<text x="964" y="1274" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="16" font-weight="400" fill="#6d675b" text-anchor="end" >SigKollect build log · Part 12</text>
+</svg>

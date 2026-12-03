@@ -9,7 +9,7 @@ status: draft
 
 # LinkedIn: SigKollect build log, part 12
 
-Images: not made yet. Idea: one image, the ALE table for R-15 as a till receipt or a ledger: $23,000 before, $14,200 after, $8,800 saved against $20,000 a year, then the line that keeps the policy (six breach risks together). Next in the series: part 13, the risk nobody listed.
+Post with one image: `policy-schedule.png` (2160×2700, 4:5 portrait), with the alt text below. Image: SVG source here, made by `tasks/linkedin-cards-1113.py`; render each SVG to PNG with headless Chrome (same command as part 1). Next in the series: part 13, the risk nobody listed.
 
 ## Copy this
 
@@ -27,8 +27,17 @@ Next: the risk nobody listed.
 #CyberSecurity #GRC #RiskManagement #CyberInsurance #SigKollectBuildLog
 ```
 
+## Page descriptions (the record; alt text for the image fallback)
+
+Image, `policy-schedule.png` (alt text):
+
+```text
+An insurance policy schedule on cream paper with a navy header: "Policy schedule. Cyber insurance · SigKollect (fictional) · treatment TR-23". The headline reads "Not covered: its own cost." with a red rubber stamp, "Fails cost test on R-15 alone". Subtitle: tested on the risk it was bought for, R-15, a supplier breach that exposes 20,000 people's identity numbers. Yearly cost: premium $15,000 (assumed, no broker quote), supplier checks $5,000, total $20,000. Expected yearly loss on R-15: before $23,000, after the policy and the checks $14,200, reduction $8,800. Two bars to scale: costs $20,000, saves $8,800. Endorsement: kept, because it pays notification, investigation and legal costs for six breach risks and is judged on all six. Exclusion: $120,000 of merchants who leave after the headlines. Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 12.
+```
+
 ## Notes
 
+- Image (2026-12-03): a policy schedule, using insurance terms as the frame ("not covered", endorsement, exclusion). Part 6 already used a receipt, so this avoids a second one. Figures from `ale.md` R-15 and A-21 to A-23; the six risks from the ALE note (R-03, R-04, R-05, R-07, R-12, R-15). The word "excess" is avoided: the policy's real deductible is $10,000 (A-21), so it would mislead.
 - Drafted 2026-12-03 in LinkedIn mode (conversational-writing), with the humanizer pass. Delivers
   part 11's teaser.
 - The finding is R-15 in `ale.md`: the yearly cost ($15,000 premium plus $5,000 for the supplier
