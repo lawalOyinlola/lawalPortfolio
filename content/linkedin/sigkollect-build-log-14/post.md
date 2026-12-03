@@ -1,5 +1,5 @@
 ---
-title: "SigKollect build log, part 14: the residual scores"
+title: "SigKollect build log, part 14: the HR file decides"
 platform: linkedin
 series: SigKollect build log
 part: 14
@@ -9,57 +9,45 @@ status: draft
 
 # LinkedIn: SigKollect build log, part 14
 
-Images: not made yet. Idea: a document (carousel) of two pages, my three residual scores struck through and corrected in review, then the 5 by 5 grid row for impact 5 with the threshold line at 4, showing that 1 × 5 = 5 is still above it. Next in the series: part 15, the security baseline.
+Post with one image: `orphan-and-log.png` (2400×1350, 16:9): the lab 3 cover: the 2 December apply run (mover, leaver, the HR row flagged, the orphan) with Keycloak's admin events below it. Post after the lab 3 page is live. Next in the series: part 15, what a mover keeps.
 
 ## Copy this
 
 ```text
-My first residual scores for SigKollect were too low, and the mistake is one of the most common in risk work: I lowered the impact because a control now existed.
+I made one account in Keycloak by hand, the way SigKollect's IT lead does when someone asks in Slack, and gave it production admin. My own provisioning script could never remove it.
 
-SigKollect is the fictional Lagos payments company I'm building a security programme for. Its register scores each risk twice: as things are today, and as they will be once the treatment plan's actions are done and each has passed the test that proves it works. I scored the first four residuals by hand, and an AI agent scored the rest for me to review. One of mine was a forgotten server we decided to switch off, and I got it right: the scenario can no longer happen, so likelihood drops to the floor, while the payout reports it held are just as sensitive as before. The other three I scored as if the new controls had made the data worth less.
+The script works from one source of truth, the HR file. Each account is linked to an employee ID, and the script makes Keycloak match the file: it creates joiners, changes movers and disables leavers. An account with no employee ID is outside its reach on purpose, because a tool that guessed who owned an account would be worse than one that asks.
 
-They hadn't. Dependency scanning and a web application firewall make a breach of the checkout less likely, but if one gets through, it still reaches every merchant. A security gate in the pipeline misses logic bugs, and secrets leak through chat and laptops as well as code. Impact only falls when an action shrinks what one event can reach: masking data, holding less of it, or stopping the fraud before the payout goes out. After review, those three scores went from 2, 6 and 3 to 8, 10 and 10.
+So it reports it instead. The orphan report found the hand-made account the day I made it, the access review marked it for removal, and I disabled it myself, with my name in the admin log.
 
-That correction exposed a harder fact. For customer data and legal risks, SigKollect's appetite threshold is 4 on a 25-point scale. A risk whose impact is 5 scores at least 5, even at the lowest likelihood, so no amount of prevention brings it within the appetite. It needs a control that makes one event smaller, insurance for the money side, or the board accepting it in writing.
+This is lab 3 of the security programme I'm building for SigKollect, a fictional payments company. In a real company the HR system plays the file's part, and the identity provider syncs from it on a schedule.
 
-So the plan changed. Three risks got stronger treatment and came within the appetite, insurance took the money side of the breach risks, and ten risks now go to the board to accept, each reviewed every month. A later check found an eleventh, and that one gets its own post.
+Count the accounts in your identity provider that no HR record explains. Each one is access nobody will remove when its owner leaves.
 
-Try it on your own register. Find a residual score where the impact went down, and name the action that made one event smaller. If you can't, the impact shouldn't have moved.
+Next: what a mover keeps from the old job.
 
-Part 15 is the security baseline I chose in lab 1, and why it didn't cover the failures SigKollect actually had.
-
-#CyberSecurity #GRC #RiskManagement #RiskAssessment #SigKollectBuildLog
+#CyberSecurity #IAM #IdentityGovernance #Keycloak #SigKollectBuildLog
 ```
 
 ## Notes
 
-- Drafted 2026-12-01. Delivers part 13's teaser: "my own first attempt lowered impact for the wrong
-  reason".
-- Authorship, stated in the post: Lawal scored R-01 to R-04 by hand, the agent scored R-05 to R-17
-  at Lawal's request and Lawal reviewed them (D-79). R-18 came later (D-88), also scored by the
-  agent and accepted by Lawal, so the post says "the rest", not a number. The post owns the mistake as Lawal's.
-- Load-bearing paragraph: the impact-5 finding (D-79). It is what turns a scoring correction into a
-  design consequence: TREAT, TRANSFER or ACCEPT (D-80).
-- Concedes what is true (rule 3): R-01 was scored right.
-- Held back: the ALE and the insurance cost test (part 16), the CIS IG1 finding (part 15), the board
-  paper (part 18). R-18, the eleventh, is part 17.
+- Drafted 2026-12-03 in LinkedIn mode (conversational-writing), with the humanizer pass. Lab 3 posts
+  are about joiners, movers and leavers concepts, one per post, at Lawal's request.
+- The hand-made account is `temp.contractor` (Lawal's own name on it, kept by Lawal's choice 2026-12-03). It held ROLE-ENG-PLATFORM (production admin).
+- Prompt line with Lawal's email cropped out of the screenshot; nothing inside the frame was edited.
+- "In a real company": Microsoft documents HR-driven provisioning for Entra ID (Workday, SuccessFactors, scheduled sync); see the lab page section.
 
 ## Related
 
-- Earlier: Part 13, one severe consequence is enough (`../sigkollect-build-log-13/post.md`)
-- Next: Part 15, the security baseline (link added when it is posted)
+- Earlier: [Part 13](../sigkollect-build-log-13/post.md)
+- Next: part 15, what a mover keeps (link added when it is posted)
 
 ## Claims
 
 | Claim | Verified at |
 | --- | --- |
-| Residual = after the actions pass their "done when" tests | `labs_infra/lab2-risk/README.md`, residual step 1 |
-| Lawal scored R-01 to R-04; the agent the rest, reviewed by Lawal | D-79, D-88 |
-| R-01: AVOID, likelihood 1, impact unchanged at 4 | `risk-register.csv` R-01; README worked example |
-| R-02, R-03, R-04: 1 × 2, 2 × 3, 1 × 3 (2, 6, 3) corrected to 2 × 4, 2 × 5, 2 × 5 (8, 10, 10) | D-79, review of Lawal's entries |
-| Scanning and a WAF lower likelihood, not reach; the gate misses logic bugs; secrets leak outside the repo | `risk-register.csv` R-03 and R-04 `residual_reason` |
-| Customer data and legal thresholds are 4 | `scales.md`, "Risk levels and the appetite" |
-| Impact 5 scores at least 5; needs impact control, TRANSFER or ACCEPT | D-79 finding |
-| Three risks treated further and within appetite; insurance; ten for the board | D-80, D-82 |
-| An eleventh found later | R-18, D-88 (board paper now lists 11) |
-| Reviewed every month | D-85 |
+| One account made by hand in the console, with production admin (ROLE-ENG-PLATFORM) | `reviews/2026-Q4/cto.csv`; D-94 |
+| Accounts linked by employee ID; the script creates, changes, disables to match the HR file | `tools/jml.py` plan(); D-93, D-94 |
+| An account with no employee ID is reported, not changed | `jml.py` orphan report; `access-report.py` |
+| Found the day it was made; marked for removal in the review; disabled by hand, logged as bootstrap admin | access report 2026-12-02; `reviews/2026-Q4/summary.md`; admin events 2026-12-03 (screenshot) |
+| Real companies: HR system as source, identity provider syncs on a schedule | learn.microsoft.com, "What is HR-driven provisioning with Microsoft Entra ID?" |
