@@ -1,7 +1,7 @@
 <svg viewBox="0 0 1080 1350" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
 <rect width="1080" height="1350" fill="#f6f8fa"/>
 <text x="80" y="100" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="19" font-weight="700" fill="#59636e" text-anchor="start" letter-spacing="2">REVIEW FINDINGS · FOUR PULL REQUESTS</text>
-<text x="1000" y="100" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="400" fill="#59636e" text-anchor="end" >SigKollect build log · Part 12</text>
+<text x="1000" y="100" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="400" fill="#59636e" text-anchor="end" >SigKollect build log · Part 10</text>
 <text x="80" y="196" font-family="Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#1f2328" text-anchor="start" letter-spacing="-1">Most findings were right.</text>
 <text x="80" y="258" font-family="Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#cf222e" text-anchor="start" letter-spacing="-1">One was not.</text>
 <rect x="80" y="310" width="920" height="526" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
