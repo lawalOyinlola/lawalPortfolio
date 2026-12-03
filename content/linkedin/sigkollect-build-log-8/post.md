@@ -18,7 +18,7 @@ Document title (LinkedIn asks for one when you upload `carousel.pdf`, 58 charact
 ```text
 A prompt is a disclosure. Whatever someone pastes into an AI tool has been sent to the company that runs it, and that sentence wrote most of SigKollect's AI use policy.
 
-So restricted data, meaning card data, Nigerian identity numbers, bank details, secrets and incident details, goes only into a model the fictional payments company controls itself. Passwords and API keys go into no AI tool at all, and one pasted by mistake is rotated and reported within an hour. Text from outside, such as an email or a customer's file, is treated as data and never as instructions, because that is where prompt injection hides.
+So restricted data, meaning card data, Nigerian identity numbers, bank details and incident details, goes only into a model the fictional payments company controls itself. Passwords, API keys and other secrets go into no AI tool at all, and one pasted by mistake is rotated and reported within an hour. Text from outside, such as an email or a customer's file, is treated as data and never as instructions, because that is where prompt injection hides.
 
 The policy also says a person owns every AI output, so the second image shows how AI was used on this programme: what the agent drafted, what it reviewed, and what I decided.
 
@@ -34,13 +34,13 @@ Next: the 72 hours everyone quotes, and what the statute says.
 Page 1, `data-classes.png`:
 
 ```text
-A card in a terminal style: dark background, green and amber monospace text, headed "AI use policy, section 6". The headline reads "A prompt is a disclosure." Four rows, one per data class, each showing where that data may go. Restricted (card data, BVN, NIN, bank details, secrets, incident details): only a SigKollect-controlled model, such as one in its own Azure tenant. Confidential (customer and staff records, contracts, source code): approved tools whose register entry allows it. Internal: approved AI tools. Public: any AI tool. A red line: "Secrets: never. Pasted by mistake? Rotate it and tell the security lead within 1 hour." Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 9.
+A card in a terminal style: dark background, green and amber monospace text, headed "AI use policy, section 6". The headline reads "A prompt is a disclosure." Four rows, one per data class, each showing where that data may go. Restricted (card data, BVN, NIN, bank details, secrets, incident details): only a SigKollect-controlled model, such as one in its own Azure tenant. Confidential (customer and staff records, contracts, source code): approved tools whose register entry allows it. Internal: approved AI tools. Public: any AI tool. A red line: "Secrets: never. Pasted by mistake? Rotate it and tell the security lead within 1 hour." Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 8.
 ```
 
 Page 2, `how-ai-was-used.png`:
 
 ```text
-The same terminal style, headed "Disclosure". The headline reads "How AI was used on this programme." Two columns. "The agent drafted, I decided the open points": the charter, the KPIs, the AI use policy, the regulatory assessment. "I did the first pass, the agent reviewed": the RACI letters, the risk appetite, the framework scores, the cadence. A note under them: "Gap analysis: I wrote the first rows, the agent completed the rest." Three checks below: every decision logged with who made it; every legal claim checked against the primary text; every document through automated review before publishing. Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 9.
+The same terminal style, headed "Disclosure". The headline reads "How AI was used on this programme." Two columns. "The agent drafted, I decided the open points": the charter, the KPIs, the AI use policy, the regulatory assessment. "I did the first pass, the agent reviewed": the RACI letters, the risk appetite, the framework scores, the cadence. A note under them: "Gap analysis: I wrote the first rows, the agent completed the rest." Three checks below: every decision logged with who made it; every legal claim checked against the primary text; every document through automated review before publishing. Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 8.
 ```
 
 ## Notes
