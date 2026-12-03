@@ -9,7 +9,9 @@ status: draft
 
 # LinkedIn: SigKollect build log, part 11
 
-Images: not made yet. Idea: a document (carousel) of two pages, my three residual scores struck through and corrected in review, then the 5 by 5 grid row for impact 5 with the threshold line at 4, showing that 1 × 5 = 5 is still above it. Next in the series: part 12, the insurance cost test.
+Post as a document (carousel): upload `carousel.pdf` (2 pages: the marked script, then the impact-5 floor). Fallback: a two-image post with `marked-up.png`, then `impact-floor.png` (both 2160×2700, 4:5 portrait). LinkedIn takes only a title for a document, no alt text; the page descriptions below are the record and serve as alt text for the image fallback. Images: SVG sources here, made by `tasks/linkedin-cards-1113.py`; render each SVG to PNG with headless Chrome (same command as part 1), then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-11 "SigKollect log 11: Marked up." marked-up impact-floor`. Next in the series: part 12, the insurance cost test. `tasks/` is gitignored; if the script is gone, put the PNGs into a PDF in any tool, one per page, in the order above.
+
+Document title (58 characters at most; it is also the PDF's own title): **SigKollect log 11: Marked up.**
 
 ## Copy this
 
@@ -27,8 +29,23 @@ Next: the insurance policy that failed its own cost test.
 #CyberSecurity #GRC #RiskManagement #RiskAssessment #SigKollectBuildLog
 ```
 
+## Page descriptions (the record; alt text for the image fallback)
+
+Page 1, `marked-up.png`:
+
+```text
+A lined exam sheet with a red margin, headed "SigKollect · Lab 2 · Residual risk scores". The headline reads "Marked up." with the subtitle "My first four residual scores, corrected in review." A red circled grade reads 1/4. Four answers. R-01, forgotten server compromised: 1 × 4 = 4, with a red tick and "Right. Kept." R-02, unknown systems left unmanaged: 1 × 2 = 2 struck through in red, corrected to 2 × 4 = 8, note "No action removes or encrypts the data." R-03, known vulnerability exploited first: 2 × 3 = 6 struck, corrected to 2 × 5 = 10, note "A WAF lowers likelihood, not reach." R-04, vulnerable code or secrets in production: 1 × 3 = 3 struck, corrected to 2 × 5 = 10, note "Scanners miss logic bugs. Secrets leak elsewhere." A red box at the foot: "Impact only falls when an action shrinks what one event can reach." Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 11.
+```
+
+Page 2, `impact-floor.png`:
+
+```text
+The same exam, on graph paper. Question 5: "Can prevention alone bring an impact-5 customer-data risk inside an appetite of 4?" The headline reads "Impact 5 has a floor." A 5 by 5 grid of likelihood times impact, with the cells scoring 4 or less shaded as within appetite. The top row, impact 5, is boxed in red: 5, 10, 15, 20, 25. A red note beside it: "Lowest likelihood: still 5 > 4." The answer in red: "No. Shrink the blast radius, transfer the money, or the board signs." Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 11.
+```
+
 ## Notes
 
+- Images (2026-12-03): an exam script marked in red, a pun on scores being "marked up" in review. The 1/4 grade concedes R-01 was right (rule 3). Scores from D-79: R-02 1 × 2 → 2 × 4, R-03 2 × 3 → 2 × 5, R-04 1 × 3 → 2 × 5; titles from `risk-register.csv`; customer-data threshold 4 from `scales.md`.
 - Refactored 2026-12-03 for LinkedIn mode (conversational-writing): one finding, the finding in the first 210 characters, under 1,300 characters, no repeated set-up line, humanizer pass. Lawal asked for shorter posts on relevant findings only. Series renumbered: old parts 8 (KPIs) and 13 (scales) skipped, old 10 and 11 merged. The claims table keeps rows for lines that were cut, as the record.
 - Drafted 2026-12-01. Delivers part 13's teaser: "my own first attempt lowered impact for the wrong
   reason".
