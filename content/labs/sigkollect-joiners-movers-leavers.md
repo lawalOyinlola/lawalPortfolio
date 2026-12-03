@@ -28,52 +28,45 @@ On 2 December I created a user in Keycloak's admin console by hand, the way SigK
 does when someone asks in Slack. I called it `temp.contractor` and gave it production admin. It
 was the only account in the company with no owner, and the only one my own script could never
 remove, because nothing in the HR file said it existed. The orphan report found it the same day,
-the access review marked it for removal the next, and I disabled it by hand, with my name in the
-admin log.
+the access review marked it for removal the next, and I disabled it by hand.
 
-SigKollect's IT lead really does create accounts when someone asks in Slack, and nobody reviews
-them. Its People team records joiners and leavers in the HR system, and IT is not always told. In
-[lab 2](/security/labs/sigkollect-risk-register) those two sentences became three risks in the
+That is how SigKollect works today: nobody reviews the accounts IT creates on request, and the
+People team records joiners and leavers in the HR system without always telling IT. In
+[lab 2](/security/labs/sigkollect-risk-register) those two habits became three risks in the
 register: leavers who keep their access, access wider than the work needs, and staff who can read
 customer records with nobody looking.
 
-This lab builds the fix for the first two, and the groundwork for the third. The idea is simple to
-say and harder to hold to: one HR file decides who has an account and what it can do, and the
-identity provider is changed to match the file, never the other way round. A role removed by hand in
-the console comes back on the next run. A role removed in the HR file is gone on the next run. Every
-change has a name in the log.
-
-This is milestone 1 of the identity lab. Milestone 2, privileged access and the conflicts between
-roles, follows it.
+This lab builds the fix for the first two, and the groundwork for the third. One HR file decides
+who has an account and what it can do, and the identity provider is changed to match the file, never
+the other way round. A role removed by hand in the console comes back on the next run; a role
+removed in the HR file is gone. This is milestone 1 of the identity lab, and milestone 2, privileged
+access and the conflicts between roles, follows it.
 
 ## How this works in a real company
 
-In a company of any size, nobody runs a script from a laptop to create accounts. The pattern is
-the same, though, and every part of this lab stands in for a part of it.
+In a real company nobody runs a script from a laptop to create accounts, but the pattern is the same,
+and each part of this lab stands in for one part of it.
 
-The **HR system is the source of record**. When HR enters a new hire, a transfer or a termination,
-that record is what identity follows. Microsoft's documentation for Entra ID calls this
-HR-driven provisioning: its provisioning service connects to an HR system such as Workday or
-SAP SuccessFactors, runs scheduled synchronisations, and creates, updates, enables or disables
-accounts to match. For an HR system with no ready-made connector, an inbound provisioning API
-accepts the records from any automation tool. Joiners, movers and leavers is the industry's name
-for exactly the three cases this lab handles.
+The **HR system is the source of record**. Microsoft's documentation for Entra ID calls this
+HR-driven provisioning: the provisioning service connects to an HR system such as Workday or SAP
+SuccessFactors, synchronises on a schedule, and creates, updates, enables or disables accounts to
+match. An HR system with no ready-made connector can send its records through an inbound
+provisioning API instead.
 
 The **identity provider** (Entra ID, Okta, or Keycloak when a company hosts its own) holds the
-accounts and the roles, and signs people in to every application through single sign-on. Many
-applications then get their accounts from the identity provider rather than from IT, usually
-through SCIM, a standard protocol for creating and removing users in another system. Remove the
-person in one place and they lose every application at once.
+accounts and roles and signs people in to every application. Many applications take their accounts
+from it through SCIM, a standard protocol for creating and removing users in another system.
+Disabling a person in the identity provider then reaches each connected application on its next
+sync. That is not the same as access ending at once: how often each sync runs, and whether sessions
+already open are revoked, have to be checked separately.
 
-**Reviews and reports** live in an identity governance tool, or in the identity provider's own
-governance features: scheduled access reviews sent to owners, and reports of accounts that have
-not signed in. Keycloak itself has added Workflows, rules that can warn and then disable an
-account nobody uses; they are fully supported from Keycloak 26.6, according to the project's own
-announcements.
+**Reviews and inactive-account reports** live in an identity governance tool or in the provider's
+own governance features. Keycloak itself has added Workflows, rules that can warn and then disable an
+account nobody uses, fully supported from Keycloak 26.6 according to the project's announcements.
 
-So the day-to-day work of IT is not pressing the button. The sync runs on a schedule, and people
-handle what it cannot decide: the clash, the orphan, the row HR got wrong. Every change carries a
-name in the log, a person's or a service account's, never a shared admin login.
+IT's daily work, then, is not pressing the button. The sync runs on a schedule, and people handle
+what it cannot decide: the clash, the orphan, the row HR got wrong. Every change carries a name in
+the log, a person's or a service account's, never a shared admin login.
 
 | In this lab | In a real company |
 |---|---|
@@ -84,9 +77,9 @@ name in the log, a person's or a service account's, never a shared admin login.
 | `access-review.py` and the CSV sheets | Access review campaigns sent to role owners |
 | The admin console | Break-glass and one-off fixes, logged by name |
 
-Building the logic by hand, against an API, is what makes the products legible. When Entra ID
-says it "disables" a leaver, you know the questions to ask: what happens to their sessions, their
-roles and the audit trail. You have had to decide each one yourself.
+Building the logic by hand against an API is what makes the products legible. When Entra ID says it
+"disables" a leaver, you know what to ask about their sessions, their roles and the audit trail,
+because you had to decide each one yourself.
 
 ## What you are building
 
@@ -199,16 +192,13 @@ recorded, with details.
 | Way | What it did here | What it suits |
 |---|---|---|
 | Realm import (JSON) | Created the realm and the 15 roles on first start | Repeatable set-up |
-| Admin console (by hand) | I looked at what the import made and created one user by clicking, the way IT does after a Slack request | Looking, and one-off changes |
+| Admin console (by hand) | I looked at what the import made and created `temp.contractor` by clicking, with no `employee_id`, the way IT does after a Slack request | Looking, and one-off changes |
 | Admin REST API (script) | Loaded the HR file and made Keycloak match it | Anything that must match a source of truth |
 
 The realm file is generated from the role catalogue by a script, so each role is typed once. The
 script refuses any cell containing `${`, because Keycloak expands `${NAME}` in an imported file from
 any environment variable, the database password included. On a restart the import is skipped,
 because the realm already exists, and the log says so.
-
-The user I made by hand, `temp.contractor`, is the point of the middle row. It has no
-`employee_id`, because nobody in HR knows it exists. Step 7 finds it.
 
 ## 5. Give the scripts their own accounts
 
@@ -254,13 +244,15 @@ should look like today, compares that with Keycloak, and prints the plan.
 The order of the rules is the design. When two columns disagree, the safer reading wins: an
 `end_date` in the past makes a leaver even if `status` says active, and the plan lists the row so HR
 can fix it. Leavers are disabled, never deleted, so their admin events keep a name until the log
-retention period ends.
+retention period ends. A disabled account keeps its roles: a leaver's are the record of what they
+held, and a suspended person's wait for the return. When an account is enabled again, the script
+corrects its roles first and enables it last, so a failed change leaves it disabled.
 
 The first run created 38 accounts. Five rows got none: the joiner who starts next week, the
 suspended agent, and three people who had left. It also reported `temp.contractor` as an orphan.
-The script handles one more case a careless one gets wrong, although this run did not meet it: if
-an unlinked account already holds a new joiner's username, linking the two by name would hand the
-joiner whatever that account holds, so the script reports the clash for a person to decide.
+One case this run did not meet is handled too: if an unlinked account already holds a new joiner's
+username, linking the two by name would hand the joiner whatever that account holds, so the script
+reports the clash for a person to decide.
 
 Then I made two edits to the HR file by hand. One person moved from support team lead to the
 Compliance team, and one support agent left. The next run added the compliance role and removed the
@@ -301,44 +293,48 @@ the removals happen through the HR file.
 ![The 2026-Q4 access review, 3 December 2026. Step 1, prepare: access-review.py reads who holds what in Keycloak and writes 9 sheets, one per role owner, with 38 rows, one per role held; ROLE-BASE and disabled accounts are left out. Step 2, decide: the role owner marks keep or remove, with a reason for every remove and every privileged keep, and nobody reviews their own row. Step 3, check: blank decisions, missing reasons and self-reviews stop it; 0 problems, 36 keep, 2 remove. Then two paths. SK-0025, a support team lead who could also approve payouts, has the role removed in the HR file and the next jml.py run takes it away, logged as the service account. temp.contractor, made by hand with production admin and with no HR row, is disabled by hand, logged as the bootstrap admin. The next run of jml.py reports no changes.](/images/labs/sigkollect-joiners-movers-leavers/review-loop.svg)
 
 Owners review, not line managers, because the owner knows what the role unlocks and managers tend
-to approve everything. `access-review.py prepare` writes one CSV sheet per owner. `check` refuses
-the review while any row is blank, any remove or privileged keep has no reason, or anyone has
-reviewed their own access. An owner's own row goes to their line manager. The sheets are editable,
-so `check` trusts none of their control columns: whether a role is privileged and who owns it come
-from the catalogue, and `prepare` also writes a `manifest.csv` of every row it handed out. A row an
-owner deleted, copied or moved to another sheet fails the review. (I added the manifest after a
-code review of the 2026-Q4 run, and built that quarter's manifest from the committed sheets.)
+to approve everything. `access-review.py prepare` writes one CSV sheet per owner, and a
+`manifest.csv` of every row it handed out. `check` refuses the review while any row is blank, any
+remove or privileged keep has no reason, anyone has reviewed their own access, or a row is missing,
+copied or moved compared with the manifest. An owner's own row goes to their line manager. Owners
+can edit their sheets, so `check` takes whether a role is privileged, and who owns it, from the
+catalogue instead. The manifest came out of a code review after the 2026-Q4 run, so that quarter's
+was built from the committed sheets.
 
 The review kept 36 rows and removed 2. The first was a support team lead who also held the payout
 approver role, so one person could request a bank detail change and approve it. That is the fraud
 lab 2 scored as R-13, with the second check removed. The second was `temp.contractor`, which held
 production admin with no HR record behind it.
 
-The two removals took different paths, and that is the design. The team lead is in the HR file, so
+The two removals took different paths on purpose. The team lead is in the HR file, so
 HR edited the `roles` cell and the next `jml.py --apply` removed the role. Removing it in the
 console would have lasted until that run put it back. `temp.contractor` has no HR row, so the script
 can never act on it, and I disabled it by hand. The admin log shows both: the first by the service
 account, the second by the bootstrap admin.
 
-The review has one honest limit. Every account was created on 2 December, so "never signed in"
-means nothing yet. In a real review an unused privileged account is a reason to remove it.
+The review has one honest limit. Every account was created on 2 December, so "no sign-in on record"
+told the owners nothing yet. In a real review an unused privileged account is a reason to remove it.
 
 **Checkpoint:** after the removals, run `jml.py` again. "No changes" means the review, the HR file
 and Keycloak now agree.
 
 ## What this does not cover
 
-Keycloak serves plain HTTP, on the loopback address only; a real deployment terminates TLS. The
-bootstrap admin is still in use, and its changes show in the log as one shared account, not a
-person. The `sigkollect-jml` client still has "Full scope allowed" switched on, and new users get the
-realm's default roles, which include `offline_access`. Nobody has MFA yet. Events never expire,
-which keeps the dormant check honest and lets storage grow without limit. Whether a disabled user's
-existing sessions and tokens end at once was not tested. The script compares realm roles and the
-enabled state only, so a client role granted by hand, a group membership, or a name or email change
-in the HR file is not picked up. The roles exist in Keycloak, but no
-SigKollect application reads them, so the access levels in the catalogue are a design, not an
-enforced control. The HR file is a CSV, not an HR system, and nothing runs the script on a
-schedule. Milestone 2 takes most of this list.
+- Keycloak serves plain HTTP on the loopback address only; a real deployment terminates TLS.
+- The bootstrap admin is still in use, so its changes show in the log as one shared account, not a
+  person.
+- `sigkollect-jml` still has "Full scope allowed" switched on, new users get the realm's default
+  roles, which include `offline_access`, and nobody has MFA yet.
+- Events never expire. That keeps the dormant check honest and lets storage grow without limit.
+- Whether a disabled user's open sessions and tokens end at once was not tested.
+- The script reconciles `ROLE-*` realm roles and the enabled state only. A realm role outside that
+  pattern, a client role, a group membership, or a name or email change in the HR file is not
+  picked up.
+- No SigKollect application reads the roles, so the catalogue's access levels are a design, not an
+  enforced control.
+- The HR file is a CSV, not an HR system, and nothing runs the script on a schedule.
+
+Milestone 2 takes most of this list.
 
 ## Lab status
 
