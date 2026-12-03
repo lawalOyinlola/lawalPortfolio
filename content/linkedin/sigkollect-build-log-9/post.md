@@ -1,5 +1,5 @@
 ---
-title: "SigKollect build log, part 9: the AI use policy"
+title: "SigKollect build log, part 9: the statute, not the summary"
 platform: linkedin
 series: SigKollect build log
 part: 9
@@ -9,77 +9,79 @@ status: draft
 
 # LinkedIn: SigKollect build log, part 9
 
-Post as a document (carousel): upload `carousel.pdf` (2 pages: where each class of data may go, then how AI was used on this programme). Fallback: a two-image post with `data-classes.png`, then `how-ai-was-used.png` (both 2160×2700, 4:5 portrait). LinkedIn takes only a title for a document, no alt text. The page descriptions below are kept as the record and serve as alt text for the image fallback; they are not posted as comments (Lawal, 2026-11-30). Images: SVG sources here, made by `tasks/linkedin-cards-789.py`; render each SVG to PNG with headless Chrome, then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-9 "SigKollect log 9: A prompt is a disclosure." data-classes how-ai-was-used`. Next in the series: part 10, primary texts over assumptions. `tasks/` is gitignored; if the script is gone, put the PNGs into a PDF in any tool, one per page, in the order above.
+Post as a document (carousel): upload `carousel.pdf` (2 pages: the errata slip, then where each answer came from). Fallback: a two-image post with `errata.png`, then `sources.png` (both 2160×2700, 4:5 portrait). LinkedIn takes only a title for a document, no alt text. The page descriptions below are kept as the record and serve as alt text for the image fallback; they are not posted as comments (Lawal, 2026-11-30). Images: SVG sources here, made by `tasks/linkedin-cards-1012.py`; render each SVG to PNG with headless Chrome, then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-9 "SigKollect log 9: Errata from the primary texts." errata sources`. Next in the series: part 10, governance as code. `tasks/` is gitignored; if the script is gone, put the PNGs into a PDF in any tool, one per page, in the order above.
 
-Document title (LinkedIn asks for one when you upload `carousel.pdf`, 58 characters at most; it is also the PDF's own title): **SigKollect log 9: A prompt is a disclosure.**
+Document title (LinkedIn asks for one when you upload `carousel.pdf`, 58 characters at most; it is also the PDF's own title): **SigKollect log 9: Errata from the primary texts.**
 
 ## Copy this
 
 ```text
-A prompt is a disclosure. Whatever someone pastes into an AI tool has been sent to the company that runs it, and that one sentence shapes most of SigKollect's AI use policy.
+Every summary of Nigeria's Cybercrimes Act I read said "report within 72 hours". Section 21(1) says report to ngCERT immediately.
 
-SigKollect is the fictional Lagos payments company I'm building a security programme for, and its risk appetite is open to new technology, including AI. The policy exists so that openness never reaches customer data. It sorts data into four classes and says where each may go. Restricted data, meaning card data, BVN and NIN numbers, bank details, secrets and incident details, goes only into a model SigKollect controls itself, such as one in its own cloud tenant. Confidential data goes only into approved tools whose terms allow it. Passwords and API keys never go into any AI tool, and one pasted by mistake gets rotated and reported to the security lead within an hour.
+The 72 hours are in section 21(3), as amended in 2024: not reporting within 72 hours of detection is an offence. That is the point where silence becomes a crime. I only read it because the government site wouldn't load and the official text turned up on WIPO Lex.
 
-Two other principles carry over to any company. An AI agent gets only the access its task needs, and a person approves any action that leaves the company. And text from outside, such as an email, a web page or a customer's file, is data, not instructions, because that is exactly where prompt injection hides.
+Two more assumptions in SigKollect's regulatory scoping fell the same way. The central bank's 2024 cybersecurity framework lists banks only, so this fictional payments company follows its stricter reading until a lawyer advises. And a payment gateway is a PCI DSS service provider, not a merchant.
 
-The first principle is that a person owns every AI output, so here is how AI was used on this programme. An AI agent drafted the charter, the KPIs, this policy and the regulatory assessment, and I decided the open points in each. For the gap analysis I wrote the first rows and the agent completed the rest; for the RACI, the risk appetite and the framework scores, I did the first pass and the agent reviewed it. Every decision is logged with who made it, every legal claim was checked against the primary text, and each document went through automated review before it was published.
+Mapped onto one phishing click, that left six possible notices, four of them due immediately. None of this is legal advice, and the assessment says which kind of lawyer should confirm each uncertain row.
 
-This is a starting policy for a 150-person company. It doesn't settle how the EU AI Act applies, which sits in the regulatory assessment instead.
+Pick the rule your team quotes most and find the sentence in the official text it comes from. If you can't, you're following a summary.
 
-Try one check: list the AI tools your team actually uses and the accounts they sign in with. Any tool used through a personal account sits outside every control the company manages, even where the policy forbids it.
+Next: an automated reviewer that caught the CEO approving their own risk.
 
-Part 10 is the regulatory assessment, and three assumptions the primary legal texts overturned.
+#CyberSecurity #GRC #Compliance #IncidentResponse #SigKollectBuildLog
+```
 
-#CyberSecurity #GRC #AIGovernance #AISecurity #SigKollectBuildLog
+## First comment (links)
+
+Post straight after the post goes live. Links stay out of the post body, because LinkedIn shows posts with links to fewer people. Both links are live on main.
+
+```text
+The sources, if you want to check my reading:
+The regulatory assessment, with the section each answer comes from: https://github.com/lawalOyinlola/cybersecurity-portfolio/blob/main/labs/sigkollect-governance/documents/09-regulatory-applicability.md
+How I ran it, step by step: https://lawaloyinlola.com/security/labs/security-governance-from-nothing#10-check-which-laws-apply
 ```
 
 ## Page descriptions (the record; alt text for the image fallback)
 
-Page 1, `data-classes.png`:
+Page 1, `errata.png`:
 
 ```text
-A card in a terminal style: dark background, green and amber monospace text, headed "AI use policy, section 6". The headline reads "A prompt is a disclosure." Four rows, one per data class, each showing where that data may go. Restricted (card data, BVN, NIN, bank details, secrets, incident details): only a SigKollect-controlled model, such as one in its own Azure tenant. Confidential (customer and staff records, contracts, source code): approved tools whose register entry allows it. Internal: approved AI tools. Public: any AI tool. A red line: "Secrets: never. Pasted by mistake? Rotate it and tell the security lead within 1 hour." Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 9.
+A printed errata slip on cream paper, headed "Errata: SigKollect regulatory scoping, first draft". Three entries, each in the form "For ... read ...". R-2, CBN framework: for "The 2024 framework covers payment companies", read "It covers banks only. What covers a payment company now is unclear. Until advised, report to the CBN within 24 hours." R-5, PCI DSS: for "Choose the merchant questionnaire that fits how Checkout passes card data", read "A payment gateway is a service provider. SAQ D for Service Providers." R-3, Cybercrimes Act: for "Report within 72 hours", read "Report to ngCERT immediately, section 21(1). Not reporting within 72 hours of detection is an offence, section 21(3)." Footer: "Summaries for scoping. Primary text for decisions." Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 10.
 ```
 
-Page 2, `how-ai-was-used.png`:
+Page 2, `sources.png`:
 
 ```text
-The same terminal style, headed "Disclosure". The headline reads "How AI was used on this programme." Two columns. "The agent drafted, I decided the open points": the charter, the KPIs, the AI use policy, the regulatory assessment. "I did the first pass, the agent reviewed": the RACI letters, the risk appetite, the framework scores, the cadence. A note under them: "Gap analysis: I wrote the first rows, the agent completed the rest." Three checks below: every decision logged with who made it; every legal claim checked against the primary text; every document through automated review before publishing. Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 9.
+The same cream paper, headed "Regulatory assessment, summary". The headline reads "Seven rules. Each one says how sure it is." A table: R-1, NDPA 2023 and GAID 2025, applies, high confidence. R-2, CBN cybersecurity framework 2024, unclear, so the stricter reading applies to reporting, medium. R-3, Cybercrimes Act section 21, applies, high. R-4, EU GDPR, likely applies, medium. R-5, PCI DSS v4.0.1, applies by contract as a service provider, medium. R-6, EU DORA, not applicable, medium. R-7, EU AI Act, out of scope for this phase. Below: "Every row has a result, a confidence, a source type, an owner and a review date." Footer: "Not legal advice. Rows that need a lawyer say which kind." Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 10.
 ```
 
 ## Notes
 
-- Drafted 2026-11-26 with parts 7 and 8, with the conversational-writing skill loaded.
-- The disclosure paragraph is the honesty commitment from the series plan. Lawal may want to name
-  the tools (for example the coding agent and the review bot). Left generic for now; say which.
-- "Every document went through automated review before it was published": the published pack and
-  case study went through CodeRabbit review on PRs #35 to #37 and #134 (D-55 to D-68). The
-  documents in the private workspace were not all reviewed one by one before that point, so the
-  claim is limited to "before it was published".
-- Principles quoted from the policy, section 4 (1, 2, 4, 5). Restricted and Confidential rules from
-  section 6 and D-49 (D-b).
-- The EU AI Act is R-7 in the regulatory assessment; the limits line points there.
-- Images: a terminal look (dark, green and amber mono). Different from parts 1 to 8.
+- Refactored 2026-12-03 for LinkedIn mode (conversational-writing): one finding, the finding in the first 210 characters, under 1,300 characters, no repeated set-up line, humanizer pass. Lawal asked for shorter posts on relevant findings only. Series renumbered: old parts 8 (KPIs) and 13 (scales) skipped, old 10 and 11 merged. The claims table keeps rows for lines that were cut, as the record.
+- Drafted 2026-11-27 with parts 11 and 12, with the conversational-writing skill loaded.
+- Delivers part 9's teaser: three assumptions the primary legal texts overturned.
+- Authorship: the first scoping (brief section 4, R-1 to R-7) was drafted by the agent and accepted
+  by Lawal (D-29), and the assessment was drafted by the agent on Lawal's go-ahead (D-52), with the
+  Cybercrimes Act row settled after a review (D-55). The post says "the first scoping" and "the
+  assessment", not "I assumed".
+- Limits: the "not legal advice" line, backed by the assessment's confidence and lawyer notes.
 
 ## Related
 
-- Earlier: [Part 8, cadence and KPIs](../sigkollect-build-log-8/post.md)
+- Earlier: [Part 8, the AI use policy](../sigkollect-build-log-8/post.md)
+- Next: Part 10, governance as code (link added when it is posted)
 
 ## Claims
 
 | Claim | Verified at |
 | --- | --- |
-| "A prompt is a disclosure to the tool's supplier" | `labs_infra/lab1-governance/final/08-ai-use-policy.md` §4 principle 2 |
-| Technology change, including AI, is "open"; never overrides customer data | AI use policy §1; risk appetite rows 1 and 6 |
-| Four classes and where each may go | AI use policy §3 data classes, §6 table; D-49 (D-b) |
-| Secrets never; rotate and report within 1 hour | AI use policy §6 rule 1 |
-| Least access for agents; a person approves actions that leave SigKollect | AI use policy §4 principle 4 |
-| Outside text is data, not instructions (prompt injection) | AI use policy §4 principle 5 |
-| A person owns every AI output | AI use policy §4 principle 1 |
-| Agent drafted the charter, KPIs, AI policy, regulatory assessment; Lawal decided the open points | `labs_infra/programme/decisions.md` D-36 and D-37, D-48, D-49, D-52 and D-53 |
-| Gap analysis: Lawal's rows 1 to 6, the agent completed the rest | `labs_infra/lab1-governance/gap-analysis.md` header note; D-31, D-32 |
-| Lawal's first pass, agent review: RACI letters, risk appetite, framework scores, cadence | D-38, D-41, D-45, D-47 |
-| Every decision logged with who made it | `labs_infra/programme/decisions.md` (D-1 to D-68, each with "who") |
-| Legal claims checked against primary texts | regulatory assessment (primary sources); D-52, D-55 |
-| Automated review before publishing | PRs #35, #36, #37 (cybersecurity-portfolio) and #134 (lawalPortfolio); D-55 to D-68 |
-| EU AI Act sits in the regulatory assessment | regulatory assessment R-7 |
+| Seven rules checked against primary texts | `labs_infra/lab1-governance/final/09-regulatory-applicability.md`, summary (R-1 to R-7, source type column) |
+| First scoping: CBN framework, merchant SAQ, "within 72 hours" | `labs_infra/sigkollect/brief.md` §4 table (R-2, R-3, R-5), with secondary sources |
+| CBN 2024 scope: commercial, merchant, non-interest and payment service banks; 2018 framework named PSPs | doc 9, R-2; `content/labs/security-governance-from-nothing.md` §10 |
+| Stricter reading until advised: CBN report within 24 hours of detection | risk appetite row 2; doc 9 R-2 and action 4; `labs_infra/programme/decisions.md` D-69 |
+| PCI: a payment gateway is a service provider; SAQ D for Service Providers is the only SP questionnaire | doc 9, R-5 |
+| Cybercrimes Act s.21(1) immediately; s.21(3) as amended, 72 hours of detection is the offence | doc 9, R-3; D-55 (WIPO Lex records 22696 and 22699) |
+| Government site would not load; WIPO Lex used | D-55 ("the ngCERT site was behind a Cloudflare challenge") |
+| GAID 2025 names payment gateway providers and fintechs at the highest level; DPO, registration, audit returns | doc 9, R-1; D-52 |
+| Objective h, 31 March 2027 | `labs_infra/lab1-governance/final/02-charter.md` §4 |
+| Confidence and lawyer notes on each row | doc 9, summary columns and R-sections |
