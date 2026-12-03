@@ -1,5 +1,5 @@
 ---
-title: "SigKollect build log, part 12: governance as code"
+title: "SigKollect build log, part 12: the insurance cost test"
 platform: linkedin
 series: SigKollect build log
 part: 12
@@ -9,91 +9,47 @@ status: draft
 
 # LinkedIn: SigKollect build log, part 12
 
-Post as a document (carousel): upload `carousel.pdf` (2 pages: the loop as a pull request diff, then what the reviews caught and the one finding declined). Fallback: a two-image post with `the-loop.png`, then `review-ledger.png` (both 2160×2700, 4:5 portrait). Post the links below as the first comment. LinkedIn takes only a title for a document, no alt text; the page descriptions below are kept as the record and serve as alt text for the image fallback, not posted as comments (Lawal, 2026-11-30). Images: SVG sources here, made by `tasks/linkedin-cards-1012.py`; render each SVG to PNG with headless Chrome, then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-12 "SigKollect log 12: The reviewer found a loop." the-loop review-ledger`. Next: the log goes live with lab 2, the risk register. `tasks/` is gitignored; if the script is gone, put the PNGs into a PDF in any tool, one per page, in the order above.
-
-Document title (LinkedIn asks for one when you upload `carousel.pdf`, 58 characters at most; it is also the PDF's own title): **SigKollect log 12: The reviewer found a loop.**
+Images: not made yet. Idea: one image, the ALE table for R-15 as a till receipt or a ledger: $23,000 before, $14,200 after, $8,800 saved against $20,000 a year, then the line that keeps the policy (six breach risks together). Next in the series: part 13, the risk nobody listed.
 
 ## Copy this
 
 ```text
-An automated code reviewer found a loop in SigKollect's risk rules: a risk acceptance the CEO prepared went back to the CEO to approve.
+SigKollect's cyber insurance failed its own cost test. On the risk it was bought for, it cuts the expected yearly loss by $8,800, and with its supplier checks it costs $20,000 a year.
 
-SigKollect is the fictional Lagos payments company I'm building a security programme for, and its governance pack was built like software. Each of the ten documents is a Markdown file in a repository. The 44-page PDF and the Word version are generated from those files, so the two can never drift apart, and every change went through a pull request with an AI reviewer reading the diff.
+The numbers come from an annualised loss expectancy for a breach at the fictional payments company's identity-verification supplier: 20,000 people's identity numbers exposed. Before treatment the expected loss is $23,000 a year. After the supplier assessment and the policy, $14,200.
 
-The loop came from a rule I had added after an earlier review. Nobody approves a risk acceptance they prepared themselves, so their line manager approves it instead, and for an executive that means the CEO. The reviewer pointed out what that does when the executive who prepared it is the CEO. The rule now ends at the board.
+It stayed, for a different reason. The same policy pays notification, investigation and legal costs for every breach risk in the register, not just this one, so it is now judged against six risks together. And more than half of this risk's loss is merchants who leave after the headlines, which no policy pays. Every input is a written assumption, including the $15,000 premium: there was no broker quote to source it.
 
-That was one of many findings across four pull requests. The reviews tightened how a leaver's access removal is proven, which breach notices wait for a decision and which don't, and who SigKollect must tell when it processes data for a merchant. Not every finding was right. One said the Cybercrimes Act clock starts when an incident happens. The amended section 21(3) says detection, so that finding was declined, with the statute as the reason.
+Take one control you pay for each year and put its cost next to the loss it removes from the risk it was bought for. If the loss is smaller, write down what else it is for.
 
-That is the limit of the method. A reviewer is good at contradictions, gaps and rules that loop back on themselves. It doesn't know Nigerian law, so every legal finding still had to be checked against the primary text before anything changed.
+Next: the risk nobody listed.
 
-If your policies live in a shared drive, try putting one in a repository and making the next change through a pull request. The diff alone shows which promise changed, when, and who approved it.
-
-Lab 1 is now published: the pack, a case study and a step-by-step guide. From the next post, the build log runs live with lab 2, SigKollect's risk register, where the five events from the brief become scored risks.
-
-#CyberSecurity #GRC #SecurityGovernance #DevSecOps #SigKollectBuildLog
-```
-
-## First comment (links)
-
-Post straight after the post goes live. Links stay out of the post body, because LinkedIn shows posts with links to fewer people. Check that cybersecurity-portfolio PR #38 is merged first, so the v1.1 PDF link works.
-
-```text
-Lab 1 in full, if you want to go through it:
-The step-by-step guide: https://lawaloyinlola.com/security/labs/security-governance-from-nothing
-The case study: https://github.com/lawalOyinlola/cybersecurity-portfolio/tree/main/labs/sigkollect-governance
-The 44-page governance pack (PDF): https://github.com/lawalOyinlola/cybersecurity-portfolio/blob/main/labs/sigkollect-governance/sigkollect-governance-pack-v1.1.pdf
-```
-
-## Page descriptions (the record; alt text for the image fallback)
-
-Page 1, `the-loop.png`:
-
-```text
-A light card styled as a pull request diff, headed "Files changed: 04-risk-appetite.md". The headline reads "The reviewer found a loop. The CEO approved the CEO." Two context lines: "Nobody approves their own acceptance. If the approver also prepared it, their line manager approves it". A removed line in red: "instead. For an executive, that is the CEO. This follows RACI rule 5." An added line in green: "instead. For an executive, that is the CEO. For the CEO, it is the board. This follows RACI rule 5." A review comment from "AI reviewer": "A CEO-prepared acceptance is sent back to the CEO. The approval loops to the person who prepared it." A resolved marker: "Fixed. Charter and RACI note updated to match." Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 12.
-```
-
-Page 2, `review-ledger.png`:
-
-```text
-The same pull request style, headed "Review findings, four pull requests". The headline reads "Most findings were right. One was not." Accepted findings, each with a green tick: the Cybercrimes Act, report immediately, 72 hours is the offence point; the self-approval loop ends at the board; leaver removal proven by a timestamped record; all three GAID Article 33(4) triggers, every relevant authority; the processor's notice under the NDPA, not only the GDPR; affected people, the clock starts on awareness. One declined finding with a red cross: "The clock starts at occurrence." Reason: "Section 21(3) as amended says detection." Footer: "Every legal finding checked against the statute before anything changed." Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 12.
+#CyberSecurity #GRC #RiskManagement #CyberInsurance #SigKollectBuildLog
 ```
 
 ## Notes
 
-- Drafted 2026-11-27 with parts 10 and 11, with the conversational-writing skill loaded.
-- Delivers part 11's teaser: pull requests, an automated reviewer, and the loop.
-- Concedes what is true (rule 3): the reviewer was right most of the time; the post names the one
-  finding it got wrong and the limit of the method.
-- Image 1: the diff is the real one-line change; the review comment is a paraphrase of the finding
-  (D-58), not a quote, and the alt text calls it a comment, not a quotation.
-- The reviewer is CodeRabbit. Left unnamed ("an AI reviewer") until Lawal decides (open question
-  from the series plan).
-- "A rule I had added": Lawal chose the "one level up" rule (D-57); the third review found the CEO
-  loop (D-58). The diff in image 1 is the real change (`d60f204` in the workspace).
-- Closes the catch-up run: lab 1 published, the log goes live with lab 2.
-
-- Held idea (2026-11-30), from a retired draft in the workspace (`posts/decision-log-draft.md`):
-  the agent as a driving instructor, not a satnav. A satnav picks the route and you learn no roads;
-  the instructor gives options, trade-offs and a recommendation, then waits. The best log entry is
-  the one where the agent changed its mind after one question ("a recommendation that can't survive
-  one question was never a decision, it was a default"). Use it here or in a later post if part 12
-  needs a human angle on the reviews. The draft's `#LearningInPublic` tag is not carried over.
+- Drafted 2026-12-03 in LinkedIn mode (conversational-writing), with the humanizer pass. Delivers
+  part 11's teaser.
+- The finding is R-15 in `ale.md`: the yearly cost ($15,000 premium plus $5,000 for the supplier
+  checks, TR-17) is more than the ALE drop ($8,800). "Failed its own cost test" is the ALE
+  worksheet's own verdict: "No" in the "worth it on this risk alone" column.
+- Limits (rule 8): every input is an assumption, and the premium has no broker quote (A-21).
+- Held back: the payout-fraud ALE (R-13, about seven times its cost), which is the opposite result.
+  It could be one line if Lawal wants the contrast, but it would be the post's second finding.
 
 ## Related
 
-- Earlier: [Part 11, the breach clocks](../sigkollect-build-log-11/post.md)
+- Earlier: [Part 11, the residual scores](../sigkollect-build-log-11/post.md)
+- Next: Part 13, the risk nobody listed (link added when it is posted)
 
 ## Claims
 
 | Claim | Verified at |
 | --- | --- |
-| The CEO loop and its fix | `labs_infra/programme/decisions.md` D-58; workspace commit `d60f204` (risk-appetite diff) |
-| The rule came from an earlier review, chosen by Lawal | D-57 ("Lawal chose 'one level up' for self-approval") |
-| Ten Markdown documents; PDF and DOCX generated from them | `labs_infra/lab1-governance/final/`; `labs_infra/tools/build-pack.py`; guide §11 |
-| 44 pages | `labs_infra/lab1-governance/dist/sigkollect-governance-pack-v1.1.pdf` |
-| Four pull requests | cybersecurity-portfolio #35, #36, #37; lawalPortfolio #134 |
-| Leaver proof, notices, processor path | D-57, D-58 (leavers); D-61 to D-66 (notices, processor) |
-| Occurrence finding declined: s.21(3) says detection | D-55 ("Skipped: the finding that R-3's clock starts at occurrence") |
-| Legal findings checked against primary text | D-55 to D-68 (each cites the statute or article) |
-| Lab 1 published: pack, case study, guide | cybersecurity-portfolio `labs/sigkollect-governance/`; lawaloyinlola.com/security/labs/security-governance-from-nothing |
-| Lab 2 turns the five events into scored risks | charter objective f ("Register holds every finding from E-1 to E-5"); `labs_infra/programme/plan.md` §3 |
+| R-15: ALE $23,000 before, $14,200 after, drop $8,800 | `labs_infra/lab2-risk/ale.md`, results table, R-15 row |
+| Yearly cost $20,000: premium $15,000 plus TR-17 $5,000 | `ale.md`, R-15 worksheet ("Yearly cost: premium and TR-17"); A-21, A-23 |
+| Scenario: identity-verification supplier breached, 20,000 people's BVN and NIN | `ale.md` A-15 |
+| The policy pays notification, investigation and legal costs for the other breach risks; judged against six together | `ale.md`, "But the premium is not R-15's alone"; D-82; lab 2 case study, "The ALE" |
+| More than half the loss is merchants who leave ($120,000 of $230,000), which no policy pays | `ale.md`, "The largest part of the loss is not insurable here"; A-19 |
+| The premium is an assumption with no broker quote | `ale.md` A-21 |
