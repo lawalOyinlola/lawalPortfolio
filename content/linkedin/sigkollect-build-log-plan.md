@@ -11,8 +11,8 @@ Rules for every part:
 - Say who decided what. Many lab 1 choices were the agent's recommendation, accepted by Lawal (see
   `labs_infra/programme/decisions.md`, in the private workspace repository
   `lawalOyinlola/sigkollect-workspace`; the public account of who decided what is
-  `labs/sigkollect-governance/analysis.md` in cybersecurity-portfolio). A post must not claim sole authorship of those. Part 9
-  says plainly how AI was used to build the pack.
+  `labs/sigkollect-governance/analysis.md` in cybersecurity-portfolio). A post must not claim sole authorship of those. Part 8
+  (the AI use policy) says plainly how AI was used to build the pack, in its second image.
 - No hashtag `#LearningInPublic`. Credit IAM ⅃AWA⅃ LTD on the images.
 - Cadence: daily, or five days a week (Lawal, 2026-11-26). Parts 2 to 12 then take about two weeks.
 
