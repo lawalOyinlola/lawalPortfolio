@@ -14,7 +14,7 @@ skills: [identity-lifecycle, joiners-movers-leavers, rbac, least-privilege, acce
 status: own-lab
 series: "The SigKollect programme · GRC and IAM"
 order: 2
-draft: true
+draft: false
 cover: /images/labs/sigkollect-joiners-movers-leavers/coverimage.png
 coverAlt: "Two screenshots from the lab, framed on a deep teal background and outlined in cream. On top, a terminal running jml.py with --apply on 2 December 2026 against 43 valid HR rows: add ROLE-COMPLIANCE to SK-0024 as a mover, remove ROLE-OPS-LEAD from SK-0024 because it is no longer in the HR file, and disable SK-0027 because their status is left. It also reports SK-0042, whose end date has passed while their status still says active, for HR to fix, and the orphan account temp.contractor, created outside the HR process. It ends: Applied 3 changes, each in admin events, made by service-account-sigkollect-jml. Below, Keycloak's admin events from the next day's access review: a role mapping DELETE made by the service account, and a user UPDATE made by the bootstrap admin." 
 ---
