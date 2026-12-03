@@ -220,6 +220,12 @@ client, `sigkollect-jml`, with a service account that holds only the user-manage
 needs. A second client, `sigkollect-reports`, can only read users and events. A report should not be
 able to change access, and the account that changes access does not need everyone's sign-in history.
 
+One console step comes before either client is used. Keycloak stores only the user attributes its
+user profile declares, so I declared `employee_id` in Realm settings > User profile, viewable and
+editable by admins only. Without it, Keycloak drops the script's `employee_id` and no account links
+to its HR row. Declaring it by hand also keeps `manage-realm`, which could change the profile
+itself, out of the script's roles.
+
 Then the script failed, and the failure was the most useful thing in the lab. Every call returned
 401. Keycloak's debug log said `Expected audience not available in the token`. Keycloak 26.8.2, a
 patch release, began checking that a token sent to the Admin API was issued for the Admin API. Its
@@ -279,7 +285,8 @@ nothing. Each finding needs a person's decision.
 Keycloak keeps no last-sign-in date on a user, so the report reads the realm's `LOGIN` events. That
 makes event retention part of the control. If events expire after 30 days, a person who signed in
 40 days ago looks dormant, so the report warns when events expire before the 45-day limit. An
-account that has never signed in counts from the day it was created.
+account with no sign-in on record counts from the day it was created, and the report says "no
+sign-in on record" rather than "never", because a missing event is not proof.
 
 On 2 December the report found one orphan, `temp.contractor`, and nothing dormant: every account
 was a day old. Run with `--today 2027-01-17`, 46 days on, every enabled account was dormant,
@@ -296,7 +303,11 @@ the removals happen through the HR file.
 Owners review, not line managers, because the owner knows what the role unlocks and managers tend
 to approve everything. `access-review.py prepare` writes one CSV sheet per owner. `check` refuses
 the review while any row is blank, any remove or privileged keep has no reason, or anyone has
-reviewed their own access. An owner's own row goes to their line manager.
+reviewed their own access. An owner's own row goes to their line manager. The sheets are editable,
+so `check` trusts none of their control columns: whether a role is privileged and who owns it come
+from the catalogue, and `prepare` also writes a `manifest.csv` of every row it handed out. A row an
+owner deleted, copied or moved to another sheet fails the review. (I added the manifest after a
+code review of the 2026-Q4 run, and built that quarter's manifest from the committed sheets.)
 
 The review kept 36 rows and removed 2. The first was a support team lead who also held the payout
 approver role, so one person could request a bank detail change and approve it. That is the fraud
@@ -322,7 +333,9 @@ bootstrap admin is still in use, and its changes show in the log as one shared a
 person. The `sigkollect-jml` client still has "Full scope allowed" switched on, and new users get the
 realm's default roles, which include `offline_access`. Nobody has MFA yet. Events never expire,
 which keeps the dormant check honest and lets storage grow without limit. Whether a disabled user's
-existing sessions and tokens end at once was not tested. The roles exist in Keycloak, but no
+existing sessions and tokens end at once was not tested. The script compares realm roles and the
+enabled state only, so a client role granted by hand, a group membership, or a name or email change
+in the HR file is not picked up. The roles exist in Keycloak, but no
 SigKollect application reads them, so the access levels in the catalogue are a design, not an
 enforced control. The HR file is a CSV, not an HR system, and nothing runs the script on a
 schedule. Milestone 2 takes most of this list.
