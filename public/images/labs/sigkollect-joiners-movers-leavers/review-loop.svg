@@ -1,0 +1,88 @@
+<svg class="dg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Helvetica, Arial, sans-serif">
+  <title>The access review changes access only through the HR file</title>
+  <text class="dg-t-body-strong" x="60" y="70" font-size="40" font-weight="700" fill="#333333">The review changes access only through the HR file</text>
+  <text class="dg-t-muted" x="60" y="108" font-size="22" fill="#777777">SigKollect's 2026-Q4 access review, 3 December 2026</text>
+
+  <!-- 1 Prepare -->
+  <rect x="60" y="134" width="200" height="50" rx="6" fill="#2f6b6a"/>
+  <text x="80" y="166" font-size="19" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" fill="#ffffff">1 · PREPARE</text>
+  <rect x="60" y="180" width="440" height="290" rx="8" fill="#e9d9a8" stroke="#b89a55" stroke-width="2"/>
+  <g font-size="22" fill="#2b2620">
+    <text x="90" y="232" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace">access-review.py prepare</text>
+    <text x="90" y="282">Reads who holds what in Keycloak</text>
+    <text x="90" y="322" font-weight="700">9 sheets, one per role owner</text>
+    <text x="90" y="362" font-weight="700">38 rows, one per role held</text>
+    <text x="90" y="412">ROLE-BASE and disabled</text>
+    <text x="90" y="442">accounts are left out</text>
+  </g>
+
+  <!-- 2 Decide -->
+  <rect x="580" y="134" width="200" height="50" rx="6" fill="#2f6b6a"/>
+  <text x="600" y="166" font-size="19" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" fill="#ffffff">2 · DECIDE</text>
+  <rect x="580" y="180" width="440" height="290" rx="8" fill="#e9d9a8" stroke="#b89a55" stroke-width="2"/>
+  <g font-size="22" fill="#2b2620">
+    <text x="610" y="232" font-weight="700">The role owner marks</text>
+    <text x="610" y="262" font-weight="700">keep or remove</text>
+    <text x="610" y="312">A reason for every remove</text>
+    <text x="610" y="342">and every privileged keep</text>
+    <text x="610" y="392">Nobody reviews their own row:</text>
+    <text x="610" y="422">an owner's goes to their manager</text>
+  </g>
+
+  <!-- 3 Check -->
+  <rect x="1100" y="134" width="200" height="50" rx="6" fill="#2f6b6a"/>
+  <text x="1120" y="166" font-size="19" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" fill="#ffffff">3 · CHECK</text>
+  <rect x="1100" y="180" width="440" height="290" rx="8" fill="#e9d9a8" stroke="#b89a55" stroke-width="2"/>
+  <g font-size="22" fill="#2b2620">
+    <text x="1130" y="232" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace">access-review.py check</text>
+    <text x="1130" y="282">Blank decisions, missing reasons</text>
+    <text x="1130" y="312">and self-reviews stop it</text>
+    <text x="1130" y="372" font-weight="700">0 problems</text>
+    <text x="1130" y="412" font-weight="700">36 keep, 2 remove</text>
+    <text x="1130" y="442">Writes summary.md</text>
+  </g>
+
+  <!-- Arrows across the top -->
+  <line class="dg-s-body" x1="505" y1="325" x2="570" y2="325" stroke="#555555" stroke-width="3"/>
+  <polyline class="dg-s-body" points="556,313 572,325 556,337" fill="none" stroke="#555555" stroke-width="3"/>
+  <line class="dg-s-body" x1="1025" y1="325" x2="1090" y2="325" stroke="#555555" stroke-width="3"/>
+  <polyline class="dg-s-body" points="1076,313 1092,325 1076,337" fill="none" stroke="#555555" stroke-width="3"/>
+
+  <!-- Split down from Check -->
+  <polyline class="dg-s-body" points="1320,475 1320,515 800,515 800,560" fill="none" stroke="#555555" stroke-width="3"/>
+  <polyline class="dg-s-body" points="788,546 800,562 812,546" fill="none" stroke="#555555" stroke-width="3"/>
+  <line class="dg-s-body" x1="1320" y1="515" x2="1320" y2="560" stroke="#555555" stroke-width="3"/>
+  <polyline class="dg-s-body" points="1308,546 1320,562 1332,546" fill="none" stroke="#555555" stroke-width="3"/>
+
+  <!-- 4a Employee -->
+  <rect x="580" y="570" width="440" height="270" rx="8" fill="#e9d9a8" stroke="#b89a55" stroke-width="2"/>
+  <g font-size="22" fill="#2b2620">
+    <text x="610" y="615" font-weight="700">In the HR file: SK-0025</text>
+    <text x="610" y="650">Support team lead who could also</text>
+    <text x="610" y="680">approve payouts: request and</text>
+    <text x="610" y="710">approve the same bank change</text>
+    <text x="610" y="755">HR edits the roles cell, then</text>
+    <text x="610" y="785" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace">jml.py --apply</text>
+    <text x="610" y="815">Admin log: the service account</text>
+  </g>
+
+  <!-- 4b No HR record -->
+  <rect x="1100" y="570" width="440" height="270" rx="8" fill="#e9d9a8" stroke="#b89a55" stroke-width="2"/>
+  <g font-size="22" fill="#2b2620">
+    <text x="1130" y="615" font-weight="700">No HR record: temp.contractor</text>
+    <text x="1130" y="650">Made by hand in the console,</text>
+    <text x="1130" y="680">holding production admin</text>
+    <text x="1130" y="725">Disabled by hand: no HR row</text>
+    <text x="1130" y="755">for the script to act on</text>
+    <text x="1130" y="815">Admin log: the bootstrap admin</text>
+  </g>
+
+  <!-- Back to the start -->
+  <line class="dg-s-body" x1="575" y1="705" x2="510" y2="705" stroke="#555555" stroke-width="3"/>
+  <polyline class="dg-s-body" points="524,693 508,705 524,717" fill="none" stroke="#555555" stroke-width="3"/>
+  <text class="dg-t-body-strong" x="60" y="672" font-size="24" font-weight="700" fill="#333333">Next run of jml.py:</text>
+  <text class="dg-t-muted" x="60" y="708" font-size="22" fill="#777777">"No changes: Keycloak</text>
+  <text class="dg-t-muted" x="60" y="738" font-size="22" fill="#777777">matches the HR file."</text>
+  <text class="dg-t-muted" x="60" y="800" font-size="20" fill="#777777">A role removed in Keycloak alone</text>
+  <text class="dg-t-muted" x="60" y="828" font-size="20" fill="#777777">comes back on the next run.</text>
+</svg>
