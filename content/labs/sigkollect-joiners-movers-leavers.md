@@ -7,7 +7,7 @@ platform: "Self-hosted"
 target: "A fictional payments company (SigKollect)"
 difficulty: "Medium"
 os: "N/A"
-categories: [iam, grc, access-control]
+categories: [iam]
 tools: [Keycloak, PostgreSQL, "Docker Compose", Python, "Keycloak Admin REST API", "CIS Controls v8.1", CSV]
 cves: []
 skills: [identity-lifecycle, joiners-movers-leavers, rbac, least-privilege, access-review, service-accounts]
