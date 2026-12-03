@@ -55,6 +55,7 @@ export default function LabsPage() {
     dateLabel: formatPostDate(lab.frontmatter.date),
     readingMinutes: lab.readingMinutes,
     tags: lab.frontmatter.tags,
+    topics: lab.frontmatter.categories,
     tools: lab.frontmatter.tools,
     skills: lab.frontmatter.skills,
     series: lab.frontmatter.series ?? null,

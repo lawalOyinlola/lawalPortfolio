@@ -7,6 +7,7 @@ import Image from "next/image";
 import { CaretDownIcon, MagnifyingGlassIcon, XIcon } from "@phosphor-icons/react";
 import { useHeldHeight } from "@/hooks/useHeldHeight";
 import { useUrlPage } from "@/hooks/useUrlPage";
+import { LAB_TOPIC_IDS, LAB_TOPIC_LABELS, type LabTopic } from "@/app/constants/labs";
 import { getTagColor } from "@/lib/tag-colors";
 import CoverReveal from "./CoverReveal";
 import Pagination from "./Pagination";
@@ -69,6 +70,8 @@ export type LabSummary = {
   dateLabel: string;
   readingMinutes: number;
   tags: string[];
+  /** One or two ids from LAB_TOPIC_IDS: the only values the filter offers. */
+  topics: LabTopic[];
   tools: string[];
   skills: string[];
   series: string | null;
@@ -189,16 +192,19 @@ export default function LabsExplorer({
     });
   }
 
+  // Filter chips come from the fixed topic list, in its own order, not from
+  // the free-form tags: one chip per topic that at least one lab uses.
   const tags = useMemo(() => {
-    const counts = new Map<string, number>();
+    const counts = new Map<LabTopic, number>();
     for (const lab of labs) {
-      for (const tag of lab.tags) {
-        counts.set(tag, (counts.get(tag) ?? 0) + 1);
+      for (const topic of lab.topics) {
+        counts.set(topic, (counts.get(topic) ?? 0) + 1);
       }
     }
-    return [...counts.entries()]
-      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
-      .map(([tag, count]) => ({ tag, count }));
+    return LAB_TOPIC_IDS.filter((topic) => counts.has(topic)).map((topic) => ({
+      tag: topic,
+      count: counts.get(topic) ?? 0,
+    }));
   }, [labs]);
 
   const results = useMemo(() => {
@@ -207,7 +213,7 @@ export default function LabsExplorer({
       // Union, not intersection: two topics widen the list to labs in either.
       const matchesTags =
         activeTags.length === 0 ||
-        activeTags.some((tag) => lab.tags.includes(tag));
+        activeTags.some((tag) => (lab.topics as string[]).includes(tag));
       if (!matchesTags) return false;
       if (!needle) return true;
       const haystack = [
@@ -217,6 +223,7 @@ export default function LabsExplorer({
         lab.platform,
         lab.difficulty,
         ...lab.tags,
+        ...lab.topics.map((topic) => LAB_TOPIC_LABELS[topic]),
         ...lab.tools,
         ...lab.skills,
       ]
@@ -446,10 +453,7 @@ export default function LabsExplorer({
                         style={{ "--tag": getTagColor(tag) } as CSSProperties}
                         className={`tag-filter ${isActive ? "tag-filter-active" : ""}`}
                       >
-                        <span aria-hidden className="opacity-55">
-                          #
-                        </span>
-                        {tag}
+                        {LAB_TOPIC_LABELS[tag]}
                         <span className="ml-0.5 tabular-nums opacity-55">
                           {count}
                         </span>
