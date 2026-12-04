@@ -9,7 +9,7 @@
  * lab's `.md` is all it takes to activate its node.
  */
 
-export type LabEnv = "appsec" | "local" | "cloud" | "grc";
+export type LabEnv = "appsec" | "local" | "cloud" | "grc" | "iam";
 
 /**
  * Series are the sections the labs landing page groups into, in this order.
@@ -33,9 +33,9 @@ export const LAB_SERIES = [
       "The same discipline in the cloud: securing the AI infrastructure companies are actually deploying.",
   },
   {
-    name: "GRC labs · The SigKollect programme",
+    name: "The SigKollect programme · GRC and IAM",
     blurb:
-      "One fictional payments company in Lagos, run as a security programme: governance first, then the risk register and identity, with every document traced to the evidence before it.",
+      "One fictional payments company in Lagos, run as a security programme: governance and the risk register (GRC), then identity and access (IAM), with every document traced to the evidence before it.",
   },
 ] as const;
 
@@ -49,6 +49,11 @@ export type LabNode = {
   env: LabEnv;
   /** Foundation nodes anchor their environment; tracks branch from them. */
   kind: "foundation" | "track";
+  /**
+   * Short discipline tag shown on the node, for groups that mix disciplines
+   * (the SigKollect programme runs GRC and IAM labs on one company).
+   */
+  track?: string;
 };
 
 export type LabEdge = {
@@ -150,6 +155,7 @@ export const LAB_NODES: LabNode[] = [
     slug: "security-governance-from-nothing",
     env: "grc",
     kind: "foundation",
+    track: "GRC",
   },
   {
     id: "risk",
@@ -158,14 +164,16 @@ export const LAB_NODES: LabNode[] = [
     slug: "sigkollect-risk-register",
     env: "grc",
     kind: "track",
+    track: "GRC",
   },
   {
     id: "iam",
     label: "Identity",
     kicker: "Keycloak, joiners to leavers",
-    slug: "keycloak-access-governance",
-    env: "grc",
+    slug: "sigkollect-joiners-movers-leavers",
+    env: "iam",
     kind: "track",
+    track: "IAM",
   },
 ];
 

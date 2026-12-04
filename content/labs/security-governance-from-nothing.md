@@ -15,7 +15,7 @@ tools: ["NIST CSF 2.0", "CIS Controls v8.1", "ISO/IEC 27001", Markdown, Python, 
 cves: []
 skills: [gap-analysis, raci, risk-appetite, framework-selection, kpis, regulatory-scoping]
 status: own-lab
-series: "GRC labs · The SigKollect programme"
+series: "The SigKollect programme · GRC and IAM"
 order: 0
 draft: false
 ---

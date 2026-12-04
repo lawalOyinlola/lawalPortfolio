@@ -14,7 +14,7 @@ tools: ["NIST CSF 2.0", "CIS Controls v8.1", "NIST SP 800-30", Python, "Headless
 cves: []
 skills: [risk-assessment, risk-scoring, risk-treatment, ale, threat-modelling, board-reporting]
 status: own-lab
-series: "GRC labs · The SigKollect programme"
+series: "The SigKollect programme · GRC and IAM"
 order: 1
 draft: false
 ---
