@@ -1,0 +1,67 @@
+<svg class="dg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Helvetica, Arial, sans-serif">
+  <title>One HR row, five rules, first match wins</title>
+  <text class="dg-t-body-strong" x="60" y="70" font-size="40" font-weight="700" fill="#333333">One HR row, five rules, first match wins</text>
+  <text class="dg-t-muted" x="60" y="108" font-size="22" fill="#777777">How jml.py decides what an account should look like today</text>
+
+  <!-- The personnel card -->
+  <rect x="60" y="134" width="250" height="50" rx="6" fill="#2f6b6a"/>
+  <text x="80" y="166" font-size="19" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" fill="#ffffff">PERSONNEL · SK-0042</text>
+  <rect x="60" y="180" width="560" height="500" rx="8" fill="#e9d9a8" stroke="#b89a55" stroke-width="2"/>
+  <g font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="24" fill="#2b2620">
+    <text x="95" y="250">name&#160;&#160;&#160;&#160;&#160;&#160;&#160;Ese Ighalo</text>
+    <text x="95" y="300">team&#160;&#160;&#160;&#160;&#160;&#160;&#160;Engineering</text>
+    <text x="95" y="350">roles&#160;&#160;&#160;&#160;&#160;&#160;ROLE-ENG-DEV</text>
+    <text x="95" y="400">start_date&#160;2024-05-13</text>
+    <text x="95" y="450">end_date&#160;&#160;&#160;2026-11-28</text>
+    <text x="95" y="500">status&#160;&#160;&#160;&#160;&#160;active</text>
+  </g>
+  <line x1="95" y1="460" x2="420" y2="460" stroke="#a3302a" stroke-width="3"/>
+  <line x1="95" y1="510" x2="340" y2="510" stroke="#a3302a" stroke-width="3"/>
+  <g transform="rotate(-7 340 570)">
+    <rect x="215" y="535" width="250" height="70" rx="6" fill="none" stroke="#a3302a" stroke-width="5"/>
+    <text x="340" y="584" font-size="38" font-weight="700" fill="#a3302a" text-anchor="middle" letter-spacing="6">LEAVER</text>
+  </g>
+  <text x="95" y="660" font-size="20" fill="#2b2620">No account made. Status flagged for HR to fix.</text>
+  <text class="dg-t-muted" x="60" y="715" font-size="20" fill="#777777">Dry run of 2 December 2026</text>
+
+  <!-- Arrow from the end_date line to rule 2 -->
+  <polyline class="dg-s-body" points="420,455 660,455 660,352 690,352" fill="none" stroke="#555555" stroke-width="3"/>
+  <polyline class="dg-s-body" points="676,340 692,352 676,364" fill="none" stroke="#555555" stroke-width="3"/>
+
+  <!-- The five rules -->
+  <g>
+    <rect class="dg-s-body" x="700" y="150" width="840" height="104" rx="8" fill="none" stroke="#555555" stroke-width="2"/>
+    <circle cx="748" cy="202" r="24" fill="#2f6b6a"/>
+    <text x="748" y="211" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+    <text class="dg-t-body-strong" x="795" y="193" font-size="24" font-weight="700" fill="#333333">status is left</text>
+    <text class="dg-t-muted" x="795" y="227" font-size="20" fill="#777777">Leaver: disable today, for a dismissal that cannot wait</text>
+
+    <rect x="700" y="300" width="840" height="104" rx="8" fill="none" stroke="#a3302a" stroke-width="4"/>
+    <circle cx="748" cy="352" r="24" fill="#2f6b6a"/>
+    <text x="748" y="361" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+    <text class="dg-t-body-strong" x="795" y="343" font-size="24" font-weight="700" fill="#333333">end_date has passed</text>
+    <text class="dg-t-muted" x="795" y="377" font-size="20" fill="#777777">Leaver: disable, even when status still says active</text>
+
+    <rect class="dg-s-body" x="700" y="450" width="840" height="104" rx="8" fill="none" stroke="#555555" stroke-width="2"/>
+    <circle cx="748" cy="502" r="24" fill="#2f6b6a"/>
+    <text x="748" y="511" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+    <text class="dg-t-body-strong" x="795" y="493" font-size="24" font-weight="700" fill="#333333">status is suspended</text>
+    <text class="dg-t-muted" x="795" y="527" font-size="20" fill="#777777">Disable, and keep the roles for the return</text>
+
+    <rect class="dg-s-body" x="700" y="600" width="840" height="104" rx="8" fill="none" stroke="#555555" stroke-width="2"/>
+    <circle cx="748" cy="652" r="24" fill="#2f6b6a"/>
+    <text x="748" y="661" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+    <text class="dg-t-body-strong" x="795" y="643" font-size="24" font-weight="700" fill="#333333">start_date is after today</text>
+    <text class="dg-t-muted" x="795" y="677" font-size="20" fill="#777777">Not yet: no account before the first working day</text>
+
+    <rect class="dg-s-body" x="700" y="750" width="840" height="104" rx="8" fill="none" stroke="#555555" stroke-width="2"/>
+    <circle cx="748" cy="802" r="24" fill="#2f6b6a"/>
+    <text x="748" y="811" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+    <text class="dg-t-body-strong" x="795" y="793" font-size="24" font-weight="700" fill="#333333">anything else</text>
+    <text class="dg-t-muted" x="795" y="827" font-size="20" fill="#777777">Active: create, or add missing roles and remove extra ones</text>
+  </g>
+
+  <text class="dg-t-muted" x="60" y="790" font-size="20" fill="#777777">Accounts are disabled, never deleted,</text>
+  <text class="dg-t-muted" x="60" y="818" font-size="20" fill="#777777">so their admin events keep a name.</text>
+  <text class="dg-t-muted" x="60" y="846" font-size="20" fill="#777777">First run: 38 created, 5 rows got none.</text>
+</svg>

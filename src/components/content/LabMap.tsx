@@ -39,12 +39,12 @@ const POS: Record<string, { x: number; y: number }> = {
 
 // AppSec runs across the top so the map reads in the same order as the labs
 // page: the work on a real app first, then the home lab, then the cloud, and
-// the GRC programme across the bottom.
+// the SigKollect programme (GRC and IAM labs on one company) across the bottom.
 const GROUPS = [
   { label: "AppSec · Securing what I build", x: 20, y: 40, w: 916, h: 150 },
   { label: "Local · UTM on Apple Silicon", x: 20, y: 230, w: 616, h: 500 },
   { label: "Cloud · Azure", x: 680, y: 230, w: 256, h: 360 },
-  { label: "GRC · The SigKollect programme", x: 20, y: 766, w: 916, h: 140 },
+  { label: "The SigKollect programme · GRC and IAM", x: 20, y: 766, w: 916, h: 140 },
 ];
 
 function center(id: string) {
@@ -188,8 +188,8 @@ export default function LabMap({ liveSlugs }: { liveSlugs: string[] }) {
                   role={liveNode ? "link" : "img"}
                   aria-label={
                     liveNode
-                      ? `${node.label}: ${node.kicker}. View lab.`
-                      : `${node.label}: ${node.kicker}. Coming soon.`
+                      ? `${node.label}${node.track ? ` (${node.track})` : ""}: ${node.kicker}. View lab.`
+                      : `${node.label}${node.track ? ` (${node.track})` : ""}: ${node.kicker}. Coming soon.`
                   }
                   // Only published nodes are interactive, so only they are a
                   // keyboard focus stop; planned nodes stay in the a11y tree
@@ -233,6 +233,30 @@ export default function LabMap({ liveSlugs }: { liveSlugs: string[] }) {
                   >
                     {node.kicker}
                   </text>
+                  {/* Discipline tag, for groups that mix GRC and IAM */}
+                  {node.track && (
+                    <g transform={`translate(${NODE_W - 58} -9)`}>
+                      <rect
+                        width={42}
+                        height={18}
+                        rx={9}
+                        fill="var(--background)"
+                        stroke={border}
+                        strokeWidth={1.25}
+                      />
+                      <text
+                        x={21}
+                        y={12.5}
+                        textAnchor="middle"
+                        fill="var(--muted-foreground)"
+                        fontSize={9}
+                        fontWeight={600}
+                        letterSpacing="0.12em"
+                      >
+                        {node.track}
+                      </text>
+                    </g>
+                  )}
                   {/* Status dot */}
                   <circle
                     cx={NODE_W - 16}
