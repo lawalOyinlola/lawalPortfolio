@@ -10,7 +10,7 @@ platform: "Self-hosted"
 target: "Local VM lab"
 difficulty: "Easy"
 os: "Linux"
-categories: [lab-setup, infrastructure]
+categories: [homelab]
 tools: [UTM, QEMU, "Kali Linux", "Ubuntu Server"]
 cves: []
 skills: [virtualization, networking, lab-setup, snapshots]

@@ -10,7 +10,7 @@ platform: "Self-hosted"
 target: "GoPhish + Wazuh"
 difficulty: "Medium"
 os: "Linux"
-categories: [phishing, purple-team, detection]
+categories: [offensive, detection]
 tools: [GoPhish, Mailpit, Docker, Wazuh, Suricata, Go]
 cves: []
 skills: [social-engineering, phishing-simulation, detection-engineering, siem, mitre-attack]

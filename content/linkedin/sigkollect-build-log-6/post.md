@@ -4,34 +4,34 @@ platform: linkedin
 series: SigKollect build log
 part: 6
 companion_to: none
-status: draft
+status: posted
+posted_url: https://lnkd.in/p/eYHxKSyb
+posted_date: 2026-12-03
 ---
 
 # LinkedIn: SigKollect build log, part 6
 
-Post as a document (carousel): upload `carousel.pdf` (2 pages: the receipt, then the appetite scale and its two rules). Fallback: a two-image post with `receipt.png`, then `appetite-scale.png` (both 2160×2700, 4:5 portrait). LinkedIn takes only a title for a document, no alt text, so post the page descriptions below straight after publishing: page 1 as the first comment, page 2 as a reply to it. Images: SVG sources here, made by `tasks/linkedin-cards-456.py`; render each SVG to PNG with headless Chrome (same command as part 1), then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-6 "SigKollect log 6: A monthly limit is a yearly budget." receipt appetite-scale`. Next in the series: part 7, the framework choice. `tasks/` is gitignored; if the script is gone, put the PNGs into a PDF in any tool, one per page, in the order above.
+Post as a document (carousel): upload `carousel.pdf` (2 pages: the receipt, then the appetite scale and its two rules). Fallback: a two-image post with `receipt.png`, then `appetite-scale.png` (both 2160×2700, 4:5 portrait). LinkedIn takes only a title for a document, no alt text. The page descriptions below are kept as the record and serve as alt text for the image fallback; they are not posted as comments (Lawal, 2026-11-30). Images: SVG sources here, made by `tasks/linkedin-cards-456.py`; render each SVG to PNG with headless Chrome (same command as part 1), then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-6 "SigKollect log 6: A monthly limit is a yearly budget." receipt appetite-scale`. Next in the series: part 7, the framework choice. `tasks/` is gitignored; if the script is gone, put the PNGs into a PDF in any tool, one per page, in the order above.
 
 Document title (LinkedIn asks for one when you upload `carousel.pdf`, 58 characters at most; it is also the PDF's own title): **SigKollect log 6: A monthly limit is a yearly budget.**
 
 ## Copy this
 
 ```text
-My first financial-loss limit for SigKollect was $100,000 a month. It sounds strict. It allows $1.2 million a year.
+$100,000 a month sounded like a strict loss limit for SigKollect, until I multiplied it out: $1.2 million a year, a fifth of the company's revenue.
 
-SigKollect is the fictional Lagos payments company I'm building a security programme for. Its risk appetite says how much risk it will take in each area, and a tolerance is the line that makes it checkable. SigKollect has seven categories, each placed on a five-level scale from averse to eager, each with a score above which a risk must be treated, and each with one named person who may accept a risk inside it. Customer data and legal compliance sit at averse, with a threshold of 4 on a 25-point scale. Technology change, including AI, sits at open, with 12.
+A monthly cap also misses the real danger, which is one large event. So the line in this fictional payments company's risk appetite now reads: no more than $50,000 for any single security event, and $100,000 a year in total. One person, the CFO, can accept a risk against it.
 
-The monthly limit was the row that taught me the most. SigKollect earns about $6 million a year, so $1.2 million would be a fifth of its revenue, and a monthly cap also misses the real danger, which is one large event. The row now reads no more than $50,000 for any single security event and $100,000 a year in total, about 1.7% of revenue, and the CFO is the one who accepts risks in it.
+One more rule holds the table together. When a risk fits two categories, the lower appetite wins, so a new AI feature that reads customer data is judged as customer data, not as innovation.
 
-Two rules hold the table together. When a risk fits two categories, the lower appetite wins, so a new AI feature that reads customer data is judged as customer data, not as innovation. And zero tolerance doesn't mean a threshold of zero. Zero is about the outcome, no confirmed exposure, while the threshold is about the risk that may remain, because no system that holds data is ever risk-free.
+If your appetite has a monthly or quarterly limit, multiply it to a year and put it next to revenue. Unless another limit caps it, that is what your board signed.
 
-If your appetite has a limit per month or per quarter, multiply it out to a year and compare it with revenue. That is the yearly exposure your board actually allowed, unless another limit caps it.
-
-Part 7 is the framework choice, where my own scoring put ISO 27001 first and SigKollect still went with NIST CSF 2.0.
+Next: my framework scores put ISO 27001 first, and SigKollect chose NIST CSF 2.0.
 
 #CyberSecurity #GRC #RiskManagement #SecurityGovernance #SigKollectBuildLog
 ```
 
-## Page descriptions (comments for the document; alt text for the image fallback)
+## Page descriptions (the record; alt text for the image fallback)
 
 Page 1, `receipt.png`:
 
@@ -47,6 +47,7 @@ A dark card headed "Seven categories. One scale." It shows the figure from the S
 
 ## Notes
 
+- Refactored 2026-12-03 for LinkedIn mode (conversational-writing): one finding, the finding in the first 210 characters, under 1,300 characters, no repeated set-up line, humanizer pass. Lawal asked for shorter posts on relevant findings only. Series renumbered: old parts 8 (KPIs) and 13 (scales) skipped, old 10 and 11 merged. The claims table keeps rows for lines that were cut, as the record.
 - Drafted 2026-11-26 with parts 4 and 5.
 - "My first limit" is accurate: Lawal set $100,000 a month; the review changed it to $50,000 per
   event and $100,000 a year, with the CFO as acceptor, and Lawal accepted (D-43). The post says the
@@ -61,6 +62,7 @@ A dark card headed "Seven categories. One scale." It shows the figure from the S
 ## Related
 
 - Earlier: [Part 5, the RACI](../sigkollect-build-log-5/post.md)
+- Next: Part 7, the framework choice (link added when it is posted)
 
 ## Claims
 

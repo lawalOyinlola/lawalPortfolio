@@ -189,3 +189,32 @@ export const LAB_EDGES: LabEdge[] = [
   { from: "governance", to: "risk" },
   { from: "risk", to: "iam" },
 ];
+
+/**
+ * The fixed topic list for the labs filter. Each lab sets one or two of these
+ * ids in its frontmatter `categories`; the build rejects any other value
+ * (src/lib/content.ts). Free-form `tags` stay for search, accent colour and
+ * related labs, but only these become filter chips, so the filter stays short
+ * as labs are added. A topic with no lab yet is not shown.
+ */
+export const LAB_TOPIC_IDS = [
+  "appsec",
+  "offensive",
+  "detection",
+  "homelab",
+  "grc",
+  "iam",
+  "cloud",
+] as const;
+
+export type LabTopic = (typeof LAB_TOPIC_IDS)[number];
+
+export const LAB_TOPIC_LABELS: Record<LabTopic, string> = {
+  appsec: "AppSec",
+  offensive: "Offensive",
+  detection: "Detection",
+  homelab: "Homelab",
+  grc: "GRC",
+  iam: "IAM",
+  cloud: "Cloud",
+};

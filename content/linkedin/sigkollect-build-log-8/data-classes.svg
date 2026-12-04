@@ -5,7 +5,7 @@
 <path d="M 40 56 Q 40 40 56 40 L 1024 40 Q 1040 40 1040 56 L 1040 100 L 40 100 Z" fill="#161b22"/>
 <circle cx="80" cy="70" r="9" fill="#ff5f56"/><circle cx="110" cy="70" r="9" fill="#ffbd2e"/><circle cx="140" cy="70" r="9" fill="#27c93f"/>
 <text x="540" y="77" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="400" fill="#8b949e" text-anchor="middle" >sigkollect / ai-use-policy.md · section 6</text>
-<text x="990" y="77" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="16" font-weight="400" fill="#8b949e" text-anchor="end" >Part 9</text>
+<text x="990" y="77" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="16" font-weight="400" fill="#8b949e" text-anchor="end" >Part 8</text>
 <text x="80" y="160" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" font-weight="400" fill="#3fb950" text-anchor="start" >$ grep -A4 "Data in prompts" ai-use-policy.md</text>
 <text x="80" y="250" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="66" font-weight="700" fill="#c9d1d9" text-anchor="start" >A prompt is</text>
 <text x="80" y="326" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="66" font-weight="700" fill="#d29922" text-anchor="start" >a disclosure.</text>

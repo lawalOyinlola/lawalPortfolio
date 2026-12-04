@@ -4,6 +4,7 @@ import matter from "gray-matter";
 import readingTime from "reading-time";
 import { z } from "zod";
 import { BRAND } from "@/app/constants/brand";
+import { LAB_TOPIC_IDS } from "@/app/constants/labs";
 
 /**
  * File-backed content layer for `/blog` and `/labs`.
@@ -106,7 +107,8 @@ export const labFrontmatterSchema = baseFrontmatter.extend({
   target: z.string().min(1),
   difficulty: z.enum(["Easy", "Medium", "Hard", "Insane"]),
   os: z.enum(["Linux", "Windows", "Web", "Mixed", "N/A"]).default("N/A"),
-  categories: z.array(z.string()).default([]),
+  /** One or two topics from the fixed list in LAB_TOPIC_IDS; these drive the labs filter. */
+  categories: z.array(z.enum(LAB_TOPIC_IDS)).min(1).max(2),
   tools: z.array(z.string()).default([]),
   cves: z.array(z.string()).default([]),
   skills: z.array(z.string()).default([]),

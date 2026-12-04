@@ -4,36 +4,33 @@ platform: linkedin
 series: SigKollect build log
 part: 7
 companion_to: none
-status: draft
+status: scheduled
+scheduled_date: 2026-12-04
 ---
 
 # LinkedIn: SigKollect build log, part 7
 
-Post as a document (carousel): upload `carousel.pdf` (2 pages: the scoreboard, then the decision and its tie-breaker). Fallback: a two-image post with `scoreboard.png`, then `tie-breaker.png` (both 2160×2700, 4:5 portrait). LinkedIn takes only a title for a document, no alt text, so post the page descriptions below straight after publishing: page 1 as the first comment, page 2 as a reply to it. Images: SVG sources here, made by `tasks/linkedin-cards-789.py`; render each SVG to PNG with headless Chrome (same command as part 1), then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-7 "SigKollect log 7: 18 points became 1." scoreboard tie-breaker`. Next in the series: part 8, cadence and KPIs. `tasks/` is gitignored; if the script is gone, put the PNGs into a PDF in any tool, one per page, in the order above.
+Post as a document (carousel): upload `carousel.pdf` (2 pages: the scoreboard, then the decision and its tie-breaker). Fallback: a two-image post with `scoreboard.png`, then `tie-breaker.png` (both 2160×2700, 4:5 portrait). LinkedIn takes only a title for a document, no alt text. The page descriptions below are kept as the record and serve as alt text for the image fallback; they are not posted as comments (Lawal, 2026-11-30). Images: SVG sources here, made by `tasks/linkedin-cards-789.py`; render each SVG to PNG with headless Chrome (same command as part 1), then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-7 "SigKollect log 7: 18 points became 1." scoreboard tie-breaker`. Next in the series: part 8, the AI use policy. `tasks/` is gitignored; if the script is gone, put the PNGs into a PDF in any tool, one per page, in the order above.
 
 Document title (LinkedIn asks for one when you upload `carousel.pdf`, 58 characters at most; it is also the PDF's own title): **SigKollect log 7: 18 points became 1.**
 
 ## Copy this
 
 ```text
-My first scoring of security frameworks for SigKollect gave ISO 27001 an 18-point lead. After I fixed two mistakes in the sheet, the lead was 1 point, and SigKollect went with NIST CSF 2.0 instead.
+My scoring sheet gave ISO 27001 an 18-point lead over NIST CSF 2.0. After fixing how the sheet was built, ISO led by 1 point, NIST came third, and SigKollect chose NIST.
 
-SigKollect is the fictional Lagos payments company I'm building a security programme for, and it needs one framework to structure the work. I scored three candidates, ISO/IEC 27001, NIST CSF 2.0 and the CIS Controls, against eight criteria tied to its situation: the EU customer questionnaire that started everything, cost, effort to start, governance, concrete controls for engineers, Nigerian rules and the charter's 2027 dates.
+Two mistakes did most of the damage. Every criterion had a weight of 3, and equal weights are no weights: "answers the customer's security questionnaire" counted the same as "helps with Nigerian rules". And I scored cost as an amount instead of fit, so the most expensive framework scored highest on cost. With those fixed, and three scores that didn't match my own notes, the totals went from 63, 45 and 42 to 41, 40 and 39.
 
-The first mistake was giving every criterion a weight of 3. Equal weights are the same as no weights, so "answers the customer's questionnaire" counted no more than "helps with Nigerian rules". The second was scoring cost and effort as amounts instead of fit, so the most expensive, heaviest framework scored highest on cost. Fixing both, plus three scores that didn't match my own notes on the candidates, moved the totals from ISO 63, NIST 45 and CIS 42 to ISO 41, CIS 40 and NIST 39.
+A one-point gap can't decide anything, so the tie-breaker has to be written down first. This fictional payments company has no security budget and no security lead until April 2027, so ease of starting won: NIST CSF 2.0 for structure, CIS Controls IG1 for the concrete steps, ISO certification later.
 
-A near tie means the totals don't decide, so the tie-breaker has to be written down first. SigKollect's was its situation: no security budget and no security lead until April 2027, so ease of starting comes before certification. NIST CSF 2.0 structures the programme, the CIS Controls (Implementation Group 1) give engineers the concrete steps, and ISO 27001 certification comes later, once there is a running programme to certify rather than paperwork.
+Check your own scoring matrix for two things: identical weights, and a "cost" row that rewards the expensive option. Either can pick the winner before anyone argues.
 
-That is not a verdict on the frameworks. A company with a security team in post and a customer demanding a certificate could score the same sheet and rightly pick ISO first.
-
-If you have a scoring matrix, check two things: whether every weight is the same, and whether "cost" rewards the cheaper option. Either one can decide the result before anyone argues about it.
-
-Part 8 is cadence and KPIs: SigKollect tracks 14 security measures, and its board sees five.
+Next: the sentence that wrote SigKollect's AI use policy.
 
 #CyberSecurity #GRC #NISTCSF #ISO27001 #SigKollectBuildLog
 ```
 
-## Page descriptions (comments for the document; alt text for the image fallback)
+## Page descriptions (the record; alt text for the image fallback)
 
 Page 1, `scoreboard.png`:
 
@@ -49,6 +46,7 @@ The same scoreboard style, headed "Decision". The headline reads "The totals did
 
 ## Notes
 
+- Refactored 2026-12-03 for LinkedIn mode (conversational-writing): one finding, the finding in the first 210 characters, under 1,300 characters, no repeated set-up line, humanizer pass. Lawal asked for shorter posts on relevant findings only. Series renumbered: old parts 8 (KPIs) and 13 (scales) skipped, old 10 and 11 merged. The claims table keeps rows for lines that were cut, as the record.
 - Drafted 2026-11-26 with parts 8 and 9, with the conversational-writing skill loaded.
 - Delivers part 6's teaser: "my own scoring put ISO 27001 first". The corrected totals still put
   ISO first (41), which is why the tie-breaker matters.
@@ -63,7 +61,7 @@ The same scoreboard style, headed "Decision". The headline reads "The totals did
 ## Related
 
 - Earlier: [Part 6, the risk appetite](../sigkollect-build-log-6/post.md)
-- Next: Part 8, cadence and KPIs (link added when it is posted)
+- Next: Part 8, the AI use policy (link added when it is posted)
 
 ## Claims
 

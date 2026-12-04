@@ -9,7 +9,7 @@ platform: "Self-hosted"
 target: "A Next.js + NestJS web app"
 difficulty: "Medium"
 os: "Web"
-categories: [appsec, devsecops, ci-cd]
+categories: [appsec]
 tools: ["GitHub Actions", Semgrep, Trivy, Gitleaks, "GitHub CLI", jq]
 cves: []
 skills: [sast, dependency-scanning, container-scanning, secrets-scanning, ci-cd-security, vulnerability-triage]

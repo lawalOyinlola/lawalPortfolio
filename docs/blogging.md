@@ -229,6 +229,12 @@ the old file in a follow-up commit.
 | `featured` | Optional. `true` pins the post to the top of `/blog` and the Writing row on `/security`, with a Featured badge. Several featured posts lead newest first. A new post leads above them with a Latest badge for 7 days after its `date`, then drops back into date order. With none featured, the newest post keeps the Latest badge at any age. The pages revalidate hourly, so the switch happens without a deploy. Keep it to two or three: after the first week, every pinned post pushes new ones down. Site-only, never sent to dev.to. |
 | `devto_published` | Your publish switch for dev.to. `false` = draft over there, `true` = public. |
 
+### Labs only
+
+| Field | Meaning |
+| --- | --- |
+| `categories` | Required on a lab: one or two topics from `LAB_TOPIC_IDS` in `src/app/constants/labs.ts` (`appsec`, `offensive`, `detection`, `homelab`, `grc`, `iam`, `cloud`). These are the only filters on `/security/labs`; any other value fails the build. A lab's `tags` stay free-form, for search, the accent colour and related labs. |
+
 ### The sync writes these
 
 | Field | Meaning |

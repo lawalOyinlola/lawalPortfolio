@@ -1,6 +1,6 @@
 # SigKollect build log: series plan
 
-Status: proposal (2026-11-26), for Lawal to confirm. Covers the posts that catch the log up to where
+Status: proposal (2026-11-26), for Lawal to confirm. Renumbered 2026-12-03: posts are short, one finding each, and weak parts are skipped (Lawal). Covers the posts that catch the log up to where
 the work is now (lab 1 published), then the log runs live with lab 2.
 
 Rules for every part:
@@ -11,8 +11,8 @@ Rules for every part:
 - Say who decided what. Many lab 1 choices were the agent's recommendation, accepted by Lawal (see
   `labs_infra/programme/decisions.md`, in the private workspace repository
   `lawalOyinlola/sigkollect-workspace`; the public account of who decided what is
-  `labs/sigkollect-governance/analysis.md` in cybersecurity-portfolio). A post must not claim sole authorship of those. Part 9
-  says plainly how AI was used to build the pack.
+  `labs/sigkollect-governance/analysis.md` in cybersecurity-portfolio). A post must not claim sole authorship of those. Part 8
+  (the AI use policy) says plainly how AI was used to build the pack, in its second image.
 - No hashtag `#LearningInPublic`. Credit IAM ⅃AWA⅃ LTD on the images.
 - Cadence: daily, or five days a week (Lawal, 2026-11-26). Parts 2 to 12 then take about two weeks.
 
@@ -23,19 +23,23 @@ Rules for every part:
 | 2 | The company brief | Five events, none found by a control; a finding is not evidence | Carousel: ledger, finding and evidence | brief §3, D-27, D-28 | Posted 2026-11-27 |
 | 3 | The gap analysis | "An approved hire is a plan, not a control" | Video (12 s) or carousel | gap analysis, D-32 | Posted 2026-11-28 (video) |
 | 4 | The charter | Who the security lead reports to (the CEO), and who they escalate past the CEO to (the investor-appointed director) | Governance structure figure | charter, D-37, D-40 | Posted 2026-11-30 |
-| 5 | The RACI | The questionnaire arrived through Sales, so Sales got a column; one accountable name per row | Real page 14 of the pack (evidence) | RACI, D-38, D-39 | Drafted |
-| 6 | The risk appetite | A $100,000 monthly limit allows $1.2 million a year; per event and per year instead. When a risk fits two rows, the lower appetite wins | Appetite scale figure | risk appetite, D-41 to D-44 | Drafted |
-| 7 | The framework choice | The scores put ISO 27001 first (41, 40, 39). The choice was NIST CSF 2.0 with CIS IG1, ISO later, and why the totals did not decide it | Score table with the two corrected rows marked | framework selection, D-45, D-46 | Drafted |
-| 8 | Cadence and KPIs | The board sees five measures, not twenty | Board report page | cadence, KPIs, D-47, D-48 | Drafted |
-| 9 | The AI use policy | What must never go into an AI tool, and how AI was used to build this pack | Policy page, or a do / do not card | AI use policy, D-49, NDPA s.37 | Drafted |
-| 10 | Primary texts over assumptions | Three assumptions the statutes overturned: the CBN framework (banks only), PCI DSS (service provider, not merchant), the Cybercrimes Act (report immediately) | Carousel: assumption, then the text | regulatory assessment, D-52, D-53, D-55 | Drafted |
-| 11 | The breach clocks | ngCERT immediately, the CBN within 24 hours (stricter reading, D-69), NDPC 72 hours, affected people on awareness, and the processor notice | Video: the 72-hour clock | doc 06, doc 09, D-61 to D-66 | Drafted |
-| 12 | Governance as code | The pack went through pull requests and automated review rounds like code. What the reviews caught. Lab 1 is published; lab 2 starts | Before and after of one fix | D-54 to D-68, PRs #35 to #37, #134 | Drafted |
+| 5 | The RACI | The questionnaire arrived through Sales, so Sales got a column; one accountable name per row | Real page 14 of the pack (evidence) | RACI, D-38, D-39 | Posted 2026-12-02 |
+| 6 | The risk appetite | $100,000 a month is $1.2 million a year; per event and per year instead; the lower appetite wins | Receipt, then the appetite figure | risk appetite, D-41 to D-44 | Posted 2026-12-03 |
+| 7 | The framework choice | An 18-point lead became 1 after fixing equal weights and a backwards cost row; NIST came third and was chosen | Scoreboard, then the tie-breaker | D-45, D-46 | Scheduled 2026-12-04 |
+| 8 | The AI use policy | A prompt is a disclosure; restricted data only into a model the company controls; how AI was used | Data classes, then the disclosure card | AI use policy, D-49 | Drafted, refactored 2026-12-03 (was part 9) |
+| 9 | The statute, not the summary | Summaries say 72 hours; section 21(1) says immediately; two more assumptions fell; six notices, four immediate | Errata slip, then sources | D-52, D-53, D-55, D-61 to D-69 | Drafted, refactored 2026-12-03 (old 10 and 11 merged) |
+| 10 | Governance as code | The reviewer found the CEO approving their own risk; a finding declined by citing the statute. Lab 1 done | The loop, then the review ledger | D-54 to D-68 | Drafted, refactored 2026-12-03 (was part 12) |
+| 11 | The residual scores | Lowering impact because a control exists is wrong (2, 6, 3 became 8, 10, 10); impact-5 risks cannot reach the appetite | Carousel: the marked exam script ("Marked up."), then the impact-5 floor | D-79, D-80, D-82, D-85 | Drafted, refactored 2026-12-03 (was part 14) |
+| 12 | The insurance cost test | Cuts $8,800 a year from the risk it was bought for and costs $20,000; kept for six risks together | One image: a policy schedule, "Not covered: its own cost." | `ale.md`, D-81, D-82 | Drafted 2026-12-03 |
+| 13 | The risk nobody listed | 17 risks and none about the checkout going down; R-18; the board paper's three decisions; lab 2 published | Carousel: a "closed" sign, the threat-source tally, then board paper page 1 | D-84 to D-88, the board paper | Drafted 2026-12-03 (old 17 and 18 merged) |
+| 14 | The HR file decides (lab 3) | One hand-made admin account the script could never remove; orphans are reported, not guessed | Lab 3 cover | D-93, D-94, D-100 | Drafted 2026-12-03 |
+| 15 | What a mover keeps | Privilege creep: the script removes the old role as well as adding the new | The mover run, cropped | D-93, f030230 | Drafted 2026-12-03 |
+| 16 | Disabled, not deleted | Leavers disabled, end of the last day, the safer column wins; joiners get no account before day one | The five-rules diagram | D-93 | Drafted 2026-12-03 |
+| 17 | The review that removed something | 2 of 38 removed, one a request-and-approve pair; two removal paths. Lab 3 milestone 1 published | The review loop diagram | D-99, D-100 | Drafted 2026-12-03 |
+| (18) | Optional: the patch release that broke the service account | Keycloak 26.8.2's Admin API audience check (401) | The 401, then the fix | D-96, D-97 | Optional, not drafted |
 
-After part 12 the log is live: lab 2 (risk register) posts follow the work as it happens.
+Earlier numbering (before 2026-12-03): parts 13 to 18 covered lab 2. The old open choices (merge 8 and
+9, merge 10 and 11, whether to name CodeRabbit) are settled: 10 and 11 merged, the KPI part skipped, and
+part 10 says "an automated code reviewer".
 
-Open choices for Lawal:
-
-- Merge parts 8 and 9, parts 10 and 11, or both, for a shorter run (11 parts with one merge, 10 with
-  both, instead of 12).
-- Whether part 12 names CodeRabbit, or says "an automated reviewer".
+Skipped on 2026-12-03 (Lawal: only relevant topics, short): old part 8 (cadence and KPIs), old part 13 (the scales) and old part 15 (the baseline gap). Merged: old 10 and 11 into 9, old 17 and 18 into 13. The skipped drafts stay in Git history.

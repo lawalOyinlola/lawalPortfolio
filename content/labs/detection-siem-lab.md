@@ -10,7 +10,7 @@ platform: "Self-hosted"
 target: "Wazuh SIEM stack"
 difficulty: "Medium"
 os: "Linux"
-categories: [detection, siem, blue-team]
+categories: [detection, homelab]
 tools: [Wazuh, Suricata, VirusTotal, "Emerging Threats rules", nmap, Hydra, jq]
 cves: []
 skills: [siem, intrusion-detection, file-integrity-monitoring, threat-intel, incident-response]
