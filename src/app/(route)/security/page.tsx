@@ -8,6 +8,7 @@ import {
 } from "@phosphor-icons/react/dist/ssr";
 import { BRAND } from "@/app/constants";
 import { getBlogPosts, getLabPosts, toPostSummaries } from "@/lib/content";
+import { withPopular } from "@/lib/devto";
 import ContactsRef from "@/components/ContactsRef";
 import LabIndex from "@/components/security/LabIndex";
 import ToolMarquee from "@/components/security/ToolMarquee";
@@ -115,7 +116,7 @@ const WRITING_LIMIT = 8;
 /** How many labs the index shows before handing off to /security/labs. */
 const LABS_LIMIT = 5;
 
-export default function SecurityPage() {
+export default async function SecurityPage() {
   const labs = getLabPosts();
   // Featured labs first, then the newest, cut to a few: the full set, its
   // series and the map live on /security/labs.
@@ -132,7 +133,10 @@ export default function SecurityPage() {
   // A security post under a week old leads as Latest, then featured security
   // posts (newest featured leading), then the newest of the rest to fill the
   // row; with none featured, the newest is Latest at any age.
-  const writing = toPostSummaries(securityPosts).slice(0, WRITING_LIMIT);
+  const writing = await withPopular(
+    toPostSummaries(securityPosts).slice(0, WRITING_LIMIT),
+    securityPosts,
+  );
 
   // Every tool the labs used, then every CVE they exploited, once each.
   const toolStrip = [
