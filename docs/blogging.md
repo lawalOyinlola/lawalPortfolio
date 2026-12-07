@@ -228,6 +228,7 @@ the old file in a follow-up commit.
 | `draft` | `true` keeps it off the live site and out of the sync. Still visible in `pnpm dev`. |
 | `featured` | Optional. `true` pins the post to the top of `/blog` and the Writing row on `/security`, with a Featured badge. Several featured posts lead newest first. A new post leads above them with a Latest badge for 7 days after its `date`, then drops back into date order. With none featured, the newest post keeps the Latest badge at any age. The pages revalidate hourly, so the switch happens without a deploy. Keep it to two or three: after the first week, every pinned post pushes new ones down. Site-only, never sent to dev.to. |
 | `devto_published` | Your publish switch for dev.to. `false` = draft over there, `true` = public. |
+| `devto_highlights` | Optional. Up to five dev.to comment ids to quote in the Discussion section under the post, in this order, for example `[3n9p3, 3nf79]`. The id is the last part of a comment's permalink (`dev.to/<user>/comment/<id>`). Each shows as a short plain-text excerpt with your first direct reply under it, linked to the original. Nothing a stranger writes appears on the site unless it is listed here. A listed comment that is later deleted on dev.to drops off at the next hourly refresh. Without highlights, a post with comments still shows the count and a link to the thread. Site-only, never sent to dev.to. |
 
 ### Labs only
 
@@ -252,6 +253,11 @@ the old file in a follow-up commit.
 - **Flags are blocked on purpose.** A literal `HTB{...}` or `FLAG{...}` fails
   the build. Redact it (`HTB{r3d4ct3d}`) and it passes.
 - **`pnpm sync:devto --dry-run` is always safe.** It only reads.
+- **Popular is earned, not set.** A post whose dev.to copy has 20 or more
+  comments plus reactions gets a Popular badge on `/blog` and `/security`
+  (`POPULAR_THRESHOLD` in `src/lib/devto.ts`). Counts refresh hourly, on the
+  server only. If dev.to cannot be reached, the badge and the Discussion
+  section are left out and the page still renders.
 
 ---
 
