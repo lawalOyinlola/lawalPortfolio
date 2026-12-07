@@ -17,9 +17,15 @@ import Prose from "@/components/content/Prose";
 import TableOfContents from "@/components/content/TableOfContents";
 import ArticleJsonLd from "@/components/content/ArticleJsonLd";
 import PostReactions from "@/components/content/PostReactions";
+import DevtoDiscussion from "@/components/content/DevtoDiscussion";
+import { getDevtoStats, getDiscussion } from "@/lib/devto";
 import TagPill from "@/components/content/TagPill";
 import ContactsRef from "@/components/ContactsRef";
 import { getTagColor } from "@/lib/tag-colors";
+
+// Hourly, so the comment count and the quoted threads from dev.to stay close
+// to the live discussion without a deploy. See lib/devto.
+export const revalidate = 3600;
 
 export async function generateStaticParams() {
   return getBlogPosts().map((post) => ({ slug: post.slug }));
@@ -98,9 +104,20 @@ export default async function BlogPostPage({
     cover,
     coverAlt,
     devto_url,
+    devto_id,
+    devto_highlights,
   } = post.frontmatter;
   const { html, headings } = await renderMarkdown(post.body);
   const related = getRelatedPosts(post);
+  // Both calls fail soft to "nothing to show", so dev.to being down never
+  // breaks the page. The stats call is shared with the blog index.
+  const [devtoStats, threads] = devto_id
+    ? await Promise.all([
+        getDevtoStats(),
+        getDiscussion(devto_id, devto_highlights),
+      ])
+    : [null, null];
+  const commentCount = (devto_id && devtoStats?.get(devto_id)?.comments) || 0;
   // The first tag's colour becomes the post's accent: links, list markers,
   // heading anchors and the active TOC entry all pick it up from here.
   const accentStyle = tags[0]
@@ -204,6 +221,14 @@ export default async function BlogPostPage({
               </a>
               .
             </p>
+          )}
+
+          {devto_url && (
+            <DevtoDiscussion
+              threads={threads ?? []}
+              commentCount={commentCount}
+              devtoUrl={devto_url}
+            />
           )}
         </div>
 
