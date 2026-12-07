@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { BRAND } from "@/app/constants";
 import { getBlogPosts, toPostSummaries } from "@/lib/content";
+import { withPopular } from "@/lib/devto";
 import { RssSimpleIcon } from "@phosphor-icons/react/dist/ssr";
 import BlogExplorer from "@/components/content/BlogExplorer";
 import BlogTypewriter from "@/components/content/BlogTypewriter";
@@ -47,9 +48,9 @@ export const metadata: Metadata = {
   },
 };
 
-export default function BlogPage() {
+export default async function BlogPage() {
   const allPosts = getBlogPosts();
-  const posts = toPostSummaries(allPosts);
+  const posts = await withPopular(toPostSummaries(allPosts), allPosts);
   // Looked up by slug rather than taken as posts[0]: a featured post is
   // pinned above newer ones once the newest is past its Latest window.
   const newest = posts.find((post) => post.slug === allPosts[0]?.slug);
