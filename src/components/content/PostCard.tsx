@@ -33,6 +33,19 @@ function PostBadge({
   );
 }
 
+/**
+ * Earned rather than chosen: the dev.to copy passed the engagement threshold
+ * (see `withPopular`). Outlined, so it never competes with Featured or Latest.
+ */
+function PopularBadge({ popular }: { popular: boolean }) {
+  if (!popular) return null;
+  return (
+    <span className="rounded-full border border-(--post-accent,var(--ring)) px-2 py-px font-semibold text-(--post-accent,var(--ring))">
+      Popular
+    </span>
+  );
+}
+
 export default function PostCard({
   post,
   index = 0,
@@ -94,6 +107,7 @@ export default function PostCard({
       <div className="flex flex-1 flex-col gap-2.5">
         <div className="flex items-center gap-3 text-[11px] uppercase tracking-widest text-muted-foreground">
           {!cover && <PostBadge badge={post.badge} />}
+          <PopularBadge popular={post.popular} />
           <time dateTime={dateISO}>{dateLabel}</time>
           <span aria-hidden>·</span>
           <span>{post.readingMinutes} min read</span>
@@ -173,6 +187,7 @@ export function PostTile({
       )}
       <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] uppercase tracking-widest text-muted-foreground">
         {!cover && <PostBadge badge={post.badge} />}
+        <PopularBadge popular={post.popular} />
         <time dateTime={dateISO}>{dateLabel}</time>
         <span aria-hidden>·</span>
         <span>{post.readingMinutes} min read</span>

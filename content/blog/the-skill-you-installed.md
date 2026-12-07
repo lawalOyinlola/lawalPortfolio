@@ -11,6 +11,7 @@ featured: true
 devto_id: 4837402
 devto_url: https://dev.to/lawaloyinlola/your-coding-agent-runs-as-you-so-does-everything-you-install-into-it-4ii3
 devto_published: true
+devto_highlights: [3hh35]
 ---
 
 Your coding agent runs as you. Not as a service account with a carefully scoped role, not in a sandbox somebody signed off on. As you, with your filesystem, your credentials, your repository and your ability to push code.

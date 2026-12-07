@@ -11,6 +11,7 @@ featured: true
 devto_id: 4651595
 devto_url: https://dev.to/lawaloyinlola/what-my-waf-actually-blocked-and-what-my-app-already-stops-on-its-own-2ij2
 devto_published: true
+devto_highlights: [3f0g1]
 ---
 
 A request arrives at your server for `/api/vehicles/1' OR '1'='1`. Before a single line of your application code runs, something in front of it reads that string, recognises the shape of a SQL injection attempt, and answers 403.

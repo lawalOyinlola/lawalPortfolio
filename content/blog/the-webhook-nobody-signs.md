@@ -9,6 +9,7 @@ draft: false
 devto_id: 5158864
 devto_url: https://dev.to/lawaloyinlola/the-webhook-nobody-signs-1bpp
 devto_published: true
+devto_highlights: [3n9p3, 3nf79, 3nbcf]
 ---
 
 Here is a request that a lot of production apps will answer with a cheerful 200:

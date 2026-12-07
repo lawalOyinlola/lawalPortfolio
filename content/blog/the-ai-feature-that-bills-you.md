@@ -9,6 +9,7 @@ draft: false
 devto_id: 4968688
 devto_url: https://dev.to/lawaloyinlola/the-ai-endpoint-that-charges-you-money-when-somebody-abuses-it-43j0
 devto_published: true
+devto_highlights: [3jpfe]
 ---
 
 Every other part of your product costs you capacity when someone abuses it. Servers work harder, response times climb, and if it gets bad enough you add machines. Unpleasant, recoverable, and broadly proportional to how much traffic you are getting.
