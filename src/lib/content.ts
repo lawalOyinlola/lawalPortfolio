@@ -87,6 +87,16 @@ export const blogFrontmatterSchema = baseFrontmatter
      * sends this.
      */
     featured: z.boolean().default(false),
+    /**
+     * dev.to comment ids (the `id_code` at the end of a comment's permalink)
+     * to quote under the post, in this order, each with the author's reply.
+     * Hand-picked on purpose: nothing a stranger writes reaches the page
+     * unless it is listed here. Site-only, like `featured`.
+     */
+    devto_highlights: z
+      .array(z.string().regex(/^[a-z0-9]{1,16}$/, "a dev.to comment id_code"))
+      .max(5)
+      .default([]),
   })
   .superRefine(requireCoverAlt);
 
@@ -331,6 +341,8 @@ export type PostSummary = {
   cover: string | null;
   /** See `toPostSummaries` for which posts carry one. */
   badge: "Featured" | "Latest" | null;
+  /** Engagement on the dev.to copy passed the threshold; see `withPopular` in lib/devto. */
+  popular: boolean;
   /**
    * Held above the rest in newest-first order: marked `featured: true`, or the
    * Latest post while it is within `LATEST_WINDOW_MS`.
@@ -353,6 +365,7 @@ function toPostSummary(post: BlogPost): PostSummary {
     tags: post.frontmatter.tags,
     cover: post.frontmatter.cover ?? null,
     badge: null,
+    popular: false,
     pinned: false,
   };
 }
