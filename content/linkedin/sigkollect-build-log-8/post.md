@@ -57,6 +57,10 @@ The same terminal style, headed "Disclosure". The headline reads "How AI was use
 
 ## Notes
 
+- Review note 2026-12-08 (CodeRabbit): the grep in the close is a starting point, not a full scan. It
+  misses names such as TOKEN, private key files and credentials under other names, and it says
+  nothing about what else the agent can reach. The copy block stays as posted; a follow-up or a
+  comment can say this.
 - Revised 2026-12-05 (Lawal: the post never spoke to the reader): the second paragraph now tells the reader directly what not to share with an AI tool, and the close tells them what the check shows. Incident details dropped from the restricted list to fit the length; the policy still lists them.
 - Rewritten 2026-12-04 (Lawal: educational, and tied to SigKollect, in one post if it fits). The opener is a real event from lab 3 on 2026-12-04: Lawal put the break-glass password in `labs_infra/lab3-iam/.env`; the agent counted the line with `grep -c` and printed it redacted, advised a password manager, and Lawal moved it to Bitwarden (D-108). The post says only what happened; it does not claim the password was rotated. The grep check prints file names only (`-l`). The first comment links the blog post on what a coding agent can reach, whose section on where agents run says the same thing about credentials in reach.
 - Refactored 2026-12-03 for LinkedIn mode (conversational-writing): one finding, the finding in the first 210 characters, under 1,300 characters, no repeated set-up line, humanizer pass. Lawal asked for shorter posts on relevant findings only. Series renumbered: old parts 8 (KPIs) and 13 (scales) skipped, old 10 and 11 merged. The claims table keeps rows for lines that were cut, as the record.
@@ -75,7 +79,7 @@ The same terminal style, headed "Disclosure". The headline reads "How AI was use
 ## Related
 
 - Earlier: [Part 7, the framework choice](../sigkollect-build-log-7/post.md)
-- Next: Part 9, the statute, not the summary (link added when it is posted)
+- Next: [Part 9, the statute, not the summary](https://lnkd.in/p/ezX6jez8)
 
 ## Claims
 
