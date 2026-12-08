@@ -9,7 +9,7 @@ status: draft
 
 # LinkedIn: SigKollect build log, part 17
 
-Post with one image: `review-loop.png` (2400×1350, 16:9): the lab's review-loop diagram: prepare, decide, check, then the two removal paths. Post after the lab 3 page is live. Next in the series: milestone 2 (privileged access), when it is ready.
+Post with one image: `review-loop.png` (2400×1350, 16:9): the lab's review-loop diagram: prepare, decide, check, then the two removal paths. Post after the lab 3 page is live. Next in the series: part 18, the 10-minute limit that did nothing (milestone 2).
 
 ## Copy this
 
@@ -23,6 +23,8 @@ The two removals took different paths. The team lead is in the HR file, so HR re
 Lab 3's first milestone, identity lifecycle for this fictional payments company, is published.
 
 If your last review approved every line, count how many keeps carry a written reason. That number is what the review actually checked.
+
+Next: the 10-minute limit that did nothing.
 
 #CyberSecurity #IAM #IdentityGovernance #AccessReview #SigKollectBuildLog
 ```
@@ -47,7 +49,7 @@ The case study, with the scripts and the review sheets: https://github.com/lawal
 ## Related
 
 - Earlier: [Part 16](../sigkollect-build-log-16/post.md)
-- Next: milestone 2 (privileged access), when it is ready (link added when it is posted)
+- Next: [Part 18](../sigkollect-build-log-18/post.md)
 
 ## Claims
 
