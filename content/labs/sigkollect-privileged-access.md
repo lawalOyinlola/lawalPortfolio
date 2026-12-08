@@ -14,7 +14,7 @@ skills: [privileged-access, just-in-time-access, break-glass, mfa, session-manag
 status: own-lab
 series: "The SigKollect programme · GRC and IAM"
 order: 3
-draft: true
+draft: false
 cover: /images/labs/sigkollect-privileged-access/coverimage.png
 coverAlt: "Two screenshots from the lab, framed on a deep indigo background and outlined in brass. On top, Keycloak's admin console for the SigKollect realm, signed in as Grace Etim under an approved elevation: the menu shows only Users, Groups and Events. Over its lower right corner, the log of the scheduled expiry job on 7 December 2026: runs at 09:07, 09:22 and 09:37 clear nothing, then the line REMOVED adm.grace.etim: manage-users, view-events, view-users (no approval in force), and the 09:52 run reports 1 admin account cleared."
 ---
