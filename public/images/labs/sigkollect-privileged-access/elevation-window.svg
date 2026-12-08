@@ -50,6 +50,6 @@
 <text x="1219" y="648" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="21" font-weight="700" fill="#ffffff" text-anchor="middle">09:52 job: REMOVED</text>
 <text x="1219" y="682" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#ffffff" text-anchor="middle">no approval in force:</text>
 <text x="1219" y="708" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#ffffff" text-anchor="middle">3 roles taken away</text>
-<text class="dg-t-body-strong" x="80" y="800" font-family="Helvetica, Arial, sans-serif" font-size="23" fill="#333333">The job runs every 15 minutes, so access can outlast a window by up to 15 minutes.</text>
-<text class="dg-t-body-strong" x="80" y="836" font-family="Helvetica, Arial, sans-serif" font-size="23" fill="#333333">The longest possible elevation is the 4-hour limit plus 15 minutes. Nobody ran anything after 09:30.</text>
+<text class="dg-t-body-strong" x="80" y="800" font-family="Helvetica, Arial, sans-serif" font-size="23" fill="#333333">The job runs every 15 minutes, so a role can outlast a window by up to 15 minutes, or longer if a run is missed.</text>
+<text class="dg-t-body-strong" x="80" y="836" font-family="Helvetica, Arial, sans-serif" font-size="23" fill="#333333">While the job runs, the longest elevation is the 4-hour limit plus 15 minutes. Nobody ran anything after 09:30.</text>
 </svg>
