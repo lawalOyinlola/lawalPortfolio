@@ -83,11 +83,14 @@ flowchart LR
 The labs come in series. The home labs are a hub-and-spoke set built on one machine: a shared
 foundation stands the environment up once, and each track reuses it. The AppSec labs work on a
 web app instead, starting with the CI/CD pipeline that checks what goes into it and moving on to
-defending it at runtime. A cloud series on Azure is planned after both.
+defending it at runtime. The SigKollect programme runs one fictional payments company as a
+security programme: governance and a risk register, then identity and access. A cloud series on
+Azure is planned.
 
-Six labs are published: Foundation, Pentest, Detection & SIEM, Phishing Bridge, CI/CD pipeline
-and WAF. The AI assistant, AI-augmented SOC and Azure labs are planned; on the site's lab map
-they read as "planned" until a lab is published under their slug.
+Ten labs are published: Foundation, Pentest, Detection & SIEM, Phishing Bridge, CI/CD pipeline,
+WAF, and four SigKollect labs (governance, risk register, joiners, movers and leavers, and
+privileged access). The AI assistant, AI-augmented SOC and Azure labs are planned; on the site's
+lab map they read as "planned" until a lab is published under their slug.
 
 ```mermaid
 flowchart TD
@@ -100,6 +103,11 @@ flowchart TD
     F --> D["Detection & SIEM<br/>(defensive)"]
     D --> Ph["Phishing bridge<br/>(purple)"]
     D --> AI["AI-augmented SOC<br/>(defensive, planned)"]
+  end
+  subgraph SigKollect
+    G["Governance"] --> R["Risk register"]
+    R --> J["Joiners, movers<br/>and leavers"]
+    J --> PA["Privileged access"]
   end
 ```
 
