@@ -36,10 +36,14 @@ Rules for every part:
 | 15 | What a mover keeps | Privilege creep: the script removes the old role as well as adding the new | The mover run, cropped | D-93, f030230 | Drafted 2026-12-03 |
 | 16 | Disabled, not deleted | Leavers disabled, end of the last day, the safer column wins; joiners get no account before day one | The five-rules diagram | D-93 | Drafted 2026-12-03 |
 | 17 | The review that removed something | 2 of 38 removed, one a request-and-approve pair; two removal paths. Lab 3 milestone 1 published | The review loop diagram | D-99, D-100 | Drafted 2026-12-03 |
-| (18) | Optional: the patch release that broke the service account | Keycloak 26.8.2's Admin API audience check (401) | The 401, then the fix | D-96, D-97 | Optional, not drafted |
+| 18 | The 10-minute limit that did nothing (lab 3 milestone 2) | Saved, shown, and undone by the 30-minute SSO session; the step-up fix; 13 idle minutes to the password page | The lab's console sign-in diagram | D-112 to D-114 | Drafted 2026-12-08 |
+| 19 | The built-in client that skipped MFA | admin-cli took a password and returned a token around MFA and the passkey; one switch, unauthorized_client | Terminal screenshot of the refusal (to take) | D-121 | Drafted 2026-12-08 |
+| 20 | Same role, different access | Hauwa and Shadrach share a role; the attribute rule refuses the contractor; the default permission allowed everything. Lab 3 done | Evaluate screenshots: permit, then deny | D-116 | Drafted 2026-12-08 |
 
 Earlier numbering (before 2026-12-03): parts 13 to 18 covered lab 2. The old open choices (merge 8 and
 9, merge 10 and 11, whether to name CodeRabbit) are settled: 10 and 11 merged, the KPI part skipped, and
 part 10 says "an automated code reviewer".
 
 Skipped on 2026-12-03 (Lawal: only relevant topics, short): old part 8 (cadence and KPIs), old part 13 (the scales) and old part 15 (the baseline gap). Merged: old 10 and 11 into 9, old 17 and 18 into 13. The skipped drafts stay in Git history.
+
+Dropped on 2026-12-08: the optional Keycloak 401 part (narrow and version-specific; parts 18 to 20 carry milestone 2).
