@@ -71,8 +71,8 @@ product that does it for you.
 | 2 | Break-glass and admin accounts | One sealed server admin; `adm.` accounts for the two IT admins, with no rights and MFA from the first sign-in |
 | 3 | Just-in-time elevation | Approvals in a file, a grant script, and a job that removes expired rights every 15 minutes |
 | 4 | MFA and session limits | An authenticator for every account, and an 8-hour ceiling on a sign-in |
-| 5 | The admin console step-up | Password and passkey, asked again after 10 minutes |
-| 6 | The attribute rule | Contractors get no customer data, decided by Keycloak |
+| 5 | The admin console step-up | Password and passkey, asked again after 10 minutes, and no password-only way round it |
+| 6 | The attribute rule | A decision that gives contractors no customer data, made by Keycloak |
 
 You need the set-up from milestone 1: Keycloak 26.8.2 in Docker, Python 3, and the `jml.py`
 script. The new scripts again use the standard library only.
@@ -183,8 +183,7 @@ console, which had refused her before the grant, showed only Users, Groups and E
 The test that mattered was EL-3. I approved a 10-minute window, granted it, and ran nothing else.
 The job at 09:37 left her roles alone, because the approval was in force, and the job at 09:52
 removed them. It also worked on real work: later that day an approval ended while I was still
-changing settings as Uche, and the console refused him mid-task until a new one was written. That is
-annoying, and it is the control doing its job.
+changing settings as Uche, and the console refused him mid-task until a new one was written.
 
 Two findings came out of using it. One approval was used for a task it did not name: I declared a
 new user attribute under an elevation the CTO had approved for the passkey step. The window was
@@ -238,16 +237,9 @@ for 600 seconds. The console asks for level 2 by default. Its sign-in log showed
 ten minutes, some two seconds apart, with no form shown. After the console sat idle for 13 minutes,
 well inside the realm's 30, a reload went to the password page.
 
-One setting here protects the rest. A page asks for its level in the address, and Keycloak's guide
-warns that anyone can edit that address to ask for less. A minimum level set on the client makes
-the server refuse any sign-in that stops below level 2, whatever the address says.
-
-A code review then found a way around all of it. Keycloak's built-in `admin-cli` client still
-accepted a username and password directly, through a flow that asks for a code only from people who
-have set one up. Anyone who had not enrolled could get a token with a password alone, and an
-elevated admin could get an Admin API token without the passkey or the 10-minute check. Nothing in
-the lab used that client, so I switched its password sign-in off. The same request now gets
-`unauthorized_client`, "Client not allowed for direct access grants".
+A page asks for its level in the address, and Keycloak's guide warns that anyone can edit that
+address to ask for less. So the client also sets a minimum level, and the server refuses any
+sign-in that stops below level 2, whatever the address says.
 
 Last, the code became a passkey. A six-digit code works on any page you type it into, including a
 copy of the real one that passes it on. A passkey is made for one site and will not sign in to any
@@ -255,6 +247,14 @@ other. I swapped the code for a passkey at level 2 of the console's flow, and Uc
 sign-in asked him to register one. macOS saved it in Apple Passwords rather than Bitwarden, and I
 kept it there: his password is in Bitwarden, so the two factors sit in two stores. Had both gone in
 one vault, whoever opened it would have both.
+
+A code review then found a way around all of this. Keycloak's built-in `admin-cli` client still
+accepted a username and password directly, through a flow that asks for a code only from people who
+have set one up. Anyone who had not enrolled could get a token with a password alone, and an
+elevated admin could get an Admin API token without the passkey or the 10-minute check. Nothing in
+the lab used that client, so I switched its password sign-in off, and the same request now gets
+`unauthorized_client`, "Client not allowed for direct access grants". A client nobody uses is still
+a way in until it is switched off.
 
 **Checkpoint:** set an idle limit on your admin application, leave it for longer than the limit and
 less than the realm's idle time, and click. If you are still in, your realm session is signing you
@@ -316,9 +316,8 @@ back to unanimous and evaluate both again: the contractor is denied and the empl
 - Approvals are rows in a CSV file. The script checks who is named as approver, but nothing proves
   the CTO wrote the row. A real system takes approvals from an identity-checked workflow.
 - The expiry job runs on a laptop. While the Mac sleeps it does not run, so an elevation can outlast
-  its window by more than 15 minutes. The realm admin secret it uses sits in that laptop's Keychain,
-  readable by anything that runs as my user; a real set-up gives the job an identity that can only
-  remove.
+  its window by more than 15 minutes, and its stored secret is limited only by the script (step 3);
+  a real set-up gives the job an identity that can only remove.
 - Whether an access token issued before the job removes a role keeps working until it expires (5
   minutes here) was not tested, and neither was session revocation for disabled accounts.
 - Only Uche has registered a passkey. The WebAuthn policy is Keycloak's default, so user
