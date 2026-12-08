@@ -175,6 +175,15 @@ export const LAB_NODES: LabNode[] = [
     kind: "track",
     track: "IAM",
   },
+  {
+    id: "pam",
+    label: "Privileged Access",
+    kicker: "Admin rights with an end time",
+    slug: "sigkollect-privileged-access",
+    env: "iam",
+    kind: "track",
+    track: "IAM",
+  },
 ];
 
 export const LAB_EDGES: LabEdge[] = [
@@ -188,6 +197,7 @@ export const LAB_EDGES: LabEdge[] = [
   { from: "cloud-foundation", to: "rag" },
   { from: "governance", to: "risk" },
   { from: "risk", to: "iam" },
+  { from: "iam", to: "pam" },
 ];
 
 /**

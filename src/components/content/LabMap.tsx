@@ -32,9 +32,10 @@ const POS: Record<string, { x: number; y: number }> = {
   aisoc: { x: 452, y: 588 },
   "cloud-foundation": { x: 718, y: 286 },
   rag: { x: 718, y: 440 },
-  governance: { x: 100, y: 820 },
-  risk: { x: 392, y: 820 },
-  iam: { x: 684, y: 820 },
+  governance: { x: 46, y: 820 },
+  risk: { x: 278, y: 820 },
+  iam: { x: 510, y: 820 },
+  pam: { x: 742, y: 820 },
 };
 
 // AppSec runs across the top so the map reads in the same order as the labs
