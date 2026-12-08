@@ -94,10 +94,12 @@ const ROLES = {
 const KEEP = {
   t: ["#ffffff", "#d7e0ec", "#b9c7da", "#ece2cc", "#e2d6bb", "#f3d6d6", "#9fb0c6", "#c99a2e",
     "#f1ebdd", "#d6cdb8", "#f6dcd8", "#1a2620",
-    "#2b2620", "#a3302a"], // joiners/movers/leavers lab: ink and stamp on manila cards
+    "#2b2620", "#a3302a", // joiners/movers/leavers lab: ink and stamp on manila cards
+    "#232046", "#f3e6c4"], // privileged access lab: indigo and cream on key tags
   f: ["#1a3c5e", "#2e7d46", "#5a4a2a", "#c99a2e", "#b23b3b", "none", "url(#hatch)",
     "#1d2b24", "#3d5a4a", "#6f8a78", "#b9c8b9", "#e3e9dc", "#b3362c",
-    "#e9d9a8", "#2f6b6a", "#2b2620"], // joiners/movers/leavers lab: manila cards, teal tabs
+    "#e9d9a8", "#2f6b6a", "#2b2620", // joiners/movers/leavers lab: manila cards, teal tabs
+    "#232046", "#f3d6d6"], // privileged access lab: indigo tags, the hatch over an overrun
   s: ["#c99a2e", "#3b5a7a", "none", "#b89a55", "#a3302a"],
   m: ["#b23b3b", "#c99a2e", "#b3362c"],
 };
