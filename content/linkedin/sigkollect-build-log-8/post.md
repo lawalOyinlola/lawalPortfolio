@@ -4,7 +4,9 @@ platform: linkedin
 series: SigKollect build log
 part: 8
 companion_to: none
-status: draft
+status: posted
+posted_url: https://lnkd.in/p/eZeyCWak
+posted_date: 2026-12-07
 ---
 
 # LinkedIn: SigKollect build log, part 8
@@ -16,17 +18,27 @@ Document title (LinkedIn asks for one when you upload `carousel.pdf`, 58 charact
 ## Copy this
 
 ```text
-A prompt is a disclosure. Whatever someone pastes into an AI tool has been sent to the company that runs it, and that sentence wrote most of SigKollect's AI use policy.
+This week I saved the break-glass password for my lab's identity server in a .env file, inside the folder my AI coding agent works in. Whatever that agent reads there is sent to the company that runs its model.
 
-So restricted data, meaning card data, Nigerian identity numbers, bank details and incident details, goes only into a model the fictional payments company controls itself. Passwords, API keys and other secrets go into no AI tool at all, and one pasted by mistake is rotated and reported within an hour. Text from outside, such as an email or a customer's file, is treated as data and never as instructions, because that is where prompt injection hides.
+The agent checked the file without printing the value and told me to move it, so the password now lives in a password manager. If you work with AI tools, hold them to the same rule: don't paste a password, a key or a customer's details into a chat, and keep them out of any folder an agent can read.
 
-The policy also says a person owns every AI output, so the second image shows how AI was used on this programme: what the agent drafted, what it reviewed, and what I decided.
+SigKollect's AI use policy starts from that idea: a prompt is a disclosure. So the fictional payments company sorts data by where it may go. Card data, identity numbers and bank details go only into a model it controls itself. Passwords, API keys and other secrets go into no AI tool at all, and one pasted by mistake is rotated and reported within an hour.
 
-List the AI tools your team actually uses and the accounts they sign in with. A tool used through a personal account sits outside every control the company has.
+The second image shows how AI was used on this programme and what I decided.
+
+Before your next session, run grep -rlE "PASSWORD|SECRET|API_KEY" . in the folder your agent works in. It prints file names, not values. Every file it lists is one your agent can read.
 
 Next: the 72 hours everyone quotes, and what the statute says.
 
 #CyberSecurity #GRC #AIGovernance #AISecurity #SigKollectBuildLog
+```
+
+## First comment (links)
+
+Post straight after the post goes live. The blog post was live on 2026-12-04.
+
+```text
+I wrote about what a coding agent can reach, and how to list it, in this post: https://lawaloyinlola.com/blog/the-skill-you-installed
 ```
 
 ## Page descriptions (the record; alt text for the image fallback)
@@ -45,6 +57,8 @@ The same terminal style, headed "Disclosure". The headline reads "How AI was use
 
 ## Notes
 
+- Revised 2026-12-05 (Lawal: the post never spoke to the reader): the second paragraph now tells the reader directly what not to share with an AI tool, and the close tells them what the check shows. Incident details dropped from the restricted list to fit the length; the policy still lists them.
+- Rewritten 2026-12-04 (Lawal: educational, and tied to SigKollect, in one post if it fits). The opener is a real event from lab 3 on 2026-12-04: Lawal put the break-glass password in `labs_infra/lab3-iam/.env`; the agent counted the line with `grep -c` and printed it redacted, advised a password manager, and Lawal moved it to Bitwarden (D-108). The post says only what happened; it does not claim the password was rotated. The grep check prints file names only (`-l`). The first comment links the blog post on what a coding agent can reach, whose section on where agents run says the same thing about credentials in reach.
 - Refactored 2026-12-03 for LinkedIn mode (conversational-writing): one finding, the finding in the first 210 characters, under 1,300 characters, no repeated set-up line, humanizer pass. Lawal asked for shorter posts on relevant findings only. Series renumbered: old parts 8 (KPIs) and 13 (scales) skipped, old 10 and 11 merged. The claims table keeps rows for lines that were cut, as the record.
 - Drafted 2026-11-26 with parts 7 and 8, with the conversational-writing skill loaded.
 - The disclosure paragraph is the honesty commitment from the series plan. Lawal may want to name
