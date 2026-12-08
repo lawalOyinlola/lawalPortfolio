@@ -4,8 +4,9 @@ platform: linkedin
 series: SigKollect build log
 part: 7
 companion_to: none
-status: scheduled
-scheduled_date: 2026-12-04
+status: posted
+posted_url: https://lnkd.in/p/dpruUrG3
+posted_date: 2026-12-04
 ---
 
 # LinkedIn: SigKollect build log, part 7
@@ -61,7 +62,7 @@ The same scoreboard style, headed "Decision". The headline reads "The totals did
 ## Related
 
 - Earlier: [Part 6, the risk appetite](../sigkollect-build-log-6/post.md)
-- Next: Part 8, the AI use policy (link added when it is posted)
+- Next: [Part 8, the AI use policy](https://lnkd.in/p/eZeyCWak)
 
 ## Claims
 
@@ -75,4 +76,4 @@ The same scoreboard style, headed "Decision". The headline reads "The totals did
 | NIST CSF 2.0 primary, CIS IG1 baseline, ISO later | framework selection, decision table |
 | "Certify paperwork" | framework selection, "Rejected": "Today SigKollect would only certify paperwork" |
 | A security team and a certificate demand would change the answer | framework selection, "Revisit when" |
-| Part 8 teaser: 14 measures, board sees 5 | `labs_infra/lab1-governance/final/07-governance-kpis.md`, "What the board sees" |
+| Part 8 teaser: the sentence that wrote the AI use policy | AI use policy, D-49 (part 8 as posted 2026-12-07) |

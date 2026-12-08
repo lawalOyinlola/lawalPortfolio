@@ -62,7 +62,7 @@ A dark card headed "Seven categories. One scale." It shows the figure from the S
 ## Related
 
 - Earlier: [Part 5, the RACI](../sigkollect-build-log-5/post.md)
-- Next: Part 7, the framework choice (link added when it is posted)
+- Next: [Part 7, the framework choice](https://lnkd.in/p/dpruUrG3)
 
 ## Claims
 

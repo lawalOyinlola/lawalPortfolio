@@ -338,9 +338,10 @@ Milestone 2 takes most of this list.
 
 ## Lab status
 
-This is lab 3, milestone 1, of the SigKollect programme. Milestone 2 adds the conflict check for the
-four role pairs, privileged access with named admin accounts, break-glass and time-limited
-elevation, temporary grants that expire on their own, and MFA and session policies.
+This is lab 3, milestone 1, of the SigKollect programme.
+[Milestone 2](/security/labs/sigkollect-privileged-access) adds the conflict check for the role
+pairs, a break-glass account, admin accounts with no standing rights, elevation that ends on its
+own, MFA and session limits, and an attribute rule for customer data.
 
 ## Where this sits
 

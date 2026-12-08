@@ -37,6 +37,7 @@ as one piece and looks different from its neighbours on the index.
 | `security-governance-from-nothing` (lab) | the pack cover with the RACI page laid over its corner, on deep green with cream outlines | the pack palette (dark green, cream, brick red), themed |
 | `sigkollect-risk-register` (lab) | board paper page 1 with the residual heat map laid over its right side, on brick brown with cream outlines | the register's own built heat maps (cream ground, green to red levels, dark chips), not themed; the impact-5 and threat-source figures copy that style |
 | `sigkollect-joiners-movers-leavers` (lab) | the 2 December `jml.py --apply` output (prompt line cropped out) with the next day's admin events below it, on deep teal with cream outlines | personnel file: manila cards with teal tabs, mono field labels, a red stamp; themed |
+| `sigkollect-privileged-access` (lab) | Grace's elevated admin console (Users, Groups, Events only) with the expiry job's log, showing the unattended REMOVED line, over its lower right corner, on deep indigo with brass outlines | key tags: indigo and brass tags, a red tag for a removal, mono times; themed |
 
 Add a row when a post gets its imagery.
 

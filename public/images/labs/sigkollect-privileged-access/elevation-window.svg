@@ -1,0 +1,55 @@
+<svg class="dg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs><pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="12" fill="#f3d6d6"/></pattern></defs>
+<text class="dg-t-ink" x="80" y="90" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#1a3c5e">EL-3: a ten-minute window, and nobody watching</text>
+<text class="dg-t-body" x="80" y="135" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#555555">7 December 2026, UTC. The CTO approved Grace Etim's users profile from 09:30 to 09:40.</text>
+<line x1="583" y1="330" x2="583" y2="520" stroke="#c99a2e" stroke-width="3"/>
+<rect x="403" y="200" width="360" height="130" rx="10" fill="#c99a2e"/>
+<text x="583" y="240" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="24" font-weight="700" fill="#232046" text-anchor="middle">09:30 GRANTED</text>
+<text x="583" y="276" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#232046" text-anchor="middle">manage-users, view-users,</text>
+<text x="583" y="304" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#232046" text-anchor="middle">view-events, by elevate.py</text>
+<rect x="583" y="430" width="289" height="56" rx="6" fill="#232046"/>
+<text x="727" y="466" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#f3e6c4" text-anchor="middle">approved window</text>
+<rect class="dg-s-red" x="872" y="430" width="347" height="56" rx="6" fill="url(#hatch)" stroke="#b23b3b" stroke-width="2" stroke-dasharray="8 6"/>
+<text class="dg-t-red" x="1045" y="417" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#b23b3b" text-anchor="middle">still elevated for 12 minutes</text>
+<line class="dg-s-ink" x1="150" y1="520" x2="1450" y2="520" stroke="#1a3c5e" stroke-width="3"/>
+<line class="dg-s-ink" x1="150" y1="512" x2="150" y2="528" stroke="#1a3c5e" stroke-width="2"/>
+<text class="dg-t-body" x="150" y="556" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" fill="#555555" text-anchor="middle">09:15</text>
+<line class="dg-s-ink" x1="294" y1="512" x2="294" y2="528" stroke="#1a3c5e" stroke-width="2"/>
+<text class="dg-t-body" x="294" y="556" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" fill="#555555" text-anchor="middle">09:20</text>
+<line class="dg-s-ink" x1="439" y1="512" x2="439" y2="528" stroke="#1a3c5e" stroke-width="2"/>
+<text class="dg-t-body" x="439" y="556" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" fill="#555555" text-anchor="middle">09:25</text>
+<line class="dg-s-ink" x1="583" y1="512" x2="583" y2="528" stroke="#1a3c5e" stroke-width="2"/>
+<text class="dg-t-body" x="583" y="556" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" fill="#555555" text-anchor="middle">09:30</text>
+<line class="dg-s-ink" x1="728" y1="512" x2="728" y2="528" stroke="#1a3c5e" stroke-width="2"/>
+<text class="dg-t-body" x="728" y="556" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" fill="#555555" text-anchor="middle">09:35</text>
+<line class="dg-s-ink" x1="872" y1="512" x2="872" y2="528" stroke="#1a3c5e" stroke-width="2"/>
+<text class="dg-t-body" x="872" y="556" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" fill="#555555" text-anchor="middle">09:40</text>
+<line class="dg-s-ink" x1="1017" y1="512" x2="1017" y2="528" stroke="#1a3c5e" stroke-width="2"/>
+<text class="dg-t-body" x="1017" y="556" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" fill="#555555" text-anchor="middle">09:45</text>
+<line class="dg-s-ink" x1="1161" y1="512" x2="1161" y2="528" stroke="#1a3c5e" stroke-width="2"/>
+<text class="dg-t-body" x="1161" y="556" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" fill="#555555" text-anchor="middle">09:50</text>
+<line class="dg-s-ink" x1="1306" y1="512" x2="1306" y2="528" stroke="#1a3c5e" stroke-width="2"/>
+<text class="dg-t-body" x="1306" y="556" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" fill="#555555" text-anchor="middle">09:55</text>
+<line class="dg-s-ink" x1="1450" y1="512" x2="1450" y2="528" stroke="#1a3c5e" stroke-width="2"/>
+<text class="dg-t-body" x="1450" y="556" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" fill="#555555" text-anchor="middle">10:00</text>
+<line class="dg-s-ink" x1="352" y1="528" x2="352" y2="610" stroke="#1a3c5e" stroke-width="2" stroke-dasharray="4 4"/>
+<circle cx="352" cy="520" r="9" fill="#232046"/>
+<rect x="192" y="610" width="320" height="120" rx="10" fill="#232046"/>
+<text x="352" y="648" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="21" font-weight="700" fill="#f3e6c4" text-anchor="middle">09:22 job</text>
+<text x="352" y="682" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#f3e6c4" text-anchor="middle">nothing held, nothing</text>
+<text x="352" y="708" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#f3e6c4" text-anchor="middle">to clear (before grant)</text>
+<line class="dg-s-ink" x1="786" y1="528" x2="786" y2="610" stroke="#1a3c5e" stroke-width="2" stroke-dasharray="4 4"/>
+<circle cx="786" cy="520" r="9" fill="#232046"/>
+<rect x="626" y="610" width="320" height="120" rx="10" fill="#232046"/>
+<text x="786" y="648" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="21" font-weight="700" fill="#f3e6c4" text-anchor="middle">09:37 job</text>
+<text x="786" y="682" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#f3e6c4" text-anchor="middle">approval in force:</text>
+<text x="786" y="708" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#f3e6c4" text-anchor="middle">roles kept</text>
+<line class="dg-s-ink" x1="1219" y1="528" x2="1219" y2="610" stroke="#1a3c5e" stroke-width="2" stroke-dasharray="4 4"/>
+<circle cx="1219" cy="520" r="9" fill="#b23b3b"/>
+<rect x="1059" y="610" width="320" height="120" rx="10" fill="#b23b3b"/>
+<text x="1219" y="648" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="21" font-weight="700" fill="#ffffff" text-anchor="middle">09:52 job: REMOVED</text>
+<text x="1219" y="682" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#ffffff" text-anchor="middle">no approval in force:</text>
+<text x="1219" y="708" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#ffffff" text-anchor="middle">3 roles taken away</text>
+<text class="dg-t-body-strong" x="80" y="800" font-family="Helvetica, Arial, sans-serif" font-size="23" fill="#333333">The job runs every 15 minutes, so a role can outlast a window by up to 15 minutes, or longer if a run is missed.</text>
+<text class="dg-t-body-strong" x="80" y="836" font-family="Helvetica, Arial, sans-serif" font-size="23" fill="#333333">While the job runs, the longest elevation is the 4-hour limit plus 15 minutes. Nobody ran anything after 09:30.</text>
+</svg>
