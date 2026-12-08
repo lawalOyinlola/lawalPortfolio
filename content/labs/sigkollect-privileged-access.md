@@ -169,7 +169,9 @@ admin power.
 
 So the job signs in as the elevation client, which holds realm admin, with its secret read from the
 macOS Keychain. Only `expire` may read it from there. `grant` refuses the Keychain and always asks
-for the secret from Bitwarden, so a job that runs alone can take power away but never hand it out.
+for the secret from Bitwarden. That rule lives in my script, not in Keycloak: the secret holds realm
+admin, and anything running as my macOS user can read the Keychain item and use it directly. It keeps
+the scheduled job honest, and it is not a security boundary.
 The job removes any admin role on an `adm.` account that no approval covers, including one added by
 hand in the console, and reports admin roles on any other account for a person to decide.
 
@@ -240,6 +242,13 @@ One setting here protects the rest. A page asks for its level in the address, an
 warns that anyone can edit that address to ask for less. A minimum level set on the client makes
 the server refuse any sign-in that stops below level 2, whatever the address says.
 
+A code review then found a way around all of it. Keycloak's built-in `admin-cli` client still
+accepted a username and password directly, through a flow that asks for a code only from people who
+have set one up. Anyone who had not enrolled could get a token with a password alone, and an
+elevated admin could get an Admin API token without the passkey or the 10-minute check. Nothing in
+the lab used that client, so I switched its password sign-in off. The same request now gets
+`unauthorized_client`, "Client not allowed for direct access grants".
+
 Last, the code became a passkey. A six-digit code works on any page you type it into, including a
 copy of the real one that passes it on. A passkey is made for one site and will not sign in to any
 other. I swapped the code for a passkey at level 2 of the console's flow, and Uche's next console
@@ -282,6 +291,12 @@ customer operations roles, and one that reads `employment_type` from the token a
 authorization tab starts with a default resource, policy and permission that allow everything, so I
 deleted them first.
 
+The attribute reaches the token through a client scope, `employment-type`, that holds the mapper.
+I first put the mapper on `customer-data-api` alone, which made the tests pass but would have left
+every token from a real staff app without the claim, so the rule would have denied everyone. A
+realm default scope reaches only clients created after it, so existing staff apps get the scope by
+hand: `account-console`'s token now lists `employment_type` among its mappers.
+
 | Person | `employment_type` | Role | Decision | What decided it |
 |---|---|---|---|---|
 | Hauwa, support agent | employee | support agent | Permit | both policies passed |
@@ -292,15 +307,18 @@ Shadrach holds the same role as Hauwa, and only the attribute stops him. Hauwa's
 the attribute reaches the token, because without it the attribute policy would refuse her too.
 
 **Checkpoint:** switch the permission's decision strategy to affirmative and evaluate the contractor
-again. One passing policy is then enough, and the attribute rule stops meaning anything.
+again. One passing policy is then enough, and the attribute rule stops meaning anything. Then set it
+back to unanimous and evaluate both again: the contractor is denied and the employee permitted.
 
 ## What this does not cover
 
 - Keycloak serves plain HTTP on the loopback address only; a real deployment terminates TLS.
 - Approvals are rows in a CSV file. The script checks who is named as approver, but nothing proves
   the CTO wrote the row. A real system takes approvals from an identity-checked workflow.
-- The expiry job runs on a laptop. While the Mac sleeps it does not run, and the realm admin secret
-  it uses sits in that laptop's Keychain.
+- The expiry job runs on a laptop. While the Mac sleeps it does not run, so an elevation can outlast
+  its window by more than 15 minutes. The realm admin secret it uses sits in that laptop's Keychain,
+  readable by anything that runs as my user; a real set-up gives the job an identity that can only
+  remove.
 - Whether an access token issued before the job removes a role keeps working until it expires (5
   minutes here) was not tested, and neither was session revocation for disabled accounts.
 - Only Uche has registered a passkey. The WebAuthn policy is Keycloak's default, so user
