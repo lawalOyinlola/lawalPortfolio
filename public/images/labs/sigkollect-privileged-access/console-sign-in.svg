@@ -1,0 +1,51 @@
+<svg class="dg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<text class="dg-t-ink" x="80" y="90" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#1a3c5e">Three tries at a 10-minute admin console</text>
+<text class="dg-t-body" x="80" y="135" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#555555">Keycloak 26.8.2, 7 December 2026. The realm session idles out after 30 minutes; the console after 10.</text>
+<rect class="dg-f-cream dg-s-line" x="80" y="190" width="450" height="560" rx="14" fill="#faf7f2" stroke="#c8d3e0" stroke-width="2"/>
+<rect x="80" y="190" width="450" height="96" rx="14" fill="#232046"/>
+<rect x="80" y="250" width="450" height="36" fill="#232046"/>
+<circle cx="130" cy="238" r="26" fill="#c99a2e"/>
+<text x="130" y="247" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="26" font-weight="700" fill="#232046" text-anchor="middle">1</text>
+<text x="172" y="232" font-family="Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#f3e6c4">Shared flow</text>
+<text x="172" y="266" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#f3e6c4">10-minute limit on the console client</text>
+<text class="dg-t-ink" x="110" y="340" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1a3c5e">Cookie step: Alternative</text>
+<text class="dg-t-ink" x="110" y="384" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1a3c5e">Realm session: alive for 30 min</text>
+<text class="dg-t-ink" x="110" y="428" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1a3c5e">Left idle over 10 minutes, then a click</text>
+<line class="dg-s-line" x1="110" y1="475" x2="500" y2="475" stroke="#c8d3e0" stroke-width="2"/>
+<rect x="100" y="500" width="410" height="220" rx="10" fill="#b23b3b"/>
+<text x="305" y="565" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="700" fill="#ffffff" text-anchor="middle">Page refreshed. No password,</text>
+<text x="305" y="613" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="700" fill="#ffffff" text-anchor="middle">no code: the realm session</text>
+<text x="305" y="661" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="700" fill="#ffffff" text-anchor="middle">signed the console back in.</text>
+<rect class="dg-f-cream dg-s-line" x="570" y="190" width="450" height="560" rx="14" fill="#faf7f2" stroke="#c8d3e0" stroke-width="2"/>
+<rect x="570" y="190" width="450" height="96" rx="14" fill="#232046"/>
+<rect x="570" y="250" width="450" height="36" fill="#232046"/>
+<circle cx="620" cy="238" r="26" fill="#c99a2e"/>
+<text x="620" y="247" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="26" font-weight="700" fill="#232046" text-anchor="middle">2</text>
+<text x="662" y="232" font-family="Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#f3e6c4">No Cookie step</text>
+<text x="662" y="266" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#f3e6c4">Its own flow for the console (D-113)</text>
+<text class="dg-t-ink" x="600" y="340" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1a3c5e">Cookie step: deleted</text>
+<text class="dg-t-ink" x="600" y="384" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1a3c5e">Every page load runs the forms</text>
+<text class="dg-t-ink" x="600" y="428" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1a3c5e">No single sign-on for the console</text>
+<line class="dg-s-line" x1="600" y1="475" x2="990" y2="475" stroke="#c8d3e0" stroke-width="2"/>
+<rect x="590" y="500" width="410" height="220" rx="10" fill="#c99a2e"/>
+<text x="795" y="565" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="700" fill="#232046" text-anchor="middle">Asked on every reload and</text>
+<text x="795" y="613" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="700" fill="#232046" text-anchor="middle">every new tab, too. Admins</text>
+<text x="795" y="661" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="700" fill="#232046" text-anchor="middle">learn to avoid reloading.</text>
+<rect class="dg-f-cream dg-s-line" x="1060" y="190" width="450" height="560" rx="14" fill="#faf7f2" stroke="#c8d3e0" stroke-width="2"/>
+<rect x="1060" y="190" width="450" height="96" rx="14" fill="#232046"/>
+<rect x="1060" y="250" width="450" height="36" fill="#232046"/>
+<circle cx="1110" cy="238" r="26" fill="#c99a2e"/>
+<text x="1110" y="247" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="26" font-weight="700" fill="#232046" text-anchor="middle">3</text>
+<text x="1152" y="232" font-family="Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#f3e6c4">Step-up, max age</text>
+<text x="1152" y="266" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#f3e6c4">Levels of authentication (D-114)</text>
+<text class="dg-t-ink" x="1090" y="340" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1a3c5e">Cookie step: kept</text>
+<text class="dg-t-ink" x="1090" y="384" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1a3c5e">Level 1 password, level 2 factor,</text>
+<text class="dg-t-ink" x="1090" y="428" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1a3c5e">each valid for 600 seconds</text>
+<line class="dg-s-line" x1="1090" y1="475" x2="1480" y2="475" stroke="#c8d3e0" stroke-width="2"/>
+<rect x="1080" y="500" width="410" height="220" rx="10" fill="#2e7d46"/>
+<text x="1285" y="565" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="700" fill="#ffffff" text-anchor="middle">Six reloads in 5 minutes:</text>
+<text x="1285" y="613" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="700" fill="#ffffff" text-anchor="middle">no prompt. Idle 13 minutes:</text>
+<text x="1285" y="661" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="700" fill="#ffffff" text-anchor="middle">the password page.</text>
+<text class="dg-t-body-strong" x="80" y="810" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#333333">Option 3 kept. The client also sets level 2 as the minimum, so a sign-in address that asks for less is refused.</text>
+<text class="dg-t-body-strong" x="80" y="846" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#333333">Level 2 was a one-time code in this test and is a passkey now (D-115). Results from the tests and the LOGIN events.</text>
+</svg>
