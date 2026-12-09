@@ -4,7 +4,9 @@ platform: linkedin
 series: SigKollect build log
 part: 10
 companion_to: none
-status: draft
+status: posted
+posted_url: https://lnkd.in/p/ePTyVhj6
+posted_date: 2026-12-09
 ---
 
 # LinkedIn: SigKollect build log, part 10
