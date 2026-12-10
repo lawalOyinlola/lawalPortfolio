@@ -643,7 +643,7 @@ I built this on a self-hosted SaaS product with a NestJS backend and a Next.js f
 
 The upstream image row is the one that did not go to zero, and it should not be expected to: those images are pulled rather than built, so most of what remains has no published fix to move to. The one critical left is in a helper binary inside the upstream database image, used only to drop privileges when the container starts, with fixed input no attacker controls, before the database accepts a connection. Every available version of the image ships the same component. It is tracked with a review date rather than hidden.
 
-The table is not what I would point a reviewer to, though. The findings that mattered most came from the two things no scanner did: reading the application code, which found the three production bypasses, and treating the pipeline as code under review, which found the fail-open gate in a pipeline I had built myself days earlier. The full case study, in context, action and result form, is in [my cybersecurity portfolio on GitHub](https://github.com/lawalOyinlola/cybersecurity-portfolio/blob/main/labs/cicd-security-pipeline/analysis.md).
+The table is not what I would point a reviewer to, though. The findings that mattered most came from the two things no scanner did: reading the application code, which found the three production bypasses, and treating the pipeline as code under review, which found the fail-open gate in a pipeline I had built myself days earlier. The full case study, in context, action and result form, is in [my cybersecurity portfolio on GitHub](https://github.com/lawalOyinlola/cybersecurity-portfolio/tree/main/labs/cicd-security-pipeline).
 
 ---
 

@@ -28,7 +28,7 @@ Rules for every part:
 | 7 | The framework choice | An 18-point lead became 1 after fixing equal weights and a backwards cost row; NIST came third and was chosen | Scoreboard, then the tie-breaker | D-45, D-46 | Posted 2026-12-04 |
 | 8 | The AI use policy | A prompt is a disclosure; restricted data only into a model the company controls; how AI was used | Data classes, then the disclosure card | AI use policy, D-49 | Posted 2026-12-07 |
 | 9 | The statute, not the summary | Summaries say 72 hours; section 21(1) says immediately; two more assumptions fell; six notices, four immediate | Errata slip, then sources | D-52, D-53, D-55, D-61 to D-69 | Posted 2026-12-08 |
-| 10 | Governance as code | The reviewer found the CEO approving their own risk; a finding declined by citing the statute. Lab 1 done | The loop, then the review ledger | D-54 to D-68 | Drafted, refactored 2026-12-03 (was part 12) |
+| 10 | Governance as code | The reviewer found the CEO approving their own risk; a finding declined by citing the statute. Lab 1 done | The loop, then the review ledger | D-54 to D-68 | Posted 2026-12-09 |
 | 11 | The residual scores | Lowering impact because a control exists is wrong (2, 6, 3 became 8, 10, 10); impact-5 risks cannot reach the appetite | Carousel: the marked exam script ("Marked up."), then the impact-5 floor | D-79, D-80, D-82, D-85 | Drafted, refactored 2026-12-03 (was part 14) |
 | 12 | The insurance cost test | Cuts $8,800 a year from the risk it was bought for and costs $20,000; kept for six risks together | One image: a policy schedule, "Not covered: its own cost." | `ale.md`, D-81, D-82 | Drafted 2026-12-03 |
 | 13 | The risk nobody listed | 17 risks and none about the checkout going down; R-18; the board paper's three decisions; lab 2 published | Carousel: a "closed" sign, the threat-source tally, then board paper page 1 | D-84 to D-88, the board paper | Drafted 2026-12-03 (old 17 and 18 merged) |
@@ -36,10 +36,14 @@ Rules for every part:
 | 15 | What a mover keeps | Privilege creep: the script removes the old role as well as adding the new | The mover run, cropped | D-93, f030230 | Drafted 2026-12-03 |
 | 16 | Disabled, not deleted | Leavers disabled, end of the last day, the safer column wins; joiners get no account before day one | The five-rules diagram | D-93 | Drafted 2026-12-03 |
 | 17 | The review that removed something | 2 of 38 removed, one a request-and-approve pair; two removal paths. Lab 3 milestone 1 published | The review loop diagram | D-99, D-100 | Drafted 2026-12-03 |
-| (18) | Optional: the patch release that broke the service account | Keycloak 26.8.2's Admin API audience check (401) | The 401, then the fix | D-96, D-97 | Optional, not drafted |
+| 18 | The 10-minute limit that did nothing (lab 3 milestone 2) | Saved, shown, and undone by the 30-minute SSO session; the step-up fix; 13 idle minutes to the password page | The lab's console sign-in diagram | D-112 to D-114 | Drafted 2026-12-08 |
+| 19 | The built-in client that skipped MFA | admin-cli took a password and returned a token around MFA and the passkey; one switch, unauthorized_client | Terminal screenshot of the refusal (to take) | D-121 | Drafted 2026-12-08 |
+| 20 | Same role, different access | Hauwa and Shadrach share a role; the attribute rule refuses the contractor; the default permission allowed everything. Lab 3 done | Evaluate screenshots: permit, then deny | D-116 | Drafted 2026-12-08 |
 
 Earlier numbering (before 2026-12-03): parts 13 to 18 covered lab 2. The old open choices (merge 8 and
 9, merge 10 and 11, whether to name CodeRabbit) are settled: 10 and 11 merged, the KPI part skipped, and
 part 10 says "an automated code reviewer".
 
 Skipped on 2026-12-03 (Lawal: only relevant topics, short): old part 8 (cadence and KPIs), old part 13 (the scales) and old part 15 (the baseline gap). Merged: old 10 and 11 into 9, old 17 and 18 into 13. The skipped drafts stay in Git history.
+
+Dropped on 2026-12-08: the optional Keycloak 401 part (narrow and version-specific; parts 18 to 20 carry milestone 2).
