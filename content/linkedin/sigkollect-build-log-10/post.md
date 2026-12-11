@@ -35,13 +35,13 @@ Lab 1 is done. Next is lab 2, the risk register.
 
 ## First comment (links)
 
-Post straight after the post goes live. Links stay out of the post body, because LinkedIn shows posts with links to fewer people. Check that cybersecurity-portfolio PR #38 is merged first, so the v1.1 PDF link works.
+Post straight after the post goes live. Links stay out of the post body, because LinkedIn shows posts with links to fewer people. Check that cybersecurity-portfolio PR #38 is merged first, so the v1.1 PDF link works. On 2026-12-11 the link changed to v1.2 (D-147). Edit the posted comment once #156 is deployed.
 
 ```text
 Lab 1 in full, if you want to go through it:
 The step-by-step guide: https://lawaloyinlola.com/security/labs/security-governance-from-nothing
 The case study: https://github.com/lawalOyinlola/cybersecurity-portfolio/tree/main/labs/sigkollect-governance
-The 44-page governance pack (PDF): https://lawaloyinlola.com/files/sigkollect-governance-pack-v1.1.pdf
+The 44-page governance pack (PDF): https://lawaloyinlola.com/files/sigkollect-governance-pack-v1.2.pdf
 ```
 
 ## Page descriptions (the record; alt text for the image fallback)
@@ -92,7 +92,7 @@ The same pull request style, headed "Review findings, four pull requests". The h
 | The CEO loop and its fix                                 | `labs_infra/programme/decisions.md` D-58; workspace commit `d60f204` (risk-appetite diff)                               |
 | The rule came from an earlier review, chosen by Lawal    | D-57 ("Lawal chose 'one level up' for self-approval")                                                                   |
 | Ten Markdown documents; PDF and DOCX generated from them | `labs_infra/lab1-governance/final/`; `labs_infra/tools/build-pack.py`; guide §11                                        |
-| 44 pages                                                 | `labs_infra/lab1-governance/dist/sigkollect-governance-pack-v1.1.pdf`                                                   |
+| 44 pages                                                 | `labs_infra/lab1-governance/dist/sigkollect-governance-pack-v1.2.pdf`                                                   |
 | Four pull requests                                       | cybersecurity-portfolio #35, #36, #37; lawalPortfolio #134                                                              |
 | Leaver proof, notices, processor path                    | D-57, D-58 (leavers); D-61 to D-66 (notices, processor)                                                                 |
 | Occurrence finding declined: s.21(3) says detection      | D-55 ("Skipped: the finding that R-3's clock starts at occurrence")                                                     |
