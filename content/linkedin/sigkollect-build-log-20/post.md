@@ -21,7 +21,7 @@ Hauwa and Shadrach both hold SigKollect's support agent role. Asked whether each
 
 Roles say what a job needs. They can't say that an agent from an outsourcing firm should not see what an employee in the same job sees, short of a second set of contractor-only roles. So the identity script now copies employment type from the HR file onto each account, and Keycloak's Authorization Services make the call: one policy for the customer operations roles, one that accepts only "employee", joined by one permission set to unanimous.
 
-Two settings carry the rule. A new client's authorization tab starts with a default permission that allows everything, so I deleted it before writing anything. And unanimous means every policy must agree; on affirmative, Shadrach's role alone would let him in.
+Two settings carry the rule. A new client's authorization tab starts with a default permission that allows everything, so I deleted it first. And unanimous means every policy must agree. On affirmative, Shadrach's role alone would make Keycloak return Permit.
 
 In the test, Hauwa was permitted, Shadrach was denied by the attribute policy, and an employee engineer was denied by the role policy. That closes lab 3 for this fictional payments company.
 
