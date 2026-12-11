@@ -41,7 +41,7 @@ Post straight after the post goes live. Links stay out of the post body, because
 Lab 1 in full, if you want to go through it:
 The step-by-step guide: https://lawaloyinlola.com/security/labs/security-governance-from-nothing
 The case study: https://github.com/lawalOyinlola/cybersecurity-portfolio/tree/main/labs/sigkollect-governance
-The 44-page governance pack (PDF): https://github.com/lawalOyinlola/cybersecurity-portfolio/blob/main/labs/sigkollect-governance/sigkollect-governance-pack-v1.1.pdf
+The 44-page governance pack (PDF): https://lawaloyinlola.com/files/sigkollect-governance-pack-v1.1.pdf
 ```
 
 ## Page descriptions (the record; alt text for the image fallback)
@@ -83,19 +83,19 @@ The same pull request style, headed "Review findings, four pull requests". The h
 ## Related
 
 - Earlier: [Part 9, the statute, not the summary](../sigkollect-build-log-9/post.md)
-- Next: Part 11, the residual scores (link added when it is posted)
+- Next: Part 11, the residual scores: https://lnkd.in/p/eS3acqBE
 
 ## Claims
 
-| Claim | Verified at |
-| --- | --- |
-| The CEO loop and its fix | `labs_infra/programme/decisions.md` D-58; workspace commit `d60f204` (risk-appetite diff) |
-| The rule came from an earlier review, chosen by Lawal | D-57 ("Lawal chose 'one level up' for self-approval") |
-| Ten Markdown documents; PDF and DOCX generated from them | `labs_infra/lab1-governance/final/`; `labs_infra/tools/build-pack.py`; guide §11 |
-| 44 pages | `labs_infra/lab1-governance/dist/sigkollect-governance-pack-v1.1.pdf` |
-| Four pull requests | cybersecurity-portfolio #35, #36, #37; lawalPortfolio #134 |
-| Leaver proof, notices, processor path | D-57, D-58 (leavers); D-61 to D-66 (notices, processor) |
-| Occurrence finding declined: s.21(3) says detection | D-55 ("Skipped: the finding that R-3's clock starts at occurrence") |
-| Legal findings checked against primary text | D-55 to D-68 (each cites the statute or article) |
-| Lab 1 published: pack, case study, guide | cybersecurity-portfolio `labs/sigkollect-governance/`; lawaloyinlola.com/security/labs/security-governance-from-nothing |
-| Lab 2 turns the five events into scored risks | charter objective f ("Register holds every finding from E-1 to E-5"); `labs_infra/programme/plan.md` §3 |
+| Claim                                                    | Verified at                                                                                                             |
+| -------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| The CEO loop and its fix                                 | `labs_infra/programme/decisions.md` D-58; workspace commit `d60f204` (risk-appetite diff)                               |
+| The rule came from an earlier review, chosen by Lawal    | D-57 ("Lawal chose 'one level up' for self-approval")                                                                   |
+| Ten Markdown documents; PDF and DOCX generated from them | `labs_infra/lab1-governance/final/`; `labs_infra/tools/build-pack.py`; guide §11                                        |
+| 44 pages                                                 | `labs_infra/lab1-governance/dist/sigkollect-governance-pack-v1.1.pdf`                                                   |
+| Four pull requests                                       | cybersecurity-portfolio #35, #36, #37; lawalPortfolio #134                                                              |
+| Leaver proof, notices, processor path                    | D-57, D-58 (leavers); D-61 to D-66 (notices, processor)                                                                 |
+| Occurrence finding declined: s.21(3) says detection      | D-55 ("Skipped: the finding that R-3's clock starts at occurrence")                                                     |
+| Legal findings checked against primary text              | D-55 to D-68 (each cites the statute or article)                                                                        |
+| Lab 1 published: pack, case study, guide                 | cybersecurity-portfolio `labs/sigkollect-governance/`; lawaloyinlola.com/security/labs/security-governance-from-nothing |
+| Lab 2 turns the five events into scored risks            | charter objective f ("Register holds every finding from E-1 to E-5"); `labs_infra/programme/plan.md` §3                 |
