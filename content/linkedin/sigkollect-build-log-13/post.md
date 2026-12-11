@@ -9,7 +9,7 @@ status: draft
 
 # LinkedIn: SigKollect build log, part 13
 
-Post as a document (carousel): upload `carousel.pdf` (3 pages: the closed sign, the threat-source tally, then page 1 of the board paper). Fallback: a three-image post with `closed-sign.png`, `threat-tally.png` and `board-paper.png` (all 2160×2700, 4:5 portrait). LinkedIn takes only a title for a document, no alt text; the page descriptions below are the record and serve as alt text for the image fallback. Images: SVG sources here, made by `tasks/linkedin-cards-1113.py` (page 3 frames a copy of `public/images/labs/sigkollect-risk-register/board-paper-page-1.png`); render each SVG to PNG with headless Chrome (same command as part 1), then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-13 "SigKollect log 13: The register had 17 risks." closed-sign threat-tally board-paper`. Post after lab 2 is live (it is, since 2026-12-01). Next in the series: part 14, lab 3 (identity and access).
+Post as a document (carousel): upload `carousel.pdf` (3 pages: the closed sign, the threat-source tally, then page 1 of the board paper). Fallback: a three-image post with `closed-sign.png`, `threat-tally.png` and `board-paper.png` (all 2160×2700, 4:5 portrait). LinkedIn takes only a title for a document, no alt text; the page descriptions below are the record and serve as alt text for the image fallback. Images: SVG sources here, made by `tasks/linkedin-cards-1113.py` (page 3 frames a copy of `public/images/labs/sigkollect-risk-register/board-paper-page-1.png`); render each SVG to PNG with headless Chrome (same command as part 1), then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-13 "SigKollect log 13: The register had 17 risks." closed-sign threat-tally board-paper`. Post after lab 2 is live (it is, since 2026-12-01). Next in the series: the lab 1 pack (the standalone document post in `../sigkollect-lab-1-pack/`), the day after this part; then part 14, lab 3 (identity and access).
 
 Document title (58 characters at most; it is also the PDF's own title): **SigKollect log 13: The register had 17 risks.**
 
@@ -26,7 +26,7 @@ The board paper asks for three decisions: approve 24 actions, accept those 11 ri
 
 Sort your own register by threat source. An empty row is either true, or nobody thought of it.
 
-Next: lab 3, where an HR file decides who gets an account.
+Next: all of lab 1 in one 44-page document.
 
 #CyberSecurity #GRC #RiskManagement #BusinessContinuity #SigKollectBuildLog
 ```
@@ -76,7 +76,7 @@ Headline: "Three decisions for the board. Approve 24 actions. Accept 11 risks. B
 ## Related
 
 - Earlier: [Part 12, the insurance cost test](../sigkollect-build-log-12/post.md)
-- Next: Part 14, lab 3 (link added when it is posted)
+- Next: the lab 1 pack, `../sigkollect-lab-1-pack/post.md` (link added when it is posted); then Part 14, lab 3
 
 ## Claims
 
