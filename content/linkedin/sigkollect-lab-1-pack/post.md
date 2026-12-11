@@ -10,7 +10,7 @@ draws_on: cybersecurity-portfolio labs/sigkollect-governance (README "What I got
 
 # LinkedIn: SigKollect lab 1, the governance pack
 
-Post as a document: upload `public/files/sigkollect-governance-pack-v1.1.pdf` from this repository (44 pages, A4 portrait, 1.4 MB; LinkedIn takes up to 300 pages and 100 MB). The PDF metadata holds only its title and the Headless Chrome producer, no personal details. Readers can download the PDF, and LinkedIn cannot swap the file after posting: check it is the final v1.1 before uploading. Post the links below as the first comment.
+Post as a document: upload `public/files/sigkollect-governance-pack-v1.1.pdf` from this repository (44 A4 pages, 16 portrait and 28 landscape, 1.4 MB; LinkedIn takes up to 300 pages and 100 MB). The PDF metadata holds only its title and the Headless Chrome producer, no personal details. Readers can download the PDF, and LinkedIn cannot swap the file after posting: check it is the final v1.1 before uploading. Post the links below as the first comment.
 
 When: the day after part 13 (lab 2 published), before part 14. Part 13's teaser points here ("Next: all of lab 1 in one 44-page document."), and this post's teaser hands on to part 14, so the chain stays unbroken.
 

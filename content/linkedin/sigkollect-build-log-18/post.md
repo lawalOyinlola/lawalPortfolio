@@ -14,15 +14,15 @@ Post with one image: `console-sign-in.png` (2400×1350, 16:9): the lab's "three 
 ## Copy this
 
 ```text
-I gave SigKollect's admin console a 10-minute idle limit, waited longer than that, and clicked. The page refreshed and carried on without asking for anything. The setting was saved, and it did nothing.
+I gave SigKollect's admin console a 10-minute idle limit, waited longer, and clicked. The page refreshed without asking for anything. The setting was saved, and it did nothing.
 
-Keycloak keeps two sessions for a signed-in admin: one for the console, and one for the realm that gives single sign-on. The limit ended the console's session. The realm session still had time left on its 30 minutes, and the sign-in flow's cookie step used it to start a new console session without a question.
+Keycloak keeps two sessions for a signed-in admin: one for the console, and one for the realm that gives single sign-on. The limit ended the console's session. The realm session had time left on its 30 minutes, and the cookie step used it to start a new console session silently.
 
-My first fix dropped the cookie step for the console. The limit worked, and the console also asked for a password on every reload and every new tab, which teaches admins never to reload. The fix I kept is a step-up flow where the password and the second factor each count for 10 minutes. Reloads inside that window pass quietly. After 13 idle minutes, still inside the realm's 30, the console went to the password page.
+My first fix dropped the cookie step for the console. The limit worked, but the console asked for a password on every reload and new tab, which teaches admins never to reload. The fix I kept is a step-up flow where the password and the second factor each count for 10 minutes. Reloads inside that window pass quietly. After 13 idle minutes, still inside the realm's 30, the console went to the password page.
 
-Set an idle limit on your admin app, wait past it but inside your single sign-on idle time, and click. If you are still in, your SSO session is signing you back in.
+To test yours, turn on saved sign-in events (Keycloak doesn't save them by default). Set an idle limit on your admin app, and check no background token refresh keeps it alive. Wait past it, inside your SSO idle time, and load fresh data. A login with no prompt is a silent sign-in, most likely your SSO session.
 
-Next: the built-in client that skipped all of this.
+Next: the built-in client that skipped all this.
 
 #CyberSecurity #IAM #Keycloak #SessionManagement #SigKollectBuildLog
 ```
