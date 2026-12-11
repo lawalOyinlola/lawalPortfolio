@@ -10,22 +10,22 @@ draws_on: cybersecurity-portfolio labs/sigkollect-governance (README "What I got
 
 # LinkedIn: SigKollect lab 1, the governance pack
 
-Post as a document: upload `public/files/sigkollect-governance-pack-v1.1.pdf` from this repository (44 A4 pages, 16 portrait and 28 landscape, 1.4 MB; LinkedIn takes up to 300 pages and 100 MB). The PDF metadata holds only its title and the Headless Chrome producer, no personal details. Readers can download the PDF, and LinkedIn cannot swap the file after posting: check it is the final v1.1 before uploading. Post the links below as the first comment.
+Post as a document: upload `public/files/sigkollect-governance-pack-v1.2.pdf` from this repository (44 A4 pages, 16 portrait and 28 landscape, 1.4 MB; LinkedIn takes up to 300 pages and 100 MB). The PDF metadata holds only its title and the Headless Chrome producer, no personal details. Readers can download the PDF, and LinkedIn cannot swap the file after posting: check it is the final v1.2 before uploading. Post the links below as the first comment.
 
 When: the day after part 13 (lab 2 published), before part 14. Part 13's teaser points here ("Next: all of lab 1 in one 44-page document."), and this post's teaser hands on to part 14, so the chain stays unbroken.
 
-Document title (58 characters at most; it matches the PDF's own title, 52 characters): **SigKollect Information Security Governance Pack v1.1**
+Document title (58 characters at most; it matches the PDF's own title, 52 characters): **SigKollect Information Security Governance Pack v1.2**
 
 ## Copy this
 
 ```text
-My first training rule for SigKollect's new joiners had an exception: 60% trained in month one, or 40% if they had assigned work. Every new joiner has assigned work, so the exception covered everyone.
+My first training rule for SigKollect's new joiners had an exception: 60% trained in month one, or 40% with assigned work. Every new joiner has assigned work, so the exception covered everyone.
 
-The rule that replaced it has no exceptions. A new joiner finishes a short essentials module (spotting phishing, reporting an incident within an hour, handling customer data) before they get access to customer data, or within their first week. New joiners are the easiest phishing targets, so the part that protects them comes first.
+The rule that replaced it has none. New joiners finish a short essentials module (spotting phishing, reporting an incident within an hour, handling customer data) before they touch customer data or within a week, whichever comes first. They are the easiest phishing targets, so that part comes first.
 
-That was one of eight mistakes the review rounds caught in lab 1. All eight are in the case study, because finding them is part of the result.
+It was one of eight mistakes the reviews caught in lab 1. All eight are in the case study, because finding them is part of the result.
 
-The whole pack is attached. I wrote it over about ten days for a payments company that doesn't exist, so nothing in it is client work or legal advice. Its 44 pages hold ten documents:
+The whole pack is attached. I wrote it in about ten days for a payments company that doesn't exist, so none of it is client work or legal advice. Its 44 pages hold ten documents:
 
 00 Company context
 01 Governance gap analysis
@@ -38,7 +38,7 @@ The whole pack is attached. I wrote it over about ten days for a payments compan
 08 AI use policy
 09 Regulatory applicability assessment
 
-Pick one exception in a policy you own, and count who is left outside it.
+Pick one exception in a policy you own and count who it covers.
 
 Next: lab 3, where an HR file decides who gets an account.
 
@@ -58,7 +58,7 @@ The case study, with all eight mistakes: https://github.com/lawalOyinlola/cybers
 - "60% ... or 40%" was Lawal's first idea; the agent's draft replaced it (D-48). The post says "my first training rule" and "the review rounds caught", which matches the case study and claims no more.
 - The pack link is not needed: the PDF is the post. The first comment carries the site guide and the case study.
 - Held back: the four reporting clocks and the framework scores, which parts 7 and 9 already told.
-- The ten documents are listed (Lawal, 2026-12-10): a real list of parallel items, numbered as in the pack so a reader can find each one in the PDF. It takes the post past the 1,300-character target, which a document post can carry: the list is its table of contents.
+- The ten documents are listed (Lawal, 2026-12-10): a real list of parallel items, numbered as in the pack so a reader can find each one in the PDF. With the list kept whole, the post is 1,297 characters after the 2026-12-11 trim (D-147 wording).
 
 ## Related
 
@@ -72,7 +72,7 @@ The case study, with all eight mistakes: https://github.com/lawalOyinlola/cybers
 | Claim | Source |
 | --- | --- |
 | First rule: 60% in month 1, or 40% with assigned work; every new joiner has assigned work | `labs_infra/programme/decisions.md` D-48; case study README, "What I got wrong and fixed" |
-| Essentials module content, before access to customer data or within the first week, no exceptions | `documents/07-governance-kpis.md`, measure 10 and note 2 |
+| Essentials module content, before access to customer data or by the end of the first week, whichever comes first, no exceptions (v1.2, D-147) | `documents/07-governance-kpis.md`, measure 10 and note 2 |
 | New joiners are the easiest phishing targets | `documents/07-governance-kpis.md` note 2 (evidence E-4) |
 | Eight mistakes caught by review rounds | Case study README, "What I got wrong and fixed": eight bullets |
 | 44 pages, ten documents and their titles | PDF page count (mdls, 44); the first heading of `documents/00` to `09` |
