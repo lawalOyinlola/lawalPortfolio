@@ -14,13 +14,13 @@ Post with one image: `console-sign-in.png` (2400×1350, 16:9): the lab's "three 
 ## Copy this
 
 ```text
-I gave SigKollect's admin console a 10-minute idle limit, waited longer than that, and clicked. The page refreshed and carried on without asking for anything. The setting was saved, and it did nothing.
+I gave SigKollect's admin console a 10-minute idle limit, waited longer than that, and clicked. The page refreshed without asking for anything. The setting was saved, and it did nothing.
 
 Keycloak keeps two sessions for a signed-in admin: one for the console, and one for the realm that gives single sign-on. The limit ended the console's session. The realm session still had time left on its 30 minutes, and the sign-in flow's cookie step used it to start a new console session without a question.
 
 My first fix dropped the cookie step for the console. The limit worked, and the console also asked for a password on every reload and every new tab, which teaches admins never to reload. The fix I kept is a step-up flow where the password and the second factor each count for 10 minutes. Reloads inside that window pass quietly. After 13 idle minutes, still inside the realm's 30, the console went to the password page.
 
-Set an idle limit on your admin app, wait past it but inside your single sign-on idle time, and click. If you are still in, your SSO session is signing you back in.
+Set an idle limit on your admin app, wait past it but inside your SSO idle time, and click something that loads fresh data. A page can show from cache, so check your sign-in events. A new login with no prompt means your SSO session signed you back in.
 
 Next: the built-in client that skipped all of this.
 
