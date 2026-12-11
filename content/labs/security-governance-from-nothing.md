@@ -4,7 +4,7 @@ description: "Build the governance layer of a security programme for a fictional
 date: 2026-11-25
 updated: 2026-12-11
 cover: /images/labs/security-governance-from-nothing/coverimage.png
-coverAlt: "Two pages from the governance pack, framed on a deep green background and outlined in cream. On the left, the pack's cover: SigKollect Limited, Information Security Governance Pack, a worn red stamp reading Fictional, lab exercise, and a document control table for version 1.1, 27 November 2026, issued for approval, prepared by Lawal Oyinlola of IAM LAWAL Ltd. Overlapping its lower right is page 14 of 44, the RACI matrix: twenty security activities against twelve roles, each row with one A, and below it the note on who accepts a risk within the appetite."
+coverAlt: "Two pages from the governance pack, framed on a deep green background and outlined in cream. On the left, the pack's cover: SigKollect Limited, Information Security Governance Pack, a worn red stamp reading Fictional, lab exercise, and a document control table for version 1.2, 11 December 2026, issued for approval, prepared by Lawal Oyinlola of IAM LAWAL Ltd. Overlapping its lower right is page 14 of 44, the RACI matrix: twenty security activities against twelve roles, each row with one A, and below it the note on who accepts a risk within the appetite."
 tags: [grc, governance, risk-appetite, nist-csf, cis-controls, ndpa, gdpr, pci-dss]
 platform: "Self-hosted"
 target: "A fictional payments company (SigKollect)"
@@ -398,8 +398,8 @@ The mistakes in this module were all loopholes:
 
 - **My first training rule** gave new joiners an exception if they had assigned work in their first
   month. Every new joiner has assigned work, so the exception covered everyone. The fix: a short
-  essentials module before they touch customer data or by the end of their first week, whichever
-  comes first, with no exceptions, and the full course within two months.
+  essentials module before they touch customer data, and no later than the end of their first week,
+  with no exceptions. The full course follows within two months.
 - **The patching clock** started "when the vulnerability is found or a fix is published, whichever is
   later". For a vulnerability under active attack with no fix, that clock never starts. Now an
   actively exploited one gets 72 hours from discovery, fix or no fix, and goes to the CEO if neither
