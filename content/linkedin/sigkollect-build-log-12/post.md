@@ -4,7 +4,8 @@ platform: linkedin
 series: SigKollect build log
 part: 12
 companion_to: none
-status: draft
+status: scheduled
+scheduled_for: 2026-12-11 11:00
 ---
 
 # LinkedIn: SigKollect build log, part 12
