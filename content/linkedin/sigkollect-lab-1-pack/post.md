@@ -21,7 +21,7 @@ Document title (58 characters at most; it matches the PDF's own title, 52 charac
 ```text
 My first training rule for SigKollect's new joiners had an exception: 60% trained in month one, or 40% with assigned work. Every new joiner has assigned work, so the exception covered everyone.
 
-The rule that replaced it has none. New joiners finish a short essentials module (spotting phishing, reporting an incident within an hour, handling customer data) before they touch customer data or within a week, whichever comes first. They are the easiest phishing targets, so that part comes first.
+The rule that replaced it has none. New joiners finish a short essentials module (spotting phishing, reporting an incident within an hour, handling customer data) before they touch customer data, and within a week at the latest. They are the easiest phishing targets, so that part comes first.
 
 It was one of eight mistakes the reviews caught in lab 1. All eight are in the case study, because finding them is part of the result.
 
@@ -58,7 +58,7 @@ The case study, with all eight mistakes: https://github.com/lawalOyinlola/cybers
 - "60% ... or 40%" was Lawal's first idea; the agent's draft replaced it (D-48). The post says "my first training rule" and "the review rounds caught", which matches the case study and claims no more.
 - The pack link is not needed: the PDF is the post. The first comment carries the site guide and the case study.
 - Held back: the four reporting clocks and the framework scores, which parts 7 and 9 already told.
-- The ten documents are listed (Lawal, 2026-12-10): a real list of parallel items, numbered as in the pack so a reader can find each one in the PDF. With the list kept whole, the post is 1,297 characters after the 2026-12-11 trim (D-147 wording).
+- The ten documents are listed (Lawal, 2026-12-10): a real list of parallel items, numbered as in the pack so a reader can find each one in the PDF. With the list kept whole, the post fits the 1,300-character target after the 2026-12-11 trim (D-147 wording).
 
 ## Related
 
@@ -72,7 +72,7 @@ The case study, with all eight mistakes: https://github.com/lawalOyinlola/cybers
 | Claim | Source |
 | --- | --- |
 | First rule: 60% in month 1, or 40% with assigned work; every new joiner has assigned work | `labs_infra/programme/decisions.md` D-48; case study README, "What I got wrong and fixed" |
-| Essentials module content, before access to customer data or by the end of the first week, whichever comes first, no exceptions (v1.2, D-147) | `documents/07-governance-kpis.md`, measure 10 and note 2 |
+| Essentials module content, before access to customer data, and no later than the end of the first week, no exceptions (v1.2, D-147) | `documents/07-governance-kpis.md`, measure 10 and note 2 |
 | New joiners are the easiest phishing targets | `documents/07-governance-kpis.md` note 2 (evidence E-4) |
 | Eight mistakes caught by review rounds | Case study README, "What I got wrong and fixed": eight bullets |
 | 44 pages, ten documents and their titles | PDF page count (mdls, 44); the first heading of `documents/00` to `09` |
