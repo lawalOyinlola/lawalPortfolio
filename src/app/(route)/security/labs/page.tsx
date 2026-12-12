@@ -9,6 +9,7 @@ import LabsExplorer, {
 } from "@/components/content/LabsExplorer";
 import ContactsRef from "@/components/ContactsRef";
 import { SectionHeader } from "@/components/ui/SectionHeader";
+import { ogImagePath } from "@/app/constants/og";
 
 const title = "Labs";
 const description = `Hands-on security lab writeups by ${BRAND.name}: self-hosted environments and retired boxes, each taken end to end from recon to root, with the defensive lesson behind every step.`;
@@ -25,7 +26,7 @@ export const metadata: Metadata = {
     siteName: BRAND.name,
     images: [
       {
-        url: BRAND.ogImage,
+        url: ogImagePath("labs"),
         width: 1200,
         height: 630,
         alt: `${BRAND.name} - ${title}`,
@@ -36,7 +37,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${BRAND.name} | ${title}`,
     description,
-    images: [BRAND.ogImage],
+    images: [ogImagePath("labs")],
     creator: BRAND.socials.twitter.username,
   },
 };

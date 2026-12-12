@@ -7,6 +7,7 @@ import BlogExplorer from "@/components/content/BlogExplorer";
 import BlogTypewriter from "@/components/content/BlogTypewriter";
 import ContactsRef from "@/components/ContactsRef";
 import { SectionHeader } from "@/components/ui/SectionHeader";
+import { ogImagePath } from "@/app/constants/og";
 
 // Hourly, so a new post's Latest slot ends a week after it is published, not
 // at the next deploy. See `toPostSummaries`.
@@ -32,7 +33,7 @@ export const metadata: Metadata = {
     siteName: BRAND.name,
     images: [
       {
-        url: BRAND.ogImage,
+        url: ogImagePath("blog"),
         width: 1200,
         height: 630,
         alt: `${BRAND.name} - ${title}`,
@@ -43,7 +44,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${BRAND.name} | ${title}`,
     description,
-    images: [BRAND.ogImage],
+    images: [ogImagePath("blog")],
     creator: BRAND.socials.twitter.username,
   },
 };
