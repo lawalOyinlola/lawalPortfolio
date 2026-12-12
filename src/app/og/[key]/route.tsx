@@ -100,7 +100,7 @@ function cardFor(key: string): OgCard | null {
 
 export async function GET(
   _request: Request,
-  { params }: RouteContext<"/og/[key]">,
+  { params }: { params: Promise<{ key: string }> },
 ) {
   const { key } = await params;
   const card = cardFor(key);
