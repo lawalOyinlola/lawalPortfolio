@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { BRAND } from "@/app/constants/brand";
 import AboutClient from "./AboutClient";
+import { ogImagePath } from "@/app/constants/og";
 
 const title = "About";
 const description = `Learn about ${BRAND.name} — ${BRAND.title}. ${BRAND.description}`;
@@ -19,7 +20,7 @@ export const metadata: Metadata = {
     siteName: BRAND.name,
     images: [
       {
-        url: BRAND.ogImage,
+        url: ogImagePath("about"),
         width: 1200,
         height: 630,
         alt: `${BRAND.name} — ${BRAND.title}`,
@@ -30,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${BRAND.name} | ${title}`,
     description,
-    images: [BRAND.ogImage],
+    images: [ogImagePath("about")],
     creator: BRAND.socials.twitter.username,
   },
 };

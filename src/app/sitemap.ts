@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { BRAND, PROJECTS } from "./constants";
+import { DOCUMENTS } from "./constants/documents";
 import { getBlogPosts, getLabPosts } from "@/lib/content";
 
 // Bump when content meaningfully changes; avoids a fresh date every build.
@@ -103,5 +104,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  return [...staticRoutes, ...projectRoutes, ...blogRoutes, ...labRoutes];
+  // A document's date is the date of its current version.
+  const documentRoutes: MetadataRoute.Sitemap = DOCUMENTS.map((doc) => ({
+    url: `${BRAND.url}/documents/${doc.slug}`,
+    lastModified: new Date(`${doc.date}T00:00:00.000Z`),
+    changeFrequency: "yearly",
+    priority: 0.6,
+  }));
+
+  return [
+    ...staticRoutes,
+    ...projectRoutes,
+    ...blogRoutes,
+    ...labRoutes,
+    ...documentRoutes,
+  ];
 }

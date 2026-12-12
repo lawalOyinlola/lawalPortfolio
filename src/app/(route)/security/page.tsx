@@ -14,6 +14,7 @@ import LabIndex from "@/components/security/LabIndex";
 import ToolMarquee from "@/components/security/ToolMarquee";
 import WritingCarousel from "@/components/security/WritingCarousel";
 import { SectionHeader } from "@/components/ui/SectionHeader";
+import { ogImagePath } from "@/app/constants/og";
 
 // Hourly, so a new post's Latest slot in Writing ends a week after it is
 // published, not at the next deploy. See `toPostSummaries`.
@@ -34,7 +35,7 @@ export const metadata: Metadata = {
     siteName: BRAND.name,
     images: [
       {
-        url: BRAND.ogImage,
+        url: ogImagePath("security"),
         width: 1200,
         height: 630,
         alt: `${BRAND.name} - ${title}`,
@@ -45,7 +46,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${BRAND.name} | ${title}`,
     description,
-    images: [BRAND.ogImage],
+    images: [ogImagePath("security")],
     creator: BRAND.socials.twitter.username,
   },
 };
