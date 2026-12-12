@@ -9,7 +9,8 @@ export const BRAND = {
     "Software engineer building secure, reliable web apps: frontend craft, full-stack delivery, application security and DevSecOps.",
   url: "https://lawaloyinlola.com",
   resumeUrl: "https://resume.lawaloyinlola.com",
-  ogImage: "/og-image.png",
+  // The home share card, from src/app/og/[key]/route.tsx.
+  ogImage: "/og/home.png",
   icons: {
     icon: "/icons/favicon-32.png",
     iconDark: "/icons/dark/favicon-32.png",
