@@ -63,7 +63,7 @@ The same exam, on graph paper. Question 5: "Can prevention alone bring an impact
 ## Related
 
 - Earlier: [Part 10, governance as code](../sigkollect-build-log-10/post.md)
-- Next: Part 12, the insurance cost test (link added when it is posted)
+- Next: [Part 12, the insurance cost test](../sigkollect-build-log-12/post.md)
 
 ## Claims
 
