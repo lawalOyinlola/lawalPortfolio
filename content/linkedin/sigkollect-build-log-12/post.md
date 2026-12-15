@@ -4,8 +4,9 @@ platform: linkedin
 series: SigKollect build log
 part: 12
 companion_to: none
-status: scheduled
-scheduled_for: 2026-12-11 11:00
+status: posted
+posted_url: https://lnkd.in/p/e3ZahbFr
+posted_date: 2026-12-11
 ---
 
 # LinkedIn: SigKollect build log, part 12
@@ -51,7 +52,7 @@ An insurance policy schedule on cream paper with a navy header: "Policy schedule
 ## Related
 
 - Earlier: [Part 11, the residual scores](../sigkollect-build-log-11/post.md)
-- Next: Part 13, the risk nobody listed (link added when it is posted)
+- Next: [Part 13, the risk nobody listed](../sigkollect-build-log-13/post.md)
 
 ## Claims
 
