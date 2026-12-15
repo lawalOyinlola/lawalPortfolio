@@ -4,7 +4,9 @@ platform: linkedin
 series: SigKollect build log
 part: 13
 companion_to: none
-status: draft
+status: posted
+posted_url: https://lnkd.in/p/eEayJV-3
+posted_date: 2026-12-12
 ---
 
 # LinkedIn: SigKollect build log, part 13
@@ -76,7 +78,7 @@ Headline: "Three decisions for the board. Approve 24 actions. Accept 11 risks. B
 ## Related
 
 - Earlier: [Part 12, the insurance cost test](../sigkollect-build-log-12/post.md)
-- Next: the lab 1 pack, `../sigkollect-lab-1-pack/post.md` (link added when it is posted); then Part 14, lab 3
+- Next: [the lab 1 pack](../sigkollect-lab-1-pack/post.md); then Part 14, lab 3
 
 ## Claims
 
