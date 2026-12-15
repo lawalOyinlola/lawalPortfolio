@@ -6,7 +6,7 @@ part: none (a standalone post between the numbered parts)
 companion_to: none
 status: posted
 posted_url: https://lnkd.in/p/evj67scT
-posted_date: 2026-12-13
+posted_date: 2026-12-15
 draws_on: cybersecurity-portfolio labs/sigkollect-governance (README "What I got wrong and fixed", documents/07-governance-kpis.md), D-48
 ---
 
