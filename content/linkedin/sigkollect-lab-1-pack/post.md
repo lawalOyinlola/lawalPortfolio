@@ -4,7 +4,9 @@ platform: linkedin
 series: SigKollect build log
 part: none (a standalone post between the numbered parts)
 companion_to: none
-status: draft
+status: posted
+posted_url: https://lnkd.in/p/evj67scT
+posted_date: 2026-12-13
 draws_on: cybersecurity-portfolio labs/sigkollect-governance (README "What I got wrong and fixed", documents/07-governance-kpis.md), D-48
 ---
 
@@ -64,7 +66,7 @@ The case study, with all eight mistakes: https://github.com/lawalOyinlola/cybers
 
 - Part 10, the last lab 1 part: `../sigkollect-build-log-10/post.md`
 - Part 11, lab 2 begins: `../sigkollect-build-log-11/post.md`
-- Previous: Part 13, the risk nobody listed: `../sigkollect-build-log-13/post.md` (link added when it is posted)
+- Previous: [Part 13, the risk nobody listed](../sigkollect-build-log-13/post.md)
 - Next: Part 14, lab 3: `../sigkollect-build-log-14/post.md` (link added when it is posted)
 
 ## Claims
