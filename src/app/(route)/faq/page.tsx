@@ -3,6 +3,7 @@ import { BRAND, FAQS } from "@/app/constants";
 import Faqs from "@/components/Faqs";
 import FaqJsonLd from "@/components/FaqJsonLd";
 import ContactsRef from "@/components/ContactsRef";
+import { ogImagePath } from "@/app/constants/og";
 
 const title = "FAQ";
 const description = `Frequently asked questions about working with ${BRAND.name}, covering engagement models, stack, process, performance, and accessibility.`;
@@ -21,7 +22,7 @@ export const metadata: Metadata = {
     siteName: BRAND.name,
     images: [
       {
-        url: BRAND.ogImage,
+        url: ogImagePath("faq"),
         width: 1200,
         height: 630,
         alt: `${BRAND.name} - ${title}`,
@@ -32,7 +33,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${BRAND.name} | ${title}`,
     description,
-    images: [BRAND.ogImage],
+    images: [ogImagePath("faq")],
     creator: BRAND.socials.twitter.username,
   },
 };
