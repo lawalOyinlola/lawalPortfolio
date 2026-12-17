@@ -4,7 +4,9 @@ platform: linkedin
 series: SigKollect build log
 part: 14
 companion_to: none
-status: draft
+status: posted
+posted_url: https://lnkd.in/p/eB4McvME
+posted_date: 2026-12-17
 ---
 
 # LinkedIn: SigKollect build log, part 14
@@ -31,6 +33,16 @@ Next: what a mover keeps from the old job.
 #CyberSecurity #IAM #IdentityGovernance #Keycloak #SigKollectBuildLog
 ```
 
+## First comment (links)
+
+Post straight after the post goes live. Both links were live on 2026-12-17.
+
+```text
+Lab 3 in full, if you want to go through it:
+The step-by-step guide: https://lawaloyinlola.com/security/labs/sigkollect-joiners-movers-leavers
+The case study: https://github.com/lawalOyinlola/cybersecurity-portfolio/tree/main/labs/sigkollect-iam
+```
+
 ## Page descriptions (the record; alt text for the image fallback)
 
 Page 1, `lost-property.png`:
@@ -52,7 +64,7 @@ Headline: "The run that found it. The apply run: three changes made, one HR row 
 
 ## Related
 
-- Earlier: [Part 13](../sigkollect-build-log-13/post.md)
+- Earlier: [the lab 1 pack](../sigkollect-lab-1-pack/post.md); before it, [Part 13](../sigkollect-build-log-13/post.md)
 - Next: part 15, what a mover keeps (link added when it is posted)
 
 ## Claims
