@@ -9,7 +9,9 @@ status: draft
 
 # LinkedIn: SigKollect build log, part 19
 
-Image: not made yet. Suggested: a terminal screenshot of the refusal, taken with a made-up user so
+Post as a document (carousel): upload `carousel.pdf` (2 pages: the side door, then one switch). Fallback: a two-image post with `side-door.png` and `one-switch.png` (both 2160×2700, 4:5 portrait). LinkedIn takes only a title for a document, no alt text; the page descriptions below are the record and serve as alt text for the image fallback. Images: SVG sources here, made by `tasks/linkedin-cards-1420.py`; render each SVG to PNG with headless Chrome (same command as part 1), then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-19 "SigKollect log 19: The front door had a passkey." side-door one-switch`. Next in the series: part 20, one rule that tells two people with the same role apart.
+
+Optional page 3, not made yet: a terminal screenshot of the refusal, taken with a made-up user so
 no real password appears:
 
 ```bash
@@ -19,7 +21,8 @@ curl -s -d grant_type=password -d client_id=admin-cli -d username=nobody -d pass
 
 Expected: `{"error":"unauthorized_client","error_description":"Client not allowed for direct access grants"}`.
 Check that the reply is that error and not `invalid_grant` before using it. Crop the prompt line.
-Next in the series: part 20, one rule that tells two people with the same role apart.
+
+Document title (58 characters at most; it is also the PDF's own title): **SigKollect log 19: The front door had a passkey.**
 
 ## Copy this
 
@@ -37,8 +40,19 @@ Next: one rule that tells two people with the same role apart.
 #CyberSecurity #IAM #Keycloak #MFA #SigKollectBuildLog
 ```
 
+## Page descriptions (the record; alt text for the image fallback)
+
+Page 1, `side-door.png`:
+
+Headline: "The front door had a passkey. The built-in admin-cli client was a side door." An indigo wall with two doors. The large one, labelled ADMIN CONSOLE, is closed, with a brass fingerprint plate and "passkey · 10-minute check" under it. The small one, labelled admin-cli, stands open on a lit doorway with a sign reading "password only", and "nothing in the lab used it" under it. Caption: "It handed out tokens for a password alone. One switch closed it: direct access grants off." Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 19.
+
+Page 2, `one-switch.png`:
+
+Headline: "One switch. Direct access grants, on Keycloak's built-in admin-cli client." Two panels. Before, direct access grants on: a username and password returned a token; no code from anyone who had not set one up; no passkey, no 10-minute check. After, direct access grants off: the same request gets unauthorized_client, "Client not allowed for direct access grants". Under them: "Found by an automated code reviewer on the pull request. Nothing in the lab used the client, which made it easy to miss." Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 19.
+
 ## Notes
 
+- Images (2026-12-17): page 1 is an object metaphor (a guarded front door and an open side door); page 2 is a before-and-after summary drawn from the post's own claims, not a screenshot. The terminal screenshot described above can go in as page 3 when taken.
 - Drafted 2026-12-08 in LinkedIn mode (conversational-writing), with the humanizer pass. One
   finding: a default client bypassed two controls that had passed their own tests.
 - Who found it: CodeRabbit's review of cybersecurity-portfolio #43 and the lab page. The series
