@@ -1,0 +1,43 @@
+<svg viewBox="0 0 1080 1350" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+<defs><radialGradient id="g" cx="0.3" cy="0.25" r="0.9"><stop offset="0" stop-color="#1c4545"/><stop offset="1" stop-color="#0e2424"/></radialGradient></defs>
+<rect width="1080" height="1350" fill="url(#g)"/>
+<text x="90" y="130" font-family="Georgia, Times New Roman, serif" font-size="54" font-weight="700" fill="#f1ead6" text-anchor="start" >Disabled, never deleted.</text>
+<text x="90" y="196" font-family="Georgia, Times New Roman, serif" font-size="40" font-weight="400" fill="#c8d6d2" text-anchor="start" >A deleted account leaves its log</text>
+<text x="90" y="246" font-family="Georgia, Times New Roman, serif" font-size="40" font-weight="400" fill="#c8d6d2" text-anchor="start" >pointing at an ID with no name.</text>
+<g transform="rotate(-5 360.0 720.0)">
+<rect x="152" y="414" width="440" height="640" rx="22" fill="#000" opacity="0.28"/>
+<rect x="140" y="400" width="440" height="640" rx="22" fill="#e8d6a4" stroke="#b8975a" stroke-width="3"/>
+<path d="M 140 422 a 22 22 0 0 1 22 -22 h 396 a 22 22 0 0 1 22 22 v 108 h -440 z" fill="#2d6b6b"/>
+<rect x="310.0" y="426" width="100" height="18" rx="9" fill="#0e2424"/>
+<text x="360.0" y="500" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="28" font-weight="700" fill="#f1ead6" text-anchor="middle" letter-spacing="3">SIGKOLLECT STAFF</text>
+<rect x="280.0" y="560" width="160" height="180" rx="10" fill="#d6c38d" stroke="#b8975a" stroke-width="2"/>
+<circle cx="360.0" cy="630" r="40" fill="#b8975a"/>
+<path d="M 294.0 740 q 66 -100 132 0 z" fill="#b8975a"/>
+<text x="190" y="785" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="26" font-weight="400" fill="#6b5a35" text-anchor="start" >employee</text>
+<text x="340" y="785" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="28" font-weight="700" fill="#1f2421" text-anchor="start" >SK-0027</text>
+<text x="190" y="839" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="26" font-weight="400" fill="#6b5a35" text-anchor="start" >status</text>
+<text x="340" y="839" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="28" font-weight="700" fill="#1f2421" text-anchor="start" >left</text>
+<text x="190" y="893" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="26" font-weight="400" fill="#6b5a35" text-anchor="start" >account</text>
+<text x="340" y="893" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="28" font-weight="700" fill="#1f2421" text-anchor="start" >disabled</text>
+<g transform="rotate(-8 360.0 980)" opacity="0.92"><rect x="196.8" y="938.2" width="326.4" height="66.0" rx="6" fill="none" stroke="#a8322d" stroke-width="7"/><text x="362.5" y="988.8" font-family="Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#a8322d" text-anchor="middle" letter-spacing="5">DISABLED</text></g>
+</g>
+<rect x="680" y="640" width="280" height="190" rx="14" fill="#2b3a3a" stroke="#4d6363" stroke-width="3"/>
+<rect x="710" y="666" width="220" height="14" rx="7" fill="#0e2424"/>
+<circle cx="920" cy="790" r="9" fill="#a8322d"/>
+<rect x="700" y="830" width="240" height="180" fill="#223030"/>
+<rect x="726" y="830" width="16" height="120" fill="#e8d6a4" opacity="0.85"/>
+<rect x="756" y="830" width="16" height="157" fill="#e8d6a4" opacity="0.85"/>
+<rect x="786" y="830" width="16" height="134" fill="#e8d6a4" opacity="0.85"/>
+<rect x="816" y="830" width="16" height="171" fill="#e8d6a4" opacity="0.85"/>
+<rect x="846" y="830" width="16" height="148" fill="#e8d6a4" opacity="0.85"/>
+<rect x="876" y="830" width="16" height="125" fill="#e8d6a4" opacity="0.85"/>
+<rect x="906" y="830" width="16" height="162" fill="#e8d6a4" opacity="0.85"/>
+<circle cx="820" cy="820" r="190" fill="none" stroke="#a8322d" stroke-width="16" opacity="0.92"/>
+<line x1="686" y1="686" x2="954" y2="954" stroke="#a8322d" stroke-width="16" opacity="0.92"/>
+<text x="820" y="590" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="30" font-weight="700" fill="#f1ead6" text-anchor="middle" >not deleted</text>
+<text x="90" y="1225" font-family="Georgia, Times New Roman, serif" font-size="28" font-weight="400" fill="#c8d6d2" text-anchor="start" font-style="italic">Kept until the log retention period ends, so every change</text>
+<text x="90" y="1262" font-family="Georgia, Times New Roman, serif" font-size="28" font-weight="400" fill="#c8d6d2" text-anchor="start" font-style="italic">it made still points at a person.</text>
+<text x="90" y="1306" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="400" fill="#9fb5b0" text-anchor="start" >Lawal Oyinlola ·</text>
+<g aria-label="IAM LAWAL LTD" role="img"><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(282.1 1306)">I</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(294.3 1306)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(306.5 1306)">M</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(330.9 1306) scale(-1 1)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(343.1 1306)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(355.3 1306)">W</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(367.5 1306)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(379.7 1306) scale(-1 1)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(404.1 1306)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(416.3 1306)">T</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(428.5 1306)">D</text></g>
+<text x="990" y="1306" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="16" font-weight="400" fill="#9fb5b0" text-anchor="end" >SigKollect build log · Part 16</text>
+</svg>
