@@ -9,10 +9,9 @@ status: draft
 
 # LinkedIn: SigKollect build log, part 20
 
-Post with two images, in this order: `1-hauwa-permit.png` (Keycloak's Evaluate tab: both policies
-vote PERMIT, decision Permit) and `2-shadrach-deny.png` (the same check for Shadrach: "employees
-only" votes DENY, the role policy PERMIT, decision Deny under Unanimous). Both are real screenshots
-from the lab evidence. Last part of lab 3.
+Post as a document (carousel): upload `carousel.pdf` (3 pages: two lanyards, then Hauwa permitted, then Shadrach denied). Fallback: a three-image post with `two-lanyards.png`, `hauwa-permit.png` and `shadrach-deny.png` (all 2160×2700, 4:5 portrait). LinkedIn takes only a title for a document, no alt text; the page descriptions below are the record and serve as alt text for the image fallback. Images: SVG sources here, made by `tasks/linkedin-cards-1420.py` (pages 2 and 3 frame the two screenshots); render each SVG to PNG with headless Chrome (same command as part 1), then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-20 "SigKollect log 20: Same role, different answer." two-lanyards hauwa-permit shadrach-deny`. Last part of lab 3.
+
+Document title (58 characters at most; it is also the PDF's own title): **SigKollect log 20: Same role, different answer.**
 
 ## Copy this
 
@@ -38,8 +37,23 @@ The step-by-step guide: https://lawaloyinlola.com/security/labs/sigkollect-privi
 The case study, tools and playbook: https://github.com/lawalOyinlola/cybersecurity-portfolio/tree/main/labs/sigkollect-iam
 ```
 
+## Page descriptions (the record; alt text for the image fallback)
+
+Page 1, `two-lanyards.png`:
+
+Headline: "Same role. Different answer. One rule tells a contractor apart from an employee." Two SigKollect lanyard badges, both "support agent", both asking "read customer records?". Hauwa's badge has an EMPLOYEE band and a green "PERMIT" stamp. Shadrach's has a striped CONTRACTOR band and a red "DENY" stamp. Caption: "Both hold the support agent role. The employment type comes from the HR file, and every policy must agree." Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 20.
+
+Page 2, `hauwa-permit.png`:
+
+Headline: "Hauwa: permitted. Keycloak's Evaluate tab: both policies vote PERMIT." Below it, the screenshot `1-hauwa-permit.png`: client customer-data-api, Authorization, Evaluate; customer records with scope read, overall result Permit; permission "read customer records", decision strategy Unanimous; "employees only" voted to PERMIT, "customer operations roles" voted to PERMIT. Two notes: customer operations roles, PERMIT, she holds the support agent role; employees only, PERMIT, her employment type is employee. Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 20.
+
+Page 3, `shadrach-deny.png`:
+
+Headline: "Shadrach: denied. The same check. Under Unanimous, one DENY decides." Below it, the screenshot `2-shadrach-deny.png`: the same evaluation, overall result Deny, denied scope read; "employees only" voted to DENY, "customer operations roles" voted to PERMIT. Two notes: employees only, DENY, his employment type is contractor; customer operations roles, PERMIT, but on its own that is not enough. Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 20.
+
 ## Notes
 
+- Images (2026-12-17): page 1 is an object metaphor (two identical lanyards, one with a contractor stripe); pages 2 and 3 are the two real Evaluate screenshots.
 - Drafted 2026-12-08 in LinkedIn mode (conversational-writing), with the humanizer pass. One
   finding: the same role gives different access once one attribute decides.
 - The people are fictional SigKollect staff from the lab's HR file.

@@ -9,7 +9,9 @@ status: draft
 
 # LinkedIn: SigKollect build log, part 16
 
-Post with one image: `jml-rules.png` (2400×1350, 16:9): the lab's "one HR row, five rules" diagram with SK-0042 stamped LEAVER. Post after the lab 3 page is live. Next in the series: part 17, the review that removed something.
+Post as a document (carousel): upload `carousel.pdf` (2 pages: the disabled badge, then first match wins). Fallback: a two-image post with `disabled-badge.png` and `first-match.png` (both 2160×2700, 4:5 portrait). LinkedIn takes only a title for a document, no alt text; the page descriptions below are the record and serve as alt text for the image fallback. Images: SVG sources here, made by `tasks/linkedin-cards-1420.py` (page 2 frames `jml-rules.png`); render each SVG to PNG with headless Chrome (same command as part 1), then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-16 "SigKollect log 16: Disabled, never deleted." disabled-badge first-match`. Post after the lab 3 page is live. Next in the series: part 17, the review that removed something.
+
+Document title (58 characters at most; it is also the PDF's own title): **SigKollect log 16: Disabled, never deleted.**
 
 ## Copy this
 
@@ -29,8 +31,19 @@ Next: the access review that removed something.
 #CyberSecurity #IAM #IdentityGovernance #Offboarding #SigKollectBuildLog
 ```
 
+## Page descriptions (the record; alt text for the image fallback)
+
+Page 1, `disabled-badge.png`:
+
+Headline: "Disabled, never deleted. A deleted account leaves its log pointing at an ID with no name." A SigKollect staff badge with a photo outline reads: employee SK-0027, status left, account disabled, with a red "DISABLED" stamp. Beside it, a paper shredder crossed out with a red no sign, labelled "not deleted". Caption: "Kept until the log retention period ends, so every change it made still points at a person." Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 16.
+
+Page 2, `first-match.png`:
+
+Headline: "First match wins. How jml.py decides what an account should look like today." Below it, the lab diagram "One HR row, five rules, first match wins": the HR row for SK-0042 (end date 2026-11-28 passed, status still active) stamped LEAVER, matching rule 2, "end_date has passed". The five rules: status is left; end_date has passed; status is suspended; start_date is after today; anything else. Three notes follow: status is left, disable today for a dismissal that cannot wait; end date has passed, disable even when status says active and flag HR; start date after today, no account before the first working day. Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 16.
+
 ## Notes
 
+- Images (2026-12-17): page 1 is an object metaphor (a staff badge stamped DISABLED next to a crossed-out shredder); page 2 is the evidence, the five-rule diagram. SK-0027 is on the badge because it is the leaver the 2 December run disabled; SK-0042 (the end-date case) had no account made.
 - Drafted 2026-12-03 in LinkedIn mode (conversational-writing), with the humanizer pass. Lab 3 posts
   are about joiners, movers and leavers concepts, one per post, at Lawal's request.
 - "An ID nobody can put a name to" is an inference: Keycloak admin events record the acting user's ID, and a deleted user's ID no longer resolves. Not tested.

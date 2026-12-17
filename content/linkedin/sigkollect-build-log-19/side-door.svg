@@ -1,0 +1,36 @@
+<svg viewBox="0 0 1080 1350" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+<defs><radialGradient id="g" cx="0.3" cy="0.25" r="0.9"><stop offset="0" stop-color="#2b2d6e"/><stop offset="1" stop-color="#13143a"/></radialGradient></defs>
+<rect width="1080" height="1350" fill="url(#g)"/>
+<text x="90" y="130" font-family="Georgia, Times New Roman, serif" font-size="54" font-weight="700" fill="#f1ead6" text-anchor="start" >The front door had a passkey.</text>
+<text x="90" y="196" font-family="Georgia, Times New Roman, serif" font-size="40" font-weight="400" fill="#c9cbe6" text-anchor="start" >The built-in admin-cli client</text>
+<text x="90" y="246" font-family="Georgia, Times New Roman, serif" font-size="40" font-weight="400" fill="#c9cbe6" text-anchor="start" >was a side door.</text>
+<defs><linearGradient id="light" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6e3a6"/><stop offset="1" stop-color="#c9a24a"/></linearGradient></defs>
+<rect x="60" y="360" width="960" height="690" fill="#1d1f4d"/>
+<rect x="60" y="1050" width="960" height="12" fill="#2a2b63"/>
+<text x="340.0" y="430" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="30" font-weight="700" fill="#f1ead6" text-anchor="middle" letter-spacing="3">ADMIN CONSOLE</text>
+<rect x="130" y="460" width="420" height="590" fill="#2a2b63"/>
+<rect x="150" y="480" width="380" height="570" fill="#3a3c86" stroke="#24255a" stroke-width="4"/>
+<rect x="180" y="510" width="320" height="220" fill="none" stroke="#2a2b63" stroke-width="4"/>
+<rect x="180" y="780" width="320" height="240" fill="none" stroke="#2a2b63" stroke-width="4"/>
+<rect x="410" y="690" width="96" height="130" rx="12" fill="#c9a24a" stroke="#8a6b26" stroke-width="4"/>
+<path d="M 448 766 a 10 14 0 0 1 20 0" fill="none" stroke="#13143a" stroke-width="3"/>
+<path d="M 440 766 a 18 22 0 0 1 36 0" fill="none" stroke="#13143a" stroke-width="3"/>
+<path d="M 432 766 a 26 30 0 0 1 52 0" fill="none" stroke="#13143a" stroke-width="3"/>
+<path d="M 424 766 a 34 38 0 0 1 68 0" fill="none" stroke="#13143a" stroke-width="3"/>
+<text x="340.0" y="1090" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="22" font-weight="400" fill="#c9cbe6" text-anchor="middle" >passkey · 10-minute check</text>
+<text x="810.0" y="620" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="30" font-weight="700" fill="#c9a24a" text-anchor="middle" >admin-cli</text>
+<rect x="686" y="650" width="248" height="400" fill="#2a2b63"/>
+<rect x="700" y="664" width="220" height="386" fill="url(#light)"/>
+<polygon points="920,664 990,644 990,1072 920,1050" fill="#3a3c86" stroke="#24255a" stroke-width="4"/>
+<g transform="rotate(-4 810.0 830)">
+<rect x="710" y="780" width="200" height="96" rx="8" fill="#f1ead6" stroke="#23224f" stroke-width="4"/>
+<text x="810.0" y="820" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="26" font-weight="700" fill="#a8322d" text-anchor="middle" >password</text>
+<text x="810.0" y="854" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="26" font-weight="700" fill="#a8322d" text-anchor="middle" >only</text>
+</g>
+<text x="810.0" y="1090" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="22" font-weight="400" fill="#c9cbe6" text-anchor="middle" >nothing in the lab used it</text>
+<text x="90" y="1225" font-family="Georgia, Times New Roman, serif" font-size="28" font-weight="400" fill="#c9cbe6" text-anchor="start" font-style="italic">It handed out tokens for a password alone. One switch closed it:</text>
+<text x="90" y="1262" font-family="Georgia, Times New Roman, serif" font-size="28" font-weight="400" fill="#c9cbe6" text-anchor="start" font-style="italic">direct access grants off.</text>
+<text x="90" y="1306" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="400" fill="#a9acd0" text-anchor="start" >Lawal Oyinlola ·</text>
+<g aria-label="IAM LAWAL LTD" role="img"><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(282.1 1306)">I</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(294.3 1306)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(306.5 1306)">M</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(330.9 1306) scale(-1 1)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(343.1 1306)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(355.3 1306)">W</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(367.5 1306)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(379.7 1306) scale(-1 1)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(404.1 1306)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(416.3 1306)">T</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(428.5 1306)">D</text></g>
+<text x="990" y="1306" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="16" font-weight="400" fill="#a9acd0" text-anchor="end" >SigKollect build log · Part 19</text>
+</svg>

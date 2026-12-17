@@ -78,7 +78,7 @@ Headline: "Three decisions for the board. Approve 24 actions. Accept 11 risks. B
 ## Related
 
 - Earlier: [Part 12, the insurance cost test](../sigkollect-build-log-12/post.md)
-- Next: [the lab 1 pack](../sigkollect-lab-1-pack/post.md); then Part 14, lab 3
+- Next: [the lab 1 pack](../sigkollect-lab-1-pack/post.md); then [Part 14, the HR file decides](../sigkollect-build-log-14/post.md)
 
 ## Claims
 

@@ -1,0 +1,34 @@
+<svg viewBox="0 0 1080 1350" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+<defs><radialGradient id="g" cx="0.3" cy="0.25" r="0.9"><stop offset="0" stop-color="#2b2d6e"/><stop offset="1" stop-color="#13143a"/></radialGradient></defs>
+<rect width="1080" height="1350" fill="url(#g)"/>
+<text x="90" y="130" font-family="Georgia, Times New Roman, serif" font-size="54" font-weight="700" fill="#f1ead6" text-anchor="start" >The 10-minute limit did nothing.</text>
+<text x="90" y="196" font-family="Georgia, Times New Roman, serif" font-size="40" font-weight="400" fill="#c9cbe6" text-anchor="start" >The realm's session signed</text>
+<text x="90" y="246" font-family="Georgia, Times New Roman, serif" font-size="40" font-weight="400" fill="#c9cbe6" text-anchor="start" >the console back in.</text>
+<defs><linearGradient id="light" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6e3a6"/><stop offset="1" stop-color="#c9a24a"/></linearGradient></defs>
+<rect x="324" y="374" width="452" height="686" fill="#2a2b63"/>
+<rect x="350" y="400" width="400" height="660" fill="url(#light)"/>
+<polygon points="350,400 200,360 200,1100 350,1060" fill="#3a3c86" stroke="#24255a" stroke-width="4"/>
+<polygon points="228,410 324,434 324,700 228,690" fill="none" stroke="#2a2b63" stroke-width="4"/>
+<polygon points="228,780 324,780 324,1080 228,1100" fill="none" stroke="#2a2b63" stroke-width="4"/>
+<circle cx="238" cy="750" r="12" fill="#c9a24a" stroke="#8a6b26" stroke-width="3"/>
+<line x1="460" y1="400" x2="470" y2="550" stroke="#2a2b63" stroke-width="4"/>
+<line x1="640" y1="400" x2="630" y2="550" stroke="#2a2b63" stroke-width="4"/>
+<g transform="rotate(-3 550.0 630)">
+<rect x="380" y="550" width="340" height="170" rx="10" fill="#f1ead6" stroke="#23224f" stroke-width="5"/>
+<text x="550.0" y="615" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#a8322d" text-anchor="middle" letter-spacing="4">SESSION</text>
+<text x="550.0" y="662" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#a8322d" text-anchor="middle" letter-spacing="4">EXPIRED</text>
+<text x="550.0" y="700" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="22" font-weight="700" fill="#23224f" text-anchor="middle" >idle limit: 10 min</text>
+</g>
+<line x1="776" y1="780" x2="820" y2="840" stroke="#f1ead6" stroke-width="4"/>
+<g transform="rotate(8 890 900)">
+<rect x="790" y="840" width="250" height="120" rx="14" fill="#c9a24a" stroke="#8a6b26" stroke-width="4"/>
+<circle cx="820" cy="870" r="10" fill="#13143a"/>
+<text x="915" y="905" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="24" font-weight="700" fill="#13143a" text-anchor="middle" >realm session</text>
+<text x="915" y="940" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="24" font-weight="700" fill="#13143a" text-anchor="middle" >30 min left</text>
+</g>
+<text x="90" y="1225" font-family="Georgia, Times New Roman, serif" font-size="28" font-weight="400" fill="#c9cbe6" text-anchor="start" font-style="italic">The console's own session ended. The realm's had time left,</text>
+<text x="90" y="1262" font-family="Georgia, Times New Roman, serif" font-size="28" font-weight="400" fill="#c9cbe6" text-anchor="start" font-style="italic">and the cookie step used it to sign back in without a prompt.</text>
+<text x="90" y="1306" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="400" fill="#a9acd0" text-anchor="start" >Lawal Oyinlola ·</text>
+<g aria-label="IAM LAWAL LTD" role="img"><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(282.1 1306)">I</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(294.3 1306)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(306.5 1306)">M</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(330.9 1306) scale(-1 1)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(343.1 1306)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(355.3 1306)">W</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(367.5 1306)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(379.7 1306) scale(-1 1)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(404.1 1306)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(416.3 1306)">T</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(428.5 1306)">D</text></g>
+<text x="990" y="1306" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="16" font-weight="400" fill="#a9acd0" text-anchor="end" >SigKollect build log · Part 18</text>
+</svg>

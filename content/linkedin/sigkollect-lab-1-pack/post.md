@@ -67,7 +67,7 @@ The case study, with all eight mistakes: https://github.com/lawalOyinlola/cybers
 - Part 10, the last lab 1 part: `../sigkollect-build-log-10/post.md`
 - Part 11, lab 2 begins: `../sigkollect-build-log-11/post.md`
 - Previous: [Part 13, the risk nobody listed](../sigkollect-build-log-13/post.md)
-- Next: Part 14, lab 3: `../sigkollect-build-log-14/post.md` (link added when it is posted)
+- Next: [Part 14, the HR file decides](../sigkollect-build-log-14/post.md)
 
 ## Claims
 
