@@ -9,7 +9,9 @@ status: draft
 
 # LinkedIn: SigKollect build log, part 18
 
-Post with one image: `console-sign-in.png` (2400×1350, 16:9): the lab's "three tries at a 10-minute admin console" diagram (shared flow, no Cookie step, step-up). Post after part 17. Next in the series: part 19, the built-in client that skipped all of this.
+Post as a document (carousel): upload `carousel.pdf` (2 pages: the open door, then three tries). Fallback: a two-image post with `session-expired.png` and `three-tries.png` (both 2160×2700, 4:5 portrait). LinkedIn takes only a title for a document, no alt text; the page descriptions below are the record and serve as alt text for the image fallback. Images: SVG sources here, made by `tasks/linkedin-cards-1420.py` (page 2 frames `console-sign-in.png`); render each SVG to PNG with headless Chrome (same command as part 1), then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-18 "SigKollect log 18: The 10-minute limit did nothing." session-expired three-tries`. Post after part 17. Next in the series: part 19, the built-in client that skipped all of this.
+
+Document title (58 characters at most; it is also the PDF's own title): **SigKollect log 18: The 10-minute limit did nothing.**
 
 ## Copy this
 
@@ -35,8 +37,19 @@ The step-by-step guide: https://lawaloyinlola.com/security/labs/sigkollect-privi
 The case study, tools and playbook: https://github.com/lawalOyinlola/cybersecurity-portfolio/tree/main/labs/sigkollect-iam
 ```
 
+## Page descriptions (the record; alt text for the image fallback)
+
+Page 1, `session-expired.png`:
+
+Headline: "The 10-minute limit did nothing. The realm's session signed the console back in." An indigo door stands open on a lit doorway. A sign hangs in the doorway: "SESSION EXPIRED, idle limit: 10 min". A brass tag hanging by the door frame reads "realm session, 30 min left". Caption: "The console's own session ended. The realm's had time left, and the cookie step used it to sign back in without a prompt." Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 18.
+
+Page 2, `three-tries.png`:
+
+Headline: "Three tries. Keycloak 26.8.2: the realm idles out after 30 minutes, the console after 10." Below it, the lab diagram "Three tries at a 10-minute admin console": 1, shared flow, page refreshed with no password and no code; 2, no Cookie step, asked on every reload and new tab; 3, step-up with max age, six reloads in 5 minutes with no prompt, idle 13 minutes gave the password page. Three notes follow, one per try. Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 18.
+
 ## Notes
 
+- Images (2026-12-17): page 1 is an object metaphor (an open door under a SESSION EXPIRED sign, the realm session's key tag still hanging); page 2 is the evidence, the three-tries diagram. Parts 18 to 20 use the privileged access palette (indigo and brass).
 - Drafted 2026-12-08 in LinkedIn mode (conversational-writing), with the humanizer pass. One
   finding: a saved session limit that a second, longer session undid.
 - Opens milestone 2 of lab 3. Part 14 already said what SigKollect is, so this part names it only.
