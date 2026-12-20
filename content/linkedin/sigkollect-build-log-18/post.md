@@ -54,8 +54,10 @@ Headline: "Three tries. Keycloak 26.8.2: the realm idles out after 30 minutes, t
   finding: a saved session limit that a second, longer session undid.
 - Opens milestone 2 of lab 3. Part 14 already said what SigKollect is, so this part names it only.
 - Held back: the passkey that replaced the code (it would be a second finding), and the reload
-  count. The lab page body says six reloads within ten minutes while its diagram and alt text say
-  within five; check the LOGIN events and fix the page before quoting a number.
+  count. The count is checked (2026-12-17): the saved LOGIN events for `security-admin-console` show
+  one sign-in at 14:36:52 on 2026-12-07, just after the step-up flow was bound to the console,
+  then six more in the same session by 14:41:35, within five minutes. The lab page body said "within
+  ten minutes" and now says five, as the diagram, its alt text and page 2 above do.
 
 ## Related
 

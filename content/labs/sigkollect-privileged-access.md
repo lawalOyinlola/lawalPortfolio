@@ -234,7 +234,7 @@ idle limit it was meant to enforce.
 The fix that stayed uses Keycloak's step-up mechanism. The console's flow keeps the Cookie step and
 adds two levels of authentication: level 1 is the password and level 2 the second factor, each valid
 for 600 seconds. The console asks for level 2 by default. Its sign-in log showed six reloads within
-ten minutes, some two seconds apart, with no form shown. After the console sat idle for 13 minutes,
+five minutes, some two seconds apart, with no form shown. After the console sat idle for 13 minutes,
 well inside the realm's 30, a reload went to the password page.
 
 A page asks for its level in the address, and Keycloak's guide warns that anyone can edit that

@@ -65,7 +65,7 @@ Headline: "The run that found it. The apply run: three changes made, one HR row 
 ## Related
 
 - Earlier: [the lab 1 pack](../sigkollect-lab-1-pack/post.md); before it, [Part 13](../sigkollect-build-log-13/post.md)
-- Next: part 15, what a mover keeps (link added when it is posted)
+- Next: [Part 15, what a mover keeps](../sigkollect-build-log-15/post.md)
 
 ## Claims
 
