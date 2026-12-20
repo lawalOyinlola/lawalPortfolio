@@ -34,11 +34,11 @@ Rules for every part:
 | 13 | The risk nobody listed | 17 risks and none about the checkout going down; R-18; the board paper's three decisions; lab 2 published | Carousel: a "closed" sign, the threat-source tally, then board paper page 1 | D-84 to D-88, the board paper | Posted 2026-12-12 |
 | — | Lab 1 pack (standalone document post) | The training exception that covered every new joiner; one of eight mistakes the reviews caught; the 44-page pack attached | The pack PDF itself | D-48, case study "What I got wrong and fixed" | Posted 2026-12-15, `sigkollect-lab-1-pack/`; part 13's teaser points to it; its own teaser points to part 14 |
 | 14 | The HR file decides (lab 3) | One hand-made admin account the script could never remove; orphans are reported, not guessed | Lab 3 cover | D-93, D-94, D-100 | Posted 2026-12-17 |
-| 15 | What a mover keeps | Privilege creep: the script removes the old role as well as adding the new | The mover run, cropped | D-93, f030230 | Drafted 2026-12-03 |
+| 15 | What a mover keeps | Privilege creep: the script removes the old role as well as adding the new | The mover run, cropped | D-93, f030230 | Posted 2026-12-18 |
 | 16 | Disabled, not deleted | Leavers disabled, end of the last day, the safer column wins; joiners get no account before day one | The five-rules diagram | D-93 | Drafted 2026-12-03 |
 | 17 | The review that removed something | 2 of 38 removed, one a request-and-approve pair; two removal paths. Lab 3 milestone 1 published | The review loop diagram | D-99, D-100 | Drafted 2026-12-03 |
 | 18 | The 10-minute limit that did nothing (lab 3 milestone 2) | Saved, shown, and undone by the 30-minute SSO session; the step-up fix; 13 idle minutes to the password page | The lab's console sign-in diagram | D-112 to D-114 | Drafted 2026-12-08 |
-| 19 | The built-in client that skipped MFA | admin-cli took a password and returned a token around MFA and the passkey; one switch, unauthorized_client | Terminal screenshot of the refusal (to take) | D-121 | Drafted 2026-12-08 |
+| 19 | The built-in client that skipped MFA | admin-cli took a password and returned a token around MFA and the passkey; one switch, unauthorized_client | Carousel: the side door, one switch, then the terminal screenshot of the refusal (taken 2026-12-17) | D-121 | Drafted 2026-12-08 |
 | 20 | Same role, different access | Hauwa and Shadrach share a role; the attribute rule refuses the contractor; the default permission allowed everything. Lab 3 done | Evaluate screenshots: permit, then deny | D-116 | Drafted 2026-12-08 |
 
 Earlier numbering (before 2026-12-03): parts 13 to 18 covered lab 2. The old open choices (merge 8 and
