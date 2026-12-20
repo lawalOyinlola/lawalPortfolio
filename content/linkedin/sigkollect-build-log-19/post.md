@@ -9,18 +9,18 @@ status: draft
 
 # LinkedIn: SigKollect build log, part 19
 
-Post as a document (carousel): upload `carousel.pdf` (2 pages: the side door, then one switch). Fallback: a two-image post with `side-door.png` and `one-switch.png` (both 2160×2700, 4:5 portrait). LinkedIn takes only a title for a document, no alt text; the page descriptions below are the record and serve as alt text for the image fallback. Images: SVG sources here, made by `tasks/linkedin-cards-1420.py`; render each SVG to PNG with headless Chrome (same command as part 1), then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-19 "SigKollect log 19: The front door had a passkey." side-door one-switch`. Next in the series: part 20, one rule that tells two people with the same role apart.
+Post as a document (carousel): upload `carousel.pdf` (3 pages: the side door, one switch, then the refusal in the terminal). Fallback: a three-image post with `side-door.png`, `one-switch.png` and `the-refusal.png` (all 2160×2700, 4:5 portrait). LinkedIn takes only a title for a document, no alt text; the page descriptions below are the record and serve as alt text for the image fallback. Images: SVG sources here, made by `tasks/linkedin-cards-1420.py` (page 3 frames `admin-cli-refusal.png`, Lawal's terminal screenshot); render each SVG to PNG with headless Chrome (same command as part 1), then `python3 tasks/linkedin-carousel.py content/linkedin/sigkollect-build-log-19 "SigKollect log 19: The front door had a passkey." side-door one-switch the-refusal`. Next in the series: part 20, one rule that tells two people with the same role apart.
 
-Optional page 3, not made yet: a terminal screenshot of the refusal, taken with a made-up user so
-no real password appears:
+Page 3 is Lawal's terminal screenshot of the refusal (2026-12-17), taken with a made-up user so no
+real password appears, after a plain `$` prompt:
 
 ```bash
-curl -s -d grant_type=password -d client_id=admin-cli -d username=nobody -d password=x \
-  http://127.0.0.1:8080/realms/sigkollect/protocol/openid-connect/token
+PROMPT='$ ' && clear
+curl -s -w '\nHTTP %{http_code}\n' -d grant_type=password -d client_id=admin-cli -d username=nobody -d password=x http://127.0.0.1:8080/realms/sigkollect/protocol/openid-connect/token
 ```
 
-Expected: `{"error":"unauthorized_client","error_description":"Client not allowed for direct access grants"}`.
-Check that the reply is that error and not `invalid_grant` before using it. Crop the prompt line.
+The reply was `unauthorized_client`, not `invalid_grant`, with HTTP 400. Only cropped: the row above
+(the old prompt, with Lawal's email), the `PROMPT` line and the cursor line are outside the frame.
 
 Document title (58 characters at most; it is also the PDF's own title): **SigKollect log 19: The front door had a passkey.**
 
@@ -50,9 +50,13 @@ Page 2, `one-switch.png`:
 
 Headline: "One switch. Direct access grants, on Keycloak's built-in admin-cli client." Two panels. Before, direct access grants on: a username and password returned a token; no code from anyone who had not set one up; no passkey, no 10-minute check. After, direct access grants off: the same request gets unauthorized_client, "Client not allowed for direct access grants". Under them: "Found by an automated code reviewer on the pull request. Nothing in the lab used the client, which made it easy to miss." Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 19.
 
+Page 3, `the-refusal.png`:
+
+Headline: "The same request, now. admin-cli with direct access grants off." A terminal screenshot: curl -s -w with the HTTP code, -d grant_type=password -d client_id=admin-cli -d username=nobody -d password=x, to http://127.0.0.1:8080/realms/sigkollect/protocol/openid-connect/token. The reply: {"error":"unauthorized_client","error_description":"Client not allowed for direct access grants"}, then HTTP 400. Below, "The answer, larger": the error and HTTP 400 lines from the same screenshot, enlarged. Three notes follow: the request, a password sign-in to admin-cli; unauthorized_client, not invalid_grant, the client is refused, not the password; HTTP 400, the grant is off, so no username and password get a token. Caption: "Run on 17 December 2026 against the lab's Keycloak 26.8.2, with a made-up user, so no real password appears." Signed Lawal Oyinlola, IAM LAWAL LTD, SigKollect build log, Part 19.
+
 ## Notes
 
-- Images (2026-12-17): page 1 is an object metaphor (a guarded front door and an open side door); page 2 is a before-and-after summary drawn from the post's own claims, not a screenshot. The terminal screenshot described above can go in as page 3 when taken.
+- Images (2026-12-17): page 1 is an object metaphor (a guarded front door and an open side door); page 2 is a before-and-after summary drawn from the post's own claims, not a screenshot. Page 3 (added 2026-12-17) is the real terminal screenshot, cropped, not edited; the zoom is a second crop of the same file.
 - Drafted 2026-12-08 in LinkedIn mode (conversational-writing), with the humanizer pass. One
   finding: a default client bypassed two controls that had passed their own tests.
 - Who found it: CodeRabbit's review of cybersecurity-portfolio #43 and the lab page. The series
