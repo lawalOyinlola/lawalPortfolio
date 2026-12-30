@@ -4,7 +4,9 @@ platform: linkedin
 series: SigKollect build log
 part: 19
 companion_to: none
-status: draft
+status: posted
+posted_url: https://lnkd.in/p/enTzH5mm
+posted_date: 2026-12-22
 ---
 
 # LinkedIn: SigKollect build log, part 19
@@ -18,6 +20,8 @@ real password appears, after a plain `$` prompt:
 PROMPT='$ ' && clear
 curl -s -w '\nHTTP %{http_code}\n' -d grant_type=password -d client_id=admin-cli -d username=nobody -d password=x http://127.0.0.1:8080/realms/sigkollect/protocol/openid-connect/token
 ```
+
+`PROMPT` is zsh's prompt (macOS's default shell); in bash, set `PS1='$ '` instead.
 
 The reply was `unauthorized_client`, not `invalid_grant`, with HTTP 400. Only cropped: the row above
 (the old prompt, with Lawal's email), the `PROMPT` line and the cursor line are outside the frame.
