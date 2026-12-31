@@ -238,3 +238,6 @@ lab sends phishing and detects the click; this one reads the email before anyone
 design milestone 2 follows is argued in
 [Prompt injection is an authority problem](/blog/prompt-injection-is-an-authority-problem): the
 model never holds the authority to decide.
+
+The case study, with the findings and limits in one place, is in my
+[cybersecurity portfolio](https://github.com/lawalOyinlola/cybersecurity-portfolio/tree/main/labs/litir-triage).
