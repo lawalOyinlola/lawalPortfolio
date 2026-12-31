@@ -98,7 +98,8 @@ lab map they read as "planned" until a lab is published under their slug.
 flowchart TD
   subgraph AppSec
     C["CI/CD pipeline<br/>(build time)"] --> W["WAF<br/>(runtime)"]
-    W --> AA["AI assistant<br/>(injection, planned)"]
+    W --> LT["Litir Triage<br/>(hostile email)"]
+    LT --> AA["AI assistant<br/>(injection, planned)"]
   end
   subgraph Home
     F["Foundation<br/>UTM · network · Kali · server"] --> P["Pentest<br/>(offensive)"]
