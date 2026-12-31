@@ -38,7 +38,8 @@ its working instead of a bare score.
 Litir Triage reads a raw `.eml` file and returns a score out of 100, a label (clean, suspicious or
 phishing), every rule that fired with its reason, and every indicator defanged, so `paypal.com`
 comes out as `paypal[.]com` and nobody can click it by accident. The verdict comes from fixed
-rules, not a model: the same email gets the same answer every time. A read-only demo of the
+rules, not a model: offline, the same email gets the same answer every time, and with `--live`
+it changes only when a lookup answer does. A read-only demo of the
 triage screen is live at [litir.lawaloyinlola.com](https://litir.lawaloyinlola.com), loaded with
 54 analysed emails, and the code is public at
 [github.com/lawalOyinlola/litir-triage](https://github.com/lawalOyinlola/litir-triage).
@@ -189,8 +190,8 @@ the company on an address outside it. It is not built, and the 0 on the demo sta
 
 ## Run it yourself
 
-This takes about two minutes on macOS or Linux with [uv](https://docs.astral.sh/uv/) installed,
-and stays offline:
+This takes about two minutes on macOS or Linux with [uv](https://docs.astral.sh/uv/) installed.
+The clone and `uv sync` need the network; the analysis itself runs offline:
 
 ```bash
 git clone https://github.com/lawalOyinlola/litir-triage
