@@ -22,9 +22,10 @@ const NODE_H = 66;
 
 /** Presentational layout — tweak freely; edges recompute from these. */
 const POS: Record<string, { x: number; y: number }> = {
-  cicd: { x: 100, y: 94 },
-  waf: { x: 392, y: 94 },
-  aiapp: { x: 684, y: 94 },
+  cicd: { x: 46, y: 94 },
+  waf: { x: 278, y: 94 },
+  litir: { x: 510, y: 94 },
+  aiapp: { x: 742, y: 94 },
   foundation: { x: 242, y: 262 },
   pentest: { x: 70, y: 410 },
   detection: { x: 400, y: 410 },
