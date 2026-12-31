@@ -1,0 +1,49 @@
+<svg viewBox="0 0 1080 1350" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+<defs><radialGradient id="g" cx="0.3" cy="0.2" r="0.9"><stop offset="0" stop-color="#22303d"/><stop offset="1" stop-color="#11161d"/></radialGradient></defs>
+<rect width="1080" height="1350" fill="url(#g)"/>
+<text x="90" y="130" font-family="Georgia, Times New Roman, serif" font-size="54" font-weight="700" fill="#f1ead6" text-anchor="start" >One tag got through the CSP.</text>
+<text x="90" y="196" font-family="Georgia, Times New Roman, serif" font-size="38" font-weight="400" fill="#c9d3dc" text-anchor="start" >A punched hole means the attack got past</text>
+<text x="90" y="246" font-family="Georgia, Times New Roman, serif" font-size="38" font-weight="400" fill="#c9d3dc" text-anchor="start" >that layer, with every other layer off.</text>
+<path d="M90 360 H920 L990 430 V1160 H90 Z" fill="#efe6cf" stroke="#cbbd98" stroke-width="3"/>
+<text x="130" y="418" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#6b5f45" text-anchor="start" letter-spacing="1.5">LITIR TRIAGE · EMAIL VIEWER · ONE LAYER ON PER RUN</text>
+<line x1="130" y1="440" x2="950" y2="440" stroke="#cbbd98" stroke-width="2"/>
+<text x="560" y="485" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="22" font-weight="700" fill="#2a2a2a" text-anchor="middle" >script</text>
+<text x="720" y="485" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="22" font-weight="700" fill="#2a2a2a" text-anchor="middle" >tracking</text>
+<text x="720" y="513" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="22" font-weight="700" fill="#2a2a2a" text-anchor="middle" >pixel</text>
+<text x="880" y="485" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="22" font-weight="700" fill="#2a2a2a" text-anchor="middle" >meta</text>
+<text x="880" y="513" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="22" font-weight="700" fill="#2a2a2a" text-anchor="middle" >refresh</text>
+<text x="130" y="584" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="24" font-weight="700" fill="#2a2a2a" text-anchor="start" >control</text>
+<text x="130" y="616" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="400" fill="#6b5f45" text-anchor="start" >every layer off</text>
+<rect x="534" y="550" width="52" height="80" rx="6" fill="#11161d"/>
+<rect x="694" y="550" width="52" height="80" rx="6" fill="#11161d"/>
+<rect x="854" y="550" width="52" height="80" rx="6" fill="#11161d"/>
+<line x1="130" y1="654" x2="950" y2="654" stroke="#cbbd98" stroke-width="1.5"/>
+<text x="130" y="712" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="24" font-weight="700" fill="#2a2a2a" text-anchor="start" >layer 1</text>
+<text x="130" y="744" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="400" fill="#6b5f45" text-anchor="start" >cleaned at build</text>
+<rect x="542" y="690" width="36" height="56" rx="4" fill="none" stroke="#cbbd98" stroke-width="2" stroke-dasharray="5 5"/>
+<rect x="702" y="690" width="36" height="56" rx="4" fill="none" stroke="#cbbd98" stroke-width="2" stroke-dasharray="5 5"/>
+<rect x="862" y="690" width="36" height="56" rx="4" fill="none" stroke="#cbbd98" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="130" y1="782" x2="950" y2="782" stroke="#cbbd98" stroke-width="1.5"/>
+<text x="130" y="840" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="24" font-weight="700" fill="#2a2a2a" text-anchor="start" >layer 2</text>
+<text x="130" y="872" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="400" fill="#6b5f45" text-anchor="start" >empty sandbox</text>
+<rect x="542" y="818" width="36" height="56" rx="4" fill="none" stroke="#cbbd98" stroke-width="2" stroke-dasharray="5 5"/>
+<rect x="694" y="806" width="52" height="80" rx="6" fill="#11161d"/>
+<rect x="862" y="818" width="36" height="56" rx="4" fill="none" stroke="#cbbd98" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="130" y1="910" x2="950" y2="910" stroke="#cbbd98" stroke-width="1.5"/>
+<text x="130" y="968" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="24" font-weight="700" fill="#2a2a2a" text-anchor="start" >layer 3</text>
+<text x="130" y="1000" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="400" fill="#6b5f45" text-anchor="start" >the frame's CSP</text>
+<rect x="542" y="946" width="36" height="56" rx="4" fill="none" stroke="#cbbd98" stroke-width="2" stroke-dasharray="5 5"/>
+<rect x="702" y="946" width="36" height="56" rx="4" fill="none" stroke="#cbbd98" stroke-width="2" stroke-dasharray="5 5"/>
+<rect x="854" y="934" width="52" height="80" rx="6" fill="#11161d" stroke="#c2402f" stroke-width="5"/>
+<line x1="130" y1="1038" x2="950" y2="1038" stroke="#cbbd98" stroke-width="1.5"/>
+<text x="130" y="1096" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="24" font-weight="700" fill="#2a2a2a" text-anchor="start" >layer 4</text>
+<text x="130" y="1128" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="400" fill="#6b5f45" text-anchor="start" >the page's CSP</text>
+<rect x="542" y="1074" width="36" height="56" rx="4" fill="none" stroke="#cbbd98" stroke-width="2" stroke-dasharray="5 5"/>
+<rect x="702" y="1074" width="36" height="56" rx="4" fill="none" stroke="#cbbd98" stroke-width="2" stroke-dasharray="5 5"/>
+<rect x="862" y="1074" width="36" height="56" rx="4" fill="none" stroke="#cbbd98" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="90" y="1222" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#97a3b0" text-anchor="start" >Layer 1 tested by pytest, layers 2 to 4 by Playwright on one hostile body.</text>
+<text x="90" y="1252" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#97a3b0" text-anchor="start" >Layer 4 stops the script since each page's CSP lists only its own hashes.</text>
+<text x="90" y="1306" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="400" fill="#97a3b0" text-anchor="start" >Lawal Oyinlola ·</text>
+<g aria-label="IAM LAWAL LTD" role="img"><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(282.1 1306)">I</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(294.3 1306)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(306.5 1306)">M</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(330.9 1306) scale(-1 1)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(343.1 1306)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(355.3 1306)">W</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(367.5 1306)">A</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(379.7 1306) scale(-1 1)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(404.1 1306)">L</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(416.3 1306)">T</text><text x="0" y="0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" font-weight="700" fill="#f1ead6" text-anchor="middle" transform="translate(428.5 1306)">D</text></g>
+<text x="990" y="1306" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="16" font-weight="400" fill="#97a3b0" text-anchor="end" >SigKollect build log · Part 21</text>
+</svg>

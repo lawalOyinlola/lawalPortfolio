@@ -4,7 +4,7 @@ import matter from "gray-matter";
 import readingTime from "reading-time";
 import { z } from "zod";
 import { BRAND } from "@/app/constants/brand";
-import { LAB_TOPIC_IDS } from "@/app/constants/labs";
+import { LAB_SERIES_NAMES, LAB_TOPIC_IDS } from "@/app/constants/labs";
 
 /**
  * File-backed content layer for `/blog` and `/labs`.
@@ -132,11 +132,37 @@ export const labFrontmatterSchema = baseFrontmatter.extend({
   series: z.string().optional(),
   order: z.number().optional(),
   /**
+   * A second series the lab also belongs to, with its place in that series
+   * (the same scale as `order`). The lab keeps one home (`series`); the list
+   * shows it under each `alsoIn` series too, and the map draws it as an
+   * interchange. Only names declared in LAB_SERIES are accepted.
+   */
+  alsoIn: z
+    .array(
+      z.object({
+        series: z.enum(LAB_SERIES_NAMES),
+        order: z.number(),
+      }),
+    )
+    .default([]),
+  /**
    * Leads the lab list on /security, ahead of the newest. That list shows
    * only a few labs, so this is how an older lab keeps a place on it.
    */
   featured: z.boolean().default(false),
-}).superRefine(requireCoverAlt);
+})
+  .superRefine(requireCoverAlt)
+  .superRefine((fm, ctx) => {
+    fm.alsoIn.forEach((entry, i) => {
+      if (entry.series === fm.series) {
+        ctx.addIssue({
+          code: "custom",
+          path: ["alsoIn", i, "series"],
+          message: "alsoIn repeats the lab's own series",
+        });
+      }
+    });
+  });
 
 export type BlogFrontmatter = z.infer<typeof blogFrontmatterSchema>;
 export type LabFrontmatter = z.infer<typeof labFrontmatterSchema>;

@@ -14,6 +14,9 @@ skills: [email-authentication, phishing-analysis, detection-engineering, secure-
 status: own-lab
 series: "AppSec labs · Securing what I build"
 order: 2
+alsoIn:
+  - series: "The SigKollect programme · GRC and IAM"
+    order: 4
 draft: false
 cover: /images/labs/litir-triage/coverimage.png
 coverAlt: "Two screenshots framed on a dark ochre background, outlined in cream. The large one is the Litir Triage demo with the email Urgent: Need W2s open: a green CLEAN 0 stamp, the line No rule fired, so the score is 0 of 100, and four evidence boxes for sender, links, attachments and authentication, each reading No rule fired. Over its lower right corner, a terminal running uv run litir analyze corpus/ | tail -4: 554 emails analysed, 76 of 506 phishing emails flagged (detection rate 15.0%), and 7 of 30 clean emails flagged (false-positive rate 23.3%)."
@@ -238,3 +241,6 @@ lab sends phishing and detects the click; this one reads the email before anyone
 design milestone 2 follows is argued in
 [Prompt injection is an authority problem](/blog/prompt-injection-is-an-authority-problem): the
 model never holds the authority to decide.
+
+The case study, with the findings and limits in one place, is in my
+[cybersecurity portfolio](https://github.com/lawalOyinlola/cybersecurity-portfolio/tree/main/labs/litir-triage).

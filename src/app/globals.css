@@ -1118,3 +1118,63 @@ html[data-intro="skip"] .pl-line {
     mask-composite: intersect;
   }
 }
+
+/* Labs map (src/components/content/LabMap.tsx). One colour per line, tuned
+   for each theme to at least 3:1 against the page; text on the map stays ink.
+   Hovering or focusing a station or a line name lights its line or lines and
+   dims the rest: a line Y dims when some line X is lit and Y is not, so an
+   interchange lights both of its lines. One selector per ordered pair; a new
+   series needs its pairs added here and a colour above. Colour and opacity
+   only, no movement. */
+.lab-map {
+  --pair-gap: 3.5rem;
+  --map-muted: color-mix(in oklab, var(--primary) 68%, var(--background));
+  --line-appsec: oklch(0.52 0.18 15);
+  --line-sigkollect: oklch(0.52 0.085 180);
+  --line-local: oklch(0.56 0.1 70);
+  --line-cloud: oklch(0.52 0.09 255);
+}
+
+.dark .lab-map {
+  --line-appsec: oklch(0.72 0.14 15);
+  --line-sigkollect: oklch(0.72 0.085 180);
+  --line-local: oklch(0.76 0.1 75);
+  --line-cloud: oklch(0.72 0.09 255);
+}
+
+.lab-map .lab-map-dim {
+  transition: opacity 180ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.lab-map:has([data-lights~="appsec"]:is(:hover, :focus-visible)):not(:has([data-lights~="sigkollect"]:is(:hover, :focus-visible)))
+  .lab-map-dim[data-line~="sigkollect"]:not([data-line~="appsec"]),
+.lab-map:has([data-lights~="appsec"]:is(:hover, :focus-visible)):not(:has([data-lights~="local"]:is(:hover, :focus-visible)))
+  .lab-map-dim[data-line~="local"]:not([data-line~="appsec"]),
+.lab-map:has([data-lights~="appsec"]:is(:hover, :focus-visible)):not(:has([data-lights~="cloud"]:is(:hover, :focus-visible)))
+  .lab-map-dim[data-line~="cloud"]:not([data-line~="appsec"]),
+.lab-map:has([data-lights~="sigkollect"]:is(:hover, :focus-visible)):not(:has([data-lights~="appsec"]:is(:hover, :focus-visible)))
+  .lab-map-dim[data-line~="appsec"]:not([data-line~="sigkollect"]),
+.lab-map:has([data-lights~="sigkollect"]:is(:hover, :focus-visible)):not(:has([data-lights~="local"]:is(:hover, :focus-visible)))
+  .lab-map-dim[data-line~="local"]:not([data-line~="sigkollect"]),
+.lab-map:has([data-lights~="sigkollect"]:is(:hover, :focus-visible)):not(:has([data-lights~="cloud"]:is(:hover, :focus-visible)))
+  .lab-map-dim[data-line~="cloud"]:not([data-line~="sigkollect"]),
+.lab-map:has([data-lights~="local"]:is(:hover, :focus-visible)):not(:has([data-lights~="appsec"]:is(:hover, :focus-visible)))
+  .lab-map-dim[data-line~="appsec"]:not([data-line~="local"]),
+.lab-map:has([data-lights~="local"]:is(:hover, :focus-visible)):not(:has([data-lights~="sigkollect"]:is(:hover, :focus-visible)))
+  .lab-map-dim[data-line~="sigkollect"]:not([data-line~="local"]),
+.lab-map:has([data-lights~="local"]:is(:hover, :focus-visible)):not(:has([data-lights~="cloud"]:is(:hover, :focus-visible)))
+  .lab-map-dim[data-line~="cloud"]:not([data-line~="local"]),
+.lab-map:has([data-lights~="cloud"]:is(:hover, :focus-visible)):not(:has([data-lights~="appsec"]:is(:hover, :focus-visible)))
+  .lab-map-dim[data-line~="appsec"]:not([data-line~="cloud"]),
+.lab-map:has([data-lights~="cloud"]:is(:hover, :focus-visible)):not(:has([data-lights~="sigkollect"]:is(:hover, :focus-visible)))
+  .lab-map-dim[data-line~="sigkollect"]:not([data-line~="cloud"]),
+.lab-map:has([data-lights~="cloud"]:is(:hover, :focus-visible)):not(:has([data-lights~="local"]:is(:hover, :focus-visible)))
+  .lab-map-dim[data-line~="local"]:not([data-line~="cloud"]) {
+  opacity: 0.28;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lab-map .lab-map-dim {
+    transition: none;
+  }
+}

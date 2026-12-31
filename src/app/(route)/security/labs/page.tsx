@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { BRAND, LAB_NODES, LAB_SERIES } from "@/app/constants";
 import { formatPostDate, getLabPosts } from "@/lib/content";
-import LabMap from "@/components/content/LabMap";
+import LabMap, { type LabInterchange } from "@/components/content/LabMap";
 import LabTripwire from "@/components/content/LabTripwire";
 import LabsExplorer, {
   type LabSummary,
@@ -61,11 +61,15 @@ export default function LabsPage() {
     skills: lab.frontmatter.skills,
     series: lab.frontmatter.series ?? null,
     order: lab.frontmatter.order ?? null,
+    alsoIn: lab.frontmatter.alsoIn,
     cover: lab.frontmatter.cover ?? null,
     coverAlt: lab.frontmatter.coverAlt ?? null,
   }));
 
   const liveSlugs = posts.map((lab) => lab.slug);
+  const interchanges: LabInterchange[] = posts.flatMap((lab) =>
+    lab.frontmatter.alsoIn.map((entry) => ({ slug: lab.slug, ...entry })),
+  );
   const liveCount = LAB_NODES.filter((node) =>
     liveSlugs.includes(node.slug),
   ).length;
@@ -117,7 +121,7 @@ export default function LabsPage() {
                 </dd>
               </div>
             </dl>
-            <LabMap liveSlugs={liveSlugs} />
+            <LabMap liveSlugs={liveSlugs} interchanges={interchanges} />
             <LabsExplorer labs={labs} series={[...LAB_SERIES]} />
           </>
         )}

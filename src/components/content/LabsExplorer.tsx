@@ -76,6 +76,8 @@ export type LabSummary = {
   skills: string[];
   series: string | null;
   order: number | null;
+  /** Second series the lab also shows under, with its place there. */
+  alsoIn: { series: string; order: number }[];
   cover: string | null;
   coverAlt: string | null;
 };
@@ -83,9 +85,26 @@ export type LabSummary = {
 export type LabSeries = {
   name: string;
   blurb: string;
+  /** Short name, used in "Also in". */
+  line: string;
 };
 
-function LabCard({ lab, index }: { lab: LabSummary; index: number }) {
+/**
+ * One row of the list. In the grouped view a lab with `alsoIn` appears once
+ * per series, so a row is a lab plus the section it is shown under.
+ */
+type Entry = { lab: LabSummary; section: string | null; order: number };
+
+function LabCard({
+  lab,
+  index,
+  alsoIn = [],
+}: {
+  lab: LabSummary;
+  index: number;
+  /** The other series this lab is in, by short name. */
+  alsoIn?: string[];
+}) {
   const style = {
     ...(lab.tags[0] ? { "--post-accent": getTagColor(lab.tags[0]) } : {}),
     "--i": index,
@@ -110,6 +129,12 @@ function LabCard({ lab, index }: { lab: LabSummary; index: number }) {
           {lab.dateLabel}
           <span aria-hidden>·</span>
           {lab.readingMinutes} min
+          {alsoIn.length > 0 && (
+            <>
+              <span aria-hidden>·</span>
+              Also in {alsoIn.join(" and ")}
+            </>
+          )}
         </span>
         <h3 className="max-w-[48ch] text-xl font-semibold leading-snug text-primary underline-offset-4 group-hover:underline">
           {lab.title}
@@ -137,14 +162,32 @@ function LabCard({ lab, index }: { lab: LabSummary; index: number }) {
   );
 }
 
-function Grid({ labs }: { labs: LabSummary[] }) {
+function Grid({
+  entries,
+  lineOf,
+}: {
+  entries: Entry[];
+  /** Short series name by full name, for "Also in". */
+  lineOf: Map<string, string>;
+}) {
   return (
     <ul className="flex flex-col divide-y divide-border/60 border-y border-border/25">
-      {labs.map((lab, index) => (
-        <li key={lab.slug}>
-          <LabCard lab={lab} index={index} />
-        </li>
-      ))}
+      {entries.map(({ lab, section }, index) => {
+        // Under a section, name the lab's other series: its home when shown
+        // as a guest, and any `alsoIn` other than this one.
+        const others =
+          section === null
+            ? []
+            : [lab.series, ...lab.alsoIn.map((a) => a.series)]
+                .filter((name): name is string => !!name && name !== section)
+                .map((name) => lineOf.get(name))
+                .filter((line): line is string => !!line);
+        return (
+          <li key={`${lab.slug}|${section ?? ""}`}>
+            <LabCard lab={lab} index={index} alsoIn={others} />
+          </li>
+        );
+      })}
     </ul>
   );
 }
@@ -314,15 +357,48 @@ export default function LabsExplorer({
   // active filter — flattens to a single ordered grid.
   const showGrouped = sortKey === "series" && !isFiltered;
 
-  const pageCount = Math.max(1, Math.ceil(sortedResults.length / PAGE_SIZE));
+  const lineOf = useMemo(
+    () => new Map(series.map((s) => [s.name, s.line])),
+    [series],
+  );
+
+  // Grouped, a lab with `alsoIn` is listed under each of its series, at its
+  // place in each; flat, every lab appears once.
+  const entries = useMemo<Entry[]>(() => {
+    if (!showGrouped) {
+      return sortedResults.map((lab) => ({
+        lab,
+        section: null,
+        order: lab.order ?? 0,
+      }));
+    }
+    const known = new Set(series.map((s) => s.name));
+    const list = sortedResults.flatMap((lab) => [
+      {
+        lab,
+        section: lab.series && known.has(lab.series) ? lab.series : null,
+        order: lab.order ?? 0,
+      },
+      ...lab.alsoIn
+        .filter((a) => known.has(a.series))
+        .map((a) => ({ lab, section: a.series, order: a.order })),
+    ]);
+    const rank = (section: string | null) =>
+      section === null ? 99 : (seriesRank.get(section) ?? 99);
+    return list.sort(
+      (a, b) =>
+        rank(a.section) - rank(b.section) ||
+        a.order - b.order ||
+        b.lab.dateISO.localeCompare(a.lab.dateISO),
+    );
+  }, [showGrouped, sortedResults, series, seriesRank]);
+
+  const pageCount = Math.max(1, Math.ceil(entries.length / PAGE_SIZE));
   const currentPage = Math.min(page, pageCount);
   const pageItems = useMemo(
     () =>
-      sortedResults.slice(
-        (currentPage - 1) * PAGE_SIZE,
-        currentPage * PAGE_SIZE,
-      ),
-    [sortedResults, currentPage],
+      entries.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE),
+    [entries, currentPage],
   );
 
   // Unfiltered view: group the current page by series in declared order,
@@ -331,27 +407,21 @@ export default function LabsExplorer({
   const grouped = useMemo(() => {
     // Only series declared in LAB_SERIES get their own section; a lab tagged
     // with an unknown series still shows up, under "More", rather than
-    // silently disappearing from the page.
-    const knownNames = new Set(series.map((s) => s.name));
-    const byName = new Map<string, LabSummary[]>();
-    const ungrouped: LabSummary[] = [];
-    for (const lab of pageItems) {
-      if (lab.series && knownNames.has(lab.series)) {
-        const arr = byName.get(lab.series) ?? [];
-        arr.push(lab);
-        byName.set(lab.series, arr);
+    // silently disappearing from the page. Entries arrive in series order.
+    const bySection = new Map<string, Entry[]>();
+    const ungrouped: Entry[] = [];
+    for (const entry of pageItems) {
+      if (entry.section) {
+        const arr = bySection.get(entry.section) ?? [];
+        arr.push(entry);
+        bySection.set(entry.section, arr);
       } else {
-        ungrouped.push(lab);
+        ungrouped.push(entry);
       }
     }
     const sections = series
-      .filter((s) => byName.has(s.name))
-      .map((s) => ({
-        ...s,
-        labs: [...(byName.get(s.name) ?? [])].sort(
-          (a, b) => (a.order ?? 0) - (b.order ?? 0),
-        ),
-      }));
+      .filter((s) => bySection.has(s.name))
+      .map((s) => ({ ...s, entries: bySection.get(s.name) ?? [] }));
     return { sections, ungrouped };
   }, [pageItems, series]);
 
@@ -493,7 +563,7 @@ export default function LabsExplorer({
             {!showGrouped ? (
               sortedResults.length > 0 ? (
                 <div className="mt-6">
-                  <Grid labs={pageItems} />
+                  <Grid entries={pageItems} lineOf={lineOf} />
                 </div>
               ) : (
                 <div className="mt-6 border-y border-border/25 py-20 text-center">
@@ -522,7 +592,7 @@ export default function LabsExplorer({
                         {section.blurb}
                       </p>
                     </div>
-                    <Grid labs={section.labs} />
+                    <Grid entries={section.entries} lineOf={lineOf} />
                   </section>
                 ))}
 
@@ -533,7 +603,7 @@ export default function LabsExplorer({
                         More
                       </h2>
                     )}
-                    <Grid labs={grouped.ungrouped} />
+                    <Grid entries={grouped.ungrouped} lineOf={lineOf} />
                   </section>
                 )}
               </div>
