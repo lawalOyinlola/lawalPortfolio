@@ -86,6 +86,7 @@ const ROLES = {
     "#1a3c5e": "ink",
     "#2e7d46": "green",
     "#6b6a5e": "ink",
+    "#1d2b24": "ink", // litir triage lab: arrows between slips
   },
 };
 
@@ -95,12 +96,15 @@ const KEEP = {
   t: ["#ffffff", "#d7e0ec", "#b9c7da", "#ece2cc", "#e2d6bb", "#f3d6d6", "#9fb0c6", "#c99a2e",
     "#f1ebdd", "#d6cdb8", "#f6dcd8", "#1a2620",
     "#2b2620", "#a3302a", // joiners/movers/leavers lab: ink and stamp on manila cards
-    "#232046", "#f3e6c4"], // privileged access lab: indigo and cream on key tags
+    "#232046", "#f3e6c4", // privileged access lab: indigo and cream on key tags
+    "#2c2f73", "#3a3a52", "#2f6b3a", "#8a5a12"], // litir triage lab: indigo ink, stamps and LIVE tags on sorting slips
   f: ["#1a3c5e", "#2e7d46", "#5a4a2a", "#c99a2e", "#b23b3b", "none", "url(#hatch)",
     "#1d2b24", "#3d5a4a", "#6f8a78", "#b9c8b9", "#e3e9dc", "#b3362c",
     "#e9d9a8", "#2f6b6a", "#2b2620", // joiners/movers/leavers lab: manila cards, teal tabs
-    "#232046", "#f3d6d6"], // privileged access lab: indigo tags, the hatch over an overrun
-  s: ["#c99a2e", "#3b5a7a", "none", "#b89a55", "#a3302a"],
+    "#232046", "#f3d6d6", // privileged access lab: indigo tags, the hatch over an overrun
+    "#f6efdd"], // litir triage lab: sorting slips
+  s: ["#c99a2e", "#3b5a7a", "none", "#b89a55", "#a3302a",
+    "#2c2f73", "#d9cdb0", "#2f6b3a", "#8a5a12"], // litir triage lab: slip outlines, rules, stamps and LIVE tags
   m: ["#b23b3b", "#c99a2e", "#b3362c"],
 };
 
