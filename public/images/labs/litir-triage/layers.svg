@@ -1,0 +1,64 @@
+<svg class="dg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<text class="dg-t-ink" x="45" y="70" font-family="Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#1d2b24">Four layers, each tested alone</text>
+<text class="dg-t-muted" x="45" y="112" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#6b6a5e">One hostile body, one layer switched on at a time. With every layer off, the script runs and the image loads.</text>
+<rect x="45" y="150" width="1510" height="610" rx="6" fill="#f6efdd" stroke="#2c2f73" stroke-width="2"/>
+<text x="75" y="228" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#2c2f73">What the email tries</text>
+<text x="610.0" y="216" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" fill="#2c2f73" text-anchor="middle">Layer 1</text>
+<text x="610.0" y="244" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#2c2f73" text-anchor="middle">nh3, at build</text>
+<text x="610.0" y="270" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#3a3a52" text-anchor="middle">tested by pytest</text>
+<text x="890.0" y="216" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" fill="#2c2f73" text-anchor="middle">Layer 2</text>
+<text x="890.0" y="244" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#2c2f73" text-anchor="middle">empty sandbox</text>
+<text x="890.0" y="270" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#3a3a52" text-anchor="middle">tested by Playwright</text>
+<text x="1170.0" y="216" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" fill="#2c2f73" text-anchor="middle">Layer 3</text>
+<text x="1170.0" y="244" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#2c2f73" text-anchor="middle">the frame&#x27;s CSP</text>
+<text x="1170.0" y="270" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#3a3a52" text-anchor="middle">tested by Playwright</text>
+<text x="1450.0" y="216" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" fill="#2c2f73" text-anchor="middle">Layer 4</text>
+<text x="1450.0" y="244" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#2c2f73" text-anchor="middle">the page&#x27;s CSP</text>
+<text x="1450.0" y="270" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#3a3a52" text-anchor="middle">tested by Playwright</text>
+<line x1="65" y1="290" x2="1535" y2="290" stroke="#2c2f73" stroke-width="1.5"/>
+<text x="75" y="340" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#3a3a52">A script or</text>
+<text x="75" y="367" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#3a3a52">event handler</text>
+<g><rect x="549.25" y="325.0" width="121.5" height="40" rx="4" fill="none" stroke="#2f6b3a" stroke-width="2"/>
+<text x="610.0" y="352.0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#2f6b3a" text-anchor="middle" letter-spacing="1">REMOVED</text></g>
+<g><rect x="829.25" y="325.0" width="121.5" height="40" rx="4" fill="none" stroke="#2f6b3a" stroke-width="2"/>
+<text x="890.0" y="352.0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#2f6b3a" text-anchor="middle" letter-spacing="1">STOPPED</text></g>
+<g><rect x="1109.25" y="325.0" width="121.5" height="40" rx="4" fill="none" stroke="#2f6b3a" stroke-width="2"/>
+<text x="1170.0" y="352.0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#2f6b3a" text-anchor="middle" letter-spacing="1">STOPPED</text></g>
+<g><rect x="1389.25" y="325.0" width="121.5" height="40" rx="4" fill="none" stroke="#2f6b3a" stroke-width="2"/>
+<text x="1450.0" y="352.0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#2f6b3a" text-anchor="middle" letter-spacing="1">STOPPED</text></g>
+<line x1="65" y1="402" x2="1535" y2="402" stroke="#d9cdb0" stroke-width="1.5"/>
+<text x="75" y="452" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#3a3a52">A remote image</text>
+<text x="75" y="479" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#3a3a52">(a tracking pixel)</text>
+<g><rect x="549.25" y="437.0" width="121.5" height="40" rx="4" fill="none" stroke="#2f6b3a" stroke-width="2"/>
+<text x="610.0" y="464.0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#2f6b3a" text-anchor="middle" letter-spacing="1">REMOVED</text></g>
+<g transform="rotate(-3 890.0 458.0)"><rect x="841.75" y="437.0" width="96.5" height="40" rx="4" fill="none" stroke="#a3302a" stroke-width="3"/>
+<text x="890.0" y="464.0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#a3302a" text-anchor="middle" letter-spacing="1">LOADS</text></g>
+<g><rect x="1109.25" y="437.0" width="121.5" height="40" rx="4" fill="none" stroke="#2f6b3a" stroke-width="2"/>
+<text x="1170.0" y="464.0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#2f6b3a" text-anchor="middle" letter-spacing="1">STOPPED</text></g>
+<g><rect x="1389.25" y="437.0" width="121.5" height="40" rx="4" fill="none" stroke="#2f6b3a" stroke-width="2"/>
+<text x="1450.0" y="464.0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#2f6b3a" text-anchor="middle" letter-spacing="1">STOPPED</text></g>
+<line x1="65" y1="514" x2="1535" y2="514" stroke="#d9cdb0" stroke-width="1.5"/>
+<text x="75" y="564" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#3a3a52">A form posted</text>
+<text x="75" y="591" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#3a3a52">by a script</text>
+<g><rect x="549.25" y="549.0" width="121.5" height="40" rx="4" fill="none" stroke="#2f6b3a" stroke-width="2"/>
+<text x="610.0" y="576.0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#2f6b3a" text-anchor="middle" letter-spacing="1">REMOVED</text></g>
+<g><rect x="829.25" y="549.0" width="121.5" height="40" rx="4" fill="none" stroke="#2f6b3a" stroke-width="2"/>
+<text x="890.0" y="576.0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#2f6b3a" text-anchor="middle" letter-spacing="1">STOPPED</text></g>
+<g><rect x="1109.25" y="549.0" width="121.5" height="40" rx="4" fill="none" stroke="#2f6b3a" stroke-width="2"/>
+<text x="1170.0" y="576.0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#2f6b3a" text-anchor="middle" letter-spacing="1">STOPPED</text></g>
+<g><rect x="1389.25" y="549.0" width="121.5" height="40" rx="4" fill="none" stroke="#2f6b3a" stroke-width="2"/>
+<text x="1450.0" y="576.0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#2f6b3a" text-anchor="middle" letter-spacing="1">STOPPED</text></g>
+<line x1="65" y1="626" x2="1535" y2="626" stroke="#d9cdb0" stroke-width="1.5"/>
+<text x="75" y="676" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#3a3a52">A meta refresh</text>
+<text x="75" y="703" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#3a3a52">to a login page</text>
+<g><rect x="549.25" y="661.0" width="121.5" height="40" rx="4" fill="none" stroke="#2f6b3a" stroke-width="2"/>
+<text x="610.0" y="688.0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#2f6b3a" text-anchor="middle" letter-spacing="1">REMOVED</text></g>
+<g><rect x="829.25" y="661.0" width="121.5" height="40" rx="4" fill="none" stroke="#2f6b3a" stroke-width="2"/>
+<text x="890.0" y="688.0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#2f6b3a" text-anchor="middle" letter-spacing="1">STOPPED</text></g>
+<g transform="rotate(-3 1170.0 682.0)"><rect x="1078.0" y="661.0" width="184.0" height="40" rx="4" fill="none" stroke="#a3302a" stroke-width="3"/>
+<text x="1170.0" y="688.0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#a3302a" text-anchor="middle" letter-spacing="1">GOES THROUGH</text></g>
+<g><rect x="1389.25" y="661.0" width="121.5" height="40" rx="4" fill="none" stroke="#2f6b3a" stroke-width="2"/>
+<text x="1450.0" y="688.0" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="18" font-weight="700" fill="#2f6b3a" text-anchor="middle" letter-spacing="1">STOPPED</text></g>
+<text class="dg-t-muted" x="45" y="815" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#6b6a5e">A CSP limits what a page loads, not where its frame goes, so the frame's own policy lets the refresh through.</text>
+<text class="dg-t-muted" x="45" y="848" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#6b6a5e">The page's CSP stops it: a srcdoc frame inherits that policy, and its default-src 'none' covers frames too.</text>
+</svg>

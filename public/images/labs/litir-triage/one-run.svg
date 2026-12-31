@@ -1,0 +1,80 @@
+<svg class="dg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="dg-m-ink" d="M0,0 L10,5 L0,10 z" fill="#1d2b24"/></marker></defs>
+<text class="dg-t-ink" x="45" y="70" font-family="Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#1d2b24">One email, one run</text>
+<text class="dg-t-muted" x="45" y="112" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#6b6a5e">Every stage reads the raw email. Nothing in it is rendered, opened or run.</text>
+<rect x="45" y="190" width="355" height="232" rx="6" fill="#f6efdd" stroke="#2c2f73" stroke-width="2"/>
+<line x1="63" y1="252" x2="382" y2="252" stroke="#2c2f73" stroke-width="1.5" stroke-dasharray="2 5"/>
+<text x="65" y="232" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" fill="#2c2f73">1</text>
+<text x="95" y="233" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="700" fill="#2c2f73">Parse</text>
+<text x="65" y="288" font-family="Helvetica, Arial, sans-serif" font-size="18.5" fill="#3a3a52">Python&#x27;s email package, bytes only</text>
+<text x="65" y="322" font-family="Helvetica, Arial, sans-serif" font-size="18.5" fill="#3a3a52">Limits: 25 MB, 10 levels, 200 parts</text>
+<text x="65" y="356" font-family="Helvetica, Arial, sans-serif" font-size="18.5" fill="#3a3a52">A malformed part is evidence,</text>
+<text x="65" y="390" font-family="Helvetica, Arial, sans-serif" font-size="18.5" fill="#3a3a52">not a crash</text>
+<line class="dg-s-ink" x1="403" y1="306.0" x2="426" y2="306.0" stroke="#1d2b24" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="430" y="190" width="355" height="232" rx="6" fill="#f6efdd" stroke="#2c2f73" stroke-width="2"/>
+<line x1="448" y1="252" x2="767" y2="252" stroke="#2c2f73" stroke-width="1.5" stroke-dasharray="2 5"/>
+<text x="450" y="232" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" fill="#2c2f73">2</text>
+<text x="480" y="233" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="700" fill="#2c2f73">Sender</text>
+<text x="450" y="288" font-family="Helvetica, Arial, sans-serif" font-size="18.5" fill="#3a3a52">SPF, DKIM, DMARC and ARC,</text>
+<text x="450" y="322" font-family="Helvetica, Arial, sans-serif" font-size="18.5" fill="#3a3a52">checked by Litir itself</text>
+<rect x="711" y="303" width="56" height="25" rx="4" fill="none" stroke="#8a5a12" stroke-width="1.8"/>
+<text x="739" y="321" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#8a5a12" text-anchor="middle">LIVE</text>
+<text x="450" y="356" font-family="Helvetica, Arial, sans-serif" font-size="18.5" fill="#3a3a52">Reply-To or Return-Path elsewhere</text>
+<text x="450" y="390" font-family="Helvetica, Arial, sans-serif" font-size="18.5" fill="#3a3a52">Brand names and lookalikes (UTS #39)</text>
+<line class="dg-s-ink" x1="788" y1="306.0" x2="811" y2="306.0" stroke="#1d2b24" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="815" y="190" width="355" height="232" rx="6" fill="#f6efdd" stroke="#2c2f73" stroke-width="2"/>
+<line x1="833" y1="252" x2="1152" y2="252" stroke="#2c2f73" stroke-width="1.5" stroke-dasharray="2 5"/>
+<text x="835" y="232" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" fill="#2c2f73">3</text>
+<text x="865" y="233" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="700" fill="#2c2f73">Links</text>
+<text x="835" y="288" font-family="Helvetica, Arial, sans-serif" font-size="18.5" fill="#3a3a52">Each host read the way a browser</text>
+<text x="835" y="322" font-family="Helvetica, Arial, sans-serif" font-size="18.5" fill="#3a3a52">reads it</text>
+<text x="835" y="356" font-family="Helvetica, Arial, sans-serif" font-size="18.5" fill="#3a3a52">Text names one domain, link goes</text>
+<text x="835" y="390" font-family="Helvetica, Arial, sans-serif" font-size="18.5" fill="#3a3a52">to another; shorteners; free hosts</text>
+<line class="dg-s-ink" x1="1173" y1="306.0" x2="1196" y2="306.0" stroke="#1d2b24" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="1200" y="190" width="355" height="232" rx="6" fill="#f6efdd" stroke="#2c2f73" stroke-width="2"/>
+<line x1="1218" y1="252" x2="1537" y2="252" stroke="#2c2f73" stroke-width="1.5" stroke-dasharray="2 5"/>
+<text x="1220" y="232" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" fill="#2c2f73">4</text>
+<text x="1250" y="233" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="700" fill="#2c2f73">Attachments</text>
+<text x="1220" y="288" font-family="Helvetica, Arial, sans-serif" font-size="18.5" fill="#3a3a52">Real type from the bytes</text>
+<text x="1220" y="322" font-family="Helvetica, Arial, sans-serif" font-size="18.5" fill="#3a3a52">Double extensions, RTLO names</text>
+<text x="1220" y="356" font-family="Helvetica, Arial, sans-serif" font-size="18.5" fill="#3a3a52">Macros and YARA-X rules</text>
+<text x="1220" y="390" font-family="Helvetica, Arial, sans-serif" font-size="18.5" fill="#3a3a52">PDF text in a child, killed at 5 s</text>
+<rect x="45" y="560" width="355" height="232" rx="6" fill="#f6efdd" stroke="#2c2f73" stroke-width="2" stroke-dasharray="9 6"/>
+<line x1="63" y1="622" x2="382" y2="622" stroke="#2c2f73" stroke-width="1.5" stroke-dasharray="2 5"/>
+<text x="65" y="602" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" fill="#2c2f73">5</text>
+<text x="95" y="603" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="700" fill="#2c2f73">Threat intel</text>
+<rect x="304" y="580" width="76" height="30" rx="4" fill="none" stroke="#8a5a12" stroke-width="2"/>
+<text x="342" y="601" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="16" font-weight="700" fill="#8a5a12" text-anchor="middle">LIVE</text>
+<text x="65" y="658" font-family="Helvetica, Arial, sans-serif" font-size="18.5" fill="#3a3a52">URLhaus and VirusTotal</text>
+<text x="65" y="692" font-family="Helvetica, Arial, sans-serif" font-size="18.5" fill="#3a3a52">Lookups only, never uploads</text>
+<text x="65" y="726" font-family="Helvetica, Arial, sans-serif" font-size="18.5" fill="#3a3a52">Answers cached for a day</text>
+<line class="dg-s-ink" x1="403" y1="676.0" x2="426" y2="676.0" stroke="#1d2b24" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="430" y="560" width="355" height="232" rx="6" fill="#f6efdd" stroke="#2c2f73" stroke-width="2"/>
+<line x1="448" y1="622" x2="767" y2="622" stroke="#2c2f73" stroke-width="1.5" stroke-dasharray="2 5"/>
+<text x="450" y="602" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" fill="#2c2f73">6</text>
+<text x="480" y="603" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="700" fill="#2c2f73">Rules</text>
+<text x="450" y="658" font-family="Helvetica, Arial, sans-serif" font-size="18.5" fill="#3a3a52">22 rules in YAML, each with emails</text>
+<text x="450" y="692" font-family="Helvetica, Arial, sans-serif" font-size="18.5" fill="#3a3a52">that must fire it and must not</text>
+<text x="450" y="726" font-family="Helvetica, Arial, sans-serif" font-size="18.5" fill="#3a3a52">Weights add up, capped at 100</text>
+<text x="450" y="760" font-family="Helvetica, Arial, sans-serif" font-size="18.5" fill="#3a3a52">Suspicious from 30, phishing from 70</text>
+<line class="dg-s-ink" x1="788" y1="676.0" x2="811" y2="676.0" stroke="#1d2b24" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="815" y="560" width="355" height="232" rx="6" fill="#f6efdd" stroke="#2c2f73" stroke-width="2"/>
+<line x1="833" y1="622" x2="1152" y2="622" stroke="#2c2f73" stroke-width="1.5" stroke-dasharray="2 5"/>
+<text x="835" y="602" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" fill="#2c2f73">7</text>
+<text x="865" y="603" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="700" fill="#2c2f73">Verdict</text>
+<text x="835" y="658" font-family="Helvetica, Arial, sans-serif" font-size="18.5" fill="#3a3a52">Score, label, every rule and why</text>
+<text x="835" y="692" font-family="Helvetica, Arial, sans-serif" font-size="18.5" fill="#3a3a52">Every indicator defanged by type:</text>
+<text x="835" y="726" font-family="Helvetica, Arial, sans-serif" font-size="18.5" fill="#3a3a52">a verdict with a live link</text>
+<text x="835" y="760" font-family="Helvetica, Arial, sans-serif" font-size="18.5" fill="#3a3a52">cannot be built</text>
+<line class="dg-s-ink" x1="1173" y1="676.0" x2="1196" y2="676.0" stroke="#1d2b24" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="1200" y="560" width="355" height="232" rx="6" fill="#f6efdd" stroke="#2c2f73" stroke-width="2"/>
+<line x1="1218" y1="622" x2="1537" y2="622" stroke="#2c2f73" stroke-width="1.5" stroke-dasharray="2 5"/>
+<text x="1220" y="602" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="20" fill="#2c2f73">8</text>
+<text x="1250" y="603" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="700" fill="#2c2f73">The demo</text>
+<text x="1220" y="658" font-family="Helvetica, Arial, sans-serif" font-size="18.5" fill="#3a3a52">54 emails, analysed at build</text>
+<text x="1220" y="692" font-family="Helvetica, Arial, sans-serif" font-size="18.5" fill="#3a3a52">A static site: read only,</text>
+<text x="1220" y="726" font-family="Helvetica, Arial, sans-serif" font-size="18.5" fill="#3a3a52">no uploads, no server</text>
+<text x="1220" y="760" font-family="SFMono-Regular, Menlo, Consolas, Courier New, monospace" font-size="17" fill="#3a3a52">litir.lawaloyinlola.com</text>
+<path class="dg-s-ink" d="M1377.5,426 V491.0 H222.5 V554" fill="none" stroke="#1d2b24" stroke-width="2.5" marker-end="url(#ah)"/>
+<text class="dg-t-muted" x="45" y="854" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#6b6a5e">LIVE runs only with --live. Those DNS, RDAP and intel lookups can tell the sender someone is checking, so they are off by default.</text>
+</svg>
