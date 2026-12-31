@@ -40,6 +40,7 @@ Rules for every part:
 | 18 | The 10-minute limit that did nothing (lab 3 milestone 2) | Saved, shown, and undone by the 30-minute SSO session; the step-up fix; 13 idle minutes to the password page | The lab's console sign-in diagram | D-112 to D-114 | Posted 2026-12-22 |
 | 19 | The built-in client that skipped MFA | admin-cli took a password and returned a token around MFA and the passkey; one switch, unauthorized_client | Carousel: the side door, one switch, then the terminal screenshot of the refusal (taken 2026-12-17) | D-121 | Posted 2026-12-22 |
 | 20 | Same role, different access | Hauwa and Shadrach share a role; the attribute rule refuses the contractor; the default permission allowed everything. Lab 3 done | Evaluate screenshots: permit, then deny | D-116 | Posted 2026-12-22 |
+| 21 | The policy that let the refresh through (lab 4) | The frame's CSP blocked every script and image; a meta refresh still sent the frame to the fake login page; the sandbox stopped it; the page CSP, inherited by the srcdoc frame, did too, but not scripts | Punched test card: layers by attack (script, tracking pixel, meta refresh), a hole where it got through | D-153, D-155, litir-triage `sandbox.spec.ts` | Ready 2026-12-31 (lab 4 published) |
 
 Earlier numbering (before 2026-12-03): parts 13 to 18 covered lab 2. The old open choices (merge 8 and
 9, merge 10 and 11, whether to name CodeRabbit) are settled: 10 and 11 merged, the KPI part skipped, and
