@@ -10,7 +10,7 @@ status: ready
 # LinkedIn: SigKollect build log, part 21
 
 First part of lab 4 (Litir Triage, the phishing triage tool). Lab 4 milestone 1 is published
-(31 December 2026), so this can go out now.
+(31 December 2026). Lawal posts it on 4 January 2027.
 
 Post as a single image: `punched-card.png` (2160×2700, 4:5 portrait), with the alt text below. Image:
 SVG source here, made by `tasks/linkedin-cards-21.py`; render it to PNG with headless Chrome (same
