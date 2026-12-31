@@ -85,6 +85,14 @@ export const LAB_NODES: LabNode[] = [
     kind: "track",
   },
   {
+    id: "litir",
+    label: "Litir Triage",
+    kicker: "Hostile email, read safely",
+    slug: "litir-triage",
+    env: "appsec",
+    kind: "track",
+  },
+  {
     id: "aiapp",
     label: "AI Assistant",
     kicker: "Inject it, then contain it",
@@ -188,7 +196,8 @@ export const LAB_NODES: LabNode[] = [
 
 export const LAB_EDGES: LabEdge[] = [
   { from: "cicd", to: "waf" },
-  { from: "waf", to: "aiapp" },
+  { from: "waf", to: "litir" },
+  { from: "litir", to: "aiapp" },
   { from: "foundation", to: "pentest" },
   { from: "foundation", to: "detection" },
   { from: "detection", to: "phishing" },

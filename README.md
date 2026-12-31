@@ -82,21 +82,24 @@ flowchart LR
 
 The labs come in series. The home labs are a hub-and-spoke set built on one machine: a shared
 foundation stands the environment up once, and each track reuses it. The AppSec labs work on a
-web app instead, starting with the CI/CD pipeline that checks what goes into it and moving on to
-defending it at runtime. The SigKollect programme runs one fictional payments company as a
+web app instead, starting with the CI/CD pipeline that checks what goes into it, moving on to
+defending it at runtime, then Litir Triage, a phishing triage engine built to treat every email
+as hostile. The SigKollect programme runs one fictional payments company as a
 security programme: governance and a risk register, then identity and access. A cloud series on
 Azure is planned.
 
-Ten labs are published: Foundation, Pentest, Detection & SIEM, Phishing Bridge, CI/CD pipeline,
-WAF, and four SigKollect labs (governance, risk register, joiners, movers and leavers, and
-privileged access). The AI assistant, AI-augmented SOC and Azure labs are planned; on the site's
+Eleven labs are published: Foundation, Pentest, Detection & SIEM, Phishing Bridge, CI/CD pipeline,
+WAF, Litir Triage, and four SigKollect labs (governance, risk register, joiners, movers and leavers,
+and privileged access). The AI assistant (Litir's second milestone), AI-augmented SOC and Azure
+labs are planned; on the site's
 lab map they read as "planned" until a lab is published under their slug.
 
 ```mermaid
 flowchart TD
   subgraph AppSec
     C["CI/CD pipeline<br/>(build time)"] --> W["WAF<br/>(runtime)"]
-    W --> AA["AI assistant<br/>(injection, planned)"]
+    W --> LT["Litir Triage<br/>(hostile email)"]
+    LT --> AA["AI assistant<br/>(injection, planned)"]
   end
   subgraph Home
     F["Foundation<br/>UTM · network · Kali · server"] --> P["Pentest<br/>(offensive)"]
